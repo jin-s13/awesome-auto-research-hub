@@ -1,5 +1,5 @@
 schema_version: awesome-hub.surveys.v1
-generated_at: '2026-12-01T15:21:30Z'
+generated_at: '2026-12-02T17:36:44Z'
 topics:
 - id: literature_intelligence
   label: Literature Intelligence
@@ -7,7 +7,7 @@ topics:
   description: Automated literature search, paper reading, citation analysis, literature
     review, survey synthesis, and research gap discovery.
   description_zh: ''
-  paper_count: 393
+  paper_count: 397
   top_tags:
   - AI
   - CL
@@ -21,10 +21,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 55.0
-    recency: 94.3
+    methodology_quality: 54.9
+    recency: 94.4
     reproducibility: 39.9
-    topical_relevance: 35.1
+    topical_relevance: 34.9
   top_papers:
   - id: reasflow-assisting-reasoning-centric-scientific-discovery-i-2026
     title: 'ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied
@@ -74,121 +74,100 @@ topics:
     score: 73.6
     url: https://arxiv.org/abs/2604.17406v3
   related_work_outline:
-  - 'Mainstream direction: Autonomous multi-agent and self-evolving workflows that
-    integrate literature search, retrieval, synthesis, verification, and paper/report
-    generation rather than treating literature review as a standalone task.'
-  - 'Shared research pattern: Automated LLM judges, blind peer-derived tasks, domain
-    benchmarks, and human baselines are used to score evidence maturity and failure
-    modes.'
-  - 'Key differences: Evaluation targets range from domain-specific discovery questions
-    and open-ended evidence inference to end-to-end manuscript generation; architectures
-    range from fixed multi-agent pipelines to self-evolving frameworks; supervision
-    ranges from human expert-as-PI to automated judges.'
-  - 'Trend evolution: Within the 2023–2026 frontier, work moves from survey and case-study
-    diagnosis toward reusable evidence-grounded benchmarks and continuously self-evolving
-    agent frameworks.'
-  - 'Open questions: Whether current benchmarks measure true discovery or only analysis
-    execution; how to ensure controls, robustness, falsifiability, and cross-domain
-    generalization; and whether generated literature syntheses can be trusted without
-    external peer validation.'
+  - 'Mainstream direction: autonomous multi-agent LLM systems for scientific research
+    and literature synthesis, combining retrieval, verification, self-critique, and
+    manuscript generation.'
+  - 'Shared research pattern: treating LLM agents as proxy researchers and evaluating
+    them through LLM judges, blind tasks, or human and multi-agent review with emphasis
+    on evidence auditability and novelty.'
+  - 'Key differences: some work targets end-to-end paper generation, some builds evidence-grounded
+    discovery benchmarks, some documents failure modes, and some proposes self-evolving
+    domain-agnostic frameworks.'
+  - 'Trend evolution: available evidence concentrates in the 2025-2026 frontier, showing
+    movement from survey-based progress characterization toward automated benchmark
+    evaluation and self-evolving agent frameworks.'
+  - 'Open questions: human validity of automated judges, generalization across base
+    models and domains, trustworthiness controls, and reproducibility artifacts remain
+    unresolved.'
   related_work_outline_zh:
-  - 主流方向：将文献检索、综合、验证与论文/报告生成整合进自主多智能体或自演化研究工作流，而非只做孤立文献综述。
-  - 研究共性：用自动LLM评审、盲式同行研究任务、领域基准和人类基线来评估证据成熟度与失败模式。
-  - 关键差异：评测目标覆盖领域发现、开放证据推断和端到端论文生成；架构从固定多智能体流水线到自演化框架；监督从人类专家到自动评审。
-  - 趋势演进：2023–2026证据集中在当前前沿，由综述与失败案例诊断走向可复用证据基准和持续自演化智能体框架。
-  - 开放问题：当前基准是否衡量真正发现而非仅分析执行；如何保证对照、稳健性、可证伪性与跨域泛化；生成式文献综合能否未经外部同行验证即被信任。
+  - 主流方向：以多智能体LLM系统为载体的自主科研与文献综合工作流，融合检索、验证、自我修正和论文生成能力。
+  - 研究共性：把LLM智能体视作代理研究者，并用LLM评审、盲任务或人工/多智能体评审来评价证据可审计性与新颖性。
+  - 关键差异：端到端论文生成、证据锚定的发现基准、失败模式案例分析和领域无关的自演化框架形成不同研究取向。
+  - 趋势演进：主要证据集中在2025-2026年前沿，出现从综述与进展刻画走向自动化基准评测和自演化框架的趋势。
+  - 开放问题：自动评审与人类科学判断的一致性、跨基座模型和领域泛化、对照/稳健性/可证伪性及复现工件缺口仍未解决。
   literature_review:
     line_of_work_matrix:
-    - line: Autonomous literature synthesis and paper-generation workflows
-      what_it_solves: Combines retrieval, verification, derivation or experiment,
-        and manuscript generation into a human-supervised multi-agent research loop.
-      what_remains_open: Evaluation relies on curated LLM review rubrics rather than
-        independent peer or replication evidence; limitation details and external
-        validation are not reported.
-    - line: Evidence-grounded evaluation and benchmark design
-      what_it_solves: Creates blind or domain-specific tasks that compare agent-generated
-        claims against frozen data, published evidence, or human baselines.
-      what_remains_open: Reported results are constrained by single base models or
-        narrow domains and show agents still lack controls, robustness, falsifiability,
-        and cross-dataset generalization.
-    - line: Failure diagnosis and design-principle synthesis
-      what_it_solves: Categorizes recurring autonomous-research failure modes and
-        translates them into architectural guidance for more robust systems.
-      what_remains_open: The derived principles are not yet shown to reliably prevent
-        long-horizon memory degradation, implementation drift, or weak scientific
-        taste in new deployments.
-    - line: Self-evolving agent infrastructure
-      what_it_solves: Provides domain-agnostic mechanisms for hypothesis refinement,
-        self-critique, and knowledge accumulation to scale scientific agent workflows.
-      what_remains_open: External validity is mostly benchmark-level; missing reproducible
-        artifact details and limitations make real-world workflow integration uncertain.
-    - line: Survey-based taxonomy of scientific discovery capabilities
-      what_it_solves: Organizes agentic scientific discovery progress by domain and
-        capability, including literature review, hypothesis generation, analysis,
-        and experimentation.
-      what_remains_open: Literature review automation, system reliability, and ethical
-        concerns remain unresolved; taxonomy usefulness is not directly empirically
-        validated.
+    - line: Autonomous multi-agent research workflow orchestration
+      what_it_solves: Integrates retrieval, verification, derivation, experimentation,
+        and manuscript generation into an end-to-end research pipeline.
+      what_remains_open: Attribution of gains to orchestration versus base model,
+        absence of limitation and artifact details, and generalization beyond applied
+        mathematics exemplars.
+    - line: Evidence-grounded evaluation design
+      what_it_solves: Makes discovery claims comparable through blind peer-review-derived
+        tasks, frozen data, LLM judges, and human baselines.
+      what_remains_open: Current results rest on one frozen base model or limited
+        domains; cross-base-model, cross-domain, and external human-validity agreement
+        is not established.
+    - line: Survey and taxonomy of agentic scientific discovery
+      what_it_solves: Organizes progress, metrics, frameworks, datasets, and challenges
+        across scientific domains.
+      what_remains_open: The proposed categories and challenges require direct empirical
+        validation that they predict agent behavior and practical utility.
+    - line: Self-evolving domain-agnostic agent frameworks
+      what_it_solves: Aims to enable iterative hypothesis refinement, self-critique,
+        and knowledge accumulation for scalable scientific agents.
+      what_remains_open: Benchmark gains lack controlled ablations and limitation
+        reporting; connection to literature search, review, and gap discovery is not
+        directly evidenced.
     consensus:
-    - Autonomous research systems commonly integrate retrieval, synthesis, verification,
-      and generation in a multi-agent or self-evolving loop.
-    - Evaluation increasingly relies on automated LLM judges over evidence artifacts,
-      benchmark tasks, or generated manuscripts.
-    - Current systems demonstrate partial competence in executing and documenting
-      analyses but do not yet achieve trustworthy autonomous discovery.
-    - Evidence maturity, controls, robustness, and falsifiability are recurring gaps
-      across evaluations.
+    - Current agents can execute and document analyses competently, with relatively
+      strong evidence auditability and novelty.
+    - Verification loops, LLM-based judges, and self-critique are recurring mechanisms
+      for reducing human intervention.
+    - Fully autonomous and trustworthy scientific discovery remains out of reach;
+      agents are positioned as research support rather than replacement.
     disagreements:
-    - 'Evaluation target: domain-specific biological discovery questions versus open-ended
-      evidence-grounding tasks versus end-to-end manuscript generation.'
-    - 'Evidence type: expert-labeled omics datasets and human graduate baselines versus
-      blind peer-reviewed tasks with frozen data versus curated LLM review rubrics.'
-    - 'Architecture: fixed pipeline of role-mapped agents versus domain-agnostic self-evolving
-      framework versus survey or case-study diagnosis.'
-    - 'Deployment setting: applied mathematics theory generation versus single-cell
-      biology discovery versus general ML research workflows.'
+    - 'Evaluation target differs: end-to-end manuscript generation versus open-ended
+      evidence interpretation from blinded data versus domain-specific biological
+      discovery.'
+    - 'Success criteria differ: rubric score for generated papers versus statistically
+      reliable pairwise separation versus passing human and multi-agent review.'
+    - 'System architecture differs: human-as-PI multi-agent orchestration versus self-evolving
+      domain-agnostic framework versus staged pipeline failure analysis.'
     open_questions:
-    - Can LLM-judge scores and benchmark accuracy measure scientific judgment rather
-      than just execution and documentation quality?
-    - How should controls, robustness, falsifiability, and cross-dataset generalization
-      be operationalized in automated evaluation?
-    - What external validation is needed before generated literature syntheses or
-      discovery claims are considered trustworthy outside their training/evaluation
-      setting?
-    - How can self-evolving systems retain memory and avoid implementation drift across
-      long-horizon research tasks?
+    - Do LLM-based judges and rubric scores align with human scientific review and
+      real downstream research utility across domains?
+    - Can autonomous research agents develop controls, robustness, falsifiability,
+      and cross-dataset generalization instead of merely executing analyses?
+    - Which reported improvements are attributable to agent architecture versus base
+      model, baselines, evaluation data, or missing reproducibility artifacts?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 自主文献综合与论文生成工作流
-      解决的问题: 将检索、验证、推导或实验与手稿生成整合进人类监督的多智能体研究循环。
-      尚未覆盖: 评测依赖人工设计的LLM评审标准，而非同行复现或独立证据；局限性细节和外部验证缺失。
-    - 路线: 基于证据的评测与基准设计
-      解决的问题: 用盲任务或领域任务，将智能体生成的主张与冻结数据、已发表证据或人类基线比较。
-      尚未覆盖: 结果受单一基座模型或狭窄领域限制；智能体仍缺乏对照、稳健性、可证伪性与跨数据集泛化。
-    - 路线: 失败诊断与设计原则提炼
-      解决的问题: 归纳自主研究中的重复失败模式，并转化为更稳健系统的架构指导。
-      尚未覆盖: 尚不能证明这些原则能可靠阻止长跨度记忆退化、实现漂移或薄弱科学品味。
-    - 路线: 自演化智能体基础设施
-      解决的问题: 提供领域无关的假设优化、自我批判和知识积累机制，以扩展科学智能工作流。
-      尚未覆盖: 外部效度主要体现为基准分数；可复现工件与局限性信息缺失使真实工作流集成不确定。
-    - 路线: 面向科学发现能力的综述分类
-      解决的问题: 按领域和能力梳理智能体科学发现进展，包括文献综述、假设生成、分析和实验。
-      尚未覆盖: 文献综述自动化、系统可靠性和伦理问题仍未解决；分类的实证预测效度未直接验证。
+    - 路线: 自主多智能体研究工作流编排
+      解决的问题: 将检索、验证、推理或推导、实验和论文生成集成为端到端研究流水线。
+      尚未覆盖: 性能提升难以归因于编排还是基座模型；局限性与工件细节缺失；应用数学示例之外的泛化未证实。
+    - 路线: 证据锚定的评测设计
+      解决的问题: 通过盲任务、冻结数据、LLM评审和人类基线，让科学发现声明可比较。
+      尚未覆盖: 当前结论仅基于单一冻结基座模型或有限领域；跨模型、跨领域及人类效度一致性尚未建立。
+    - 路线: 面向智能体科学发现的综述与分类
+      解决的问题: 梳理科学发现智能体的进展、指标、框架、数据集和关键挑战。
+      尚未覆盖: 所提分类与挑战是否预测智能体行为和实际效用，仍缺少直接实证验证。
+    - 路线: 领域无关的自演化智能体框架
+      解决的问题: 支持迭代假设优化、自我批判和知识积累，目标是可扩展科学智能体。
+      尚未覆盖: 基准提升缺少受控消融和局限性报告；与文献搜索、综述和缺口发现的具体关联证据不足。
     共识:
-    - 自主研究系统通常将检索、综合、验证和生成整合进多智能体或自演化循环。
-    - 评测越来越依赖自动化LLM评审、基准任务或生成手稿。
-    - 当前系统能部分执行和记录分析，但尚未实现可信的自主发现。
-    - 证据成熟度、对照、稳健性和可证伪性是反复出现的缺口。
+    - 当前智能体能够胜任分析执行和文档记录，证据可审计性与新颖性相对较强。
+    - 验证循环、LLM评审和自我批判是减少人工干预的常见机制。
+    - 完全自主且可信的科学发现仍难以实现；智能体更多被定位为研究支持而非替代。
     分歧:
-    - 评测目标不同：领域生物学发现问题、开放证据推断任务或端到端手稿生成。
-    - 证据类型不同：专家标注组学数据与人类研究生基线、盲式同行研究冻结数据、人工设计的LLM评审标准。
-    - 架构不同：角色映射的固定多智能体流水线、领域无关自演化框架、综述或案例诊断。
-    - 部署场景不同：应用数学理论生成、单细胞生物学发现、通用机器学习研究流水线。
+    - 评测目标不同：端到端论文生成、盲数据下的开放证据解释、领域特定生物学发现。
+    - 成功标准不同：生成论文的评分、统计上可靠的两两差异、通过人工和多智能体评审。
+    - 系统架构不同：人作为PI的多智能体编排、领域无关自演化框架、分阶段失败分析流水线。
     开放问题:
-    - LLM评审分数和基准准确率能否衡量科学判断，而不仅是执行和文档质量？
-    - 如何在自动评测中操作化对照、稳健性、可证伪性和跨数据集泛化？
-    - 在训练/评测设置之外，生成式文献综合或发现主张需要何种外部验证才能可信？
-    - 自演化系统如何在长跨度研究中保持记忆并避免实现漂移？
+    - LLM评审和评分是否与人类科学评审及跨领域实际研究效用一致？
+    - 自主研究智能体能否从熟练执行分析转向建立对照、稳健性、可证伪性和跨数据集泛化？
+    - 已报告提升应归因于智能体架构，还是基座模型、基线、评测数据或缺失的复现工件？
   synthesis_status: llm
   generation_notes: []
 - id: hypothesis_and_idea_generation
@@ -197,7 +176,7 @@ topics:
   description: Systems that propose hypotheses, research ideas, experimental directions,
     or scientific questions.
   description_zh: ''
-  paper_count: 346
+  paper_count: 349
   top_tags:
   - AI
   - CL
@@ -211,10 +190,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 57.1
+    methodology_quality: 56.9
     recency: 94.7
-    reproducibility: 39.7
-    topical_relevance: 36.4
+    reproducibility: 39.6
+    topical_relevance: 36.2
   top_papers:
   - id: ai-cfd-scientist-toward-open-ended-computational-fluid-dyna-2026
     title: 'AI CFD Scientist: Toward Open-Ended Computational Fluid Dynamics Discovery
@@ -262,128 +241,99 @@ topics:
     score: 74.0
     url: https://arxiv.org/abs/2606.31478v1
   related_work_outline:
-  - 'Mainstream direction: Building closed-loop autonomous research agents that propose
-    hypotheses, run experiments, and verify or self-correct outputs; strongest evidence
-    targets structured domains such as computational fluid dynamics, time-series forecasting,
-    and single-cell omics, with domain validity gates.'
-  - 'Shared research pattern: Systems share a generate-execute-verify-correct pattern:
-    LLM agents generate ideas or code from literature and diagnostics, execution provides
-    feedback, and verification or attribution rejects or repairs failed hypotheses;
-    evaluation uses task benchmarks or expert judgments.'
-  - 'Key differences: Verification ranges from physics-aware vision gates to deterministic
-    program authorities, grounded reporting, and multi-agent debate; autonomy varies
-    from fully automated to targeted human collaboration; evaluation targets span
-    domain-specific discovery and general research benchmarks.'
-  - 'Trend evolution: Available 2025-2026 evidence shows a shift from survey and benchmark
-    framing toward working multi-agent systems with self-correction, human-in-the-loop
-    control, and domain-specific validity checks, but the window remains narrow.'
-  - 'Open questions: Whether improvements are conceptual insight or engineering sweeps;
-    whether gates detect enough silent failures; whether proxy benchmarks track real
-    discovery utility; and how to scale targeted human oversight.'
+  - 'Mainstream direction: Building autonomous multi-agent research loops that generate
+    hypotheses, modify code or simulation setups, execute experiments, and refine
+    directions using result evidence.'
+  - 'Shared research pattern: Separating creative hypothesis generation from deterministic
+    execution, evaluation, or promotion authority, and using executed evidence to
+    correct future hypotheses.'
+  - 'Key differences: Human oversight degree, evaluation targets, and verification
+    mechanisms split the field across domain-specific and general research workflows.'
+  - 'Trend evolution: The available evidence moves from 2025 taxonomic surveys and
+    benchmark creation toward 2026 self-correcting, gated, and human-collaborative
+    autonomous research systems, within the current frontier.'
+  - 'Open questions: True novelty versus engineering trick gains, verification false
+    negatives, and scalable external validation remain unresolved.'
   related_work_outline_zh:
-  - 主流方向：构建闭环自主研究智能体，提出假设、执行实验并验证或自我纠正；代表性工作集中在计算流体动力学、时间序列预测和单细胞组学等结构化领域，并引入领域有效性门控。
-  - 研究共性：系统共享生成—执行—验证—纠正模式：LLM 智能体从文献或诊断生成想法或代码，执行提供反馈，验证或归因拒绝或修复失败假设；评估依赖任务基准或专家判断。
-  - 关键差异：验证从物理感知视觉门控、确定性程序权威、基于事实的报告到多智能体辩论各异；自主程度从全自动到精准人机协作不等；评测目标覆盖领域发现与通用研究基准。
-  - 趋势演进：2025—2026 证据显示，从综述和基准构建走向带自纠正、人机控制和领域有效性检查的多智能体系统，但仍处于当前前沿的窄窗口。
-  - 开放问题：改进是否来自概念性洞见而非工程扫描；门控是否捕获足够静默失败；代理基准是否对应真实发现效用；如何规模化精准人类监督。
+  - 主流方向：构建自主多智能体研究闭环，生成假设、修改代码或仿真配置、执行实验，并依据结果证据迭代方向。
+  - 研究共性：将开放式假设生成与确定性执行、评测或晋升权威分离，用执行证据纠正后续假设。
+  - 关键差异：人类监督程度、评测目标和验证机制不同，领域专用与通用研究工作流形成分化。
+  - 趋势演进：从2025年的分类综述和基准构建，走向2026年具备自纠正、门控和人机协作的自主研究系统，属于当前前沿内部演进。
+  - 开放问题：真正新颖性相对工程技巧收益、验证漏检和可扩展外部验证仍未解决。
   literature_review:
     line_of_work_matrix:
-    - line: Closed-loop hypothesis generation and execution
-      what_it_solves: Turns literature, task diagnostics, and prior failures into
-        candidate hypotheses or code changes, then uses executed feedback to update
-        the research direction.
-      what_remains_open: Whether generated changes reflect domain insight or local
-        engineering/hyperparameter optimization, and whether they transfer beyond
-        the target task.
-    - line: Verification and self-correction for autonomous research
-      what_it_solves: Reduces silent failures, fabricated outputs, and failed experiments
-        through validity gates, failure attribution, and grounding to measured results.
-      what_remains_open: Gates can miss planted failures, and multi-hypothesis attribution
-        may misroute the true cause or fail on open-ended writing tasks.
-    - line: Evaluation and evidence design for AI research agents
-      what_it_solves: Makes autonomous research claims comparable through task-specific
-        benchmarks, human performance baselines, and trajectory-level success/failure
-        analysis.
-      what_remains_open: Whether benchmark gains and expert judgments align with real
-        scientific discovery utility and generalization beyond small case studies.
-    - line: Human-AI collaboration and interactive research platforms
-      what_it_solves: Provides oversight, intervention, monitoring, rollback, and
-        role customization to improve reliability and usability of multi-agent research
-        loops.
-      what_remains_open: Optimal intervention granularity and generalization beyond
-        limited internal case studies; platform maturity remains an early verification
-        gap.
-    - line: Taxonomy and survey of agentic scientific discovery
-      what_it_solves: Organizes agentic systems by domain and capability, and catalogs
-        evaluation metrics, frameworks, datasets, and reliability or ethical challenges.
-      what_remains_open: Direct empirical validation that these categories predict
-        model behavior or guide design choices is not yet established.
+    - line: Autonomous hypothesis-to-experiment loops
+      what_it_solves: turning generated research hypotheses into executable code changes,
+        simulation modifications, and rerunnable experiments
+      what_remains_open: distinguishing genuinely novel context-specific hypotheses
+        from generic engineering sweeps and novelty miscalibration
+    - line: Evidence-grounded verification and self-correction
+      what_it_solves: reducing fabricated results and silent experimental failures
+        through validity gates, failure attribution, and verifiable reporting
+      what_remains_open: learned or rule-based gates can still miss failures and lack
+        cross-domain external validation
+    - line: Human-AI collaborative research workflow design
+      what_it_solves: deciding where and at what granularity to insert human oversight
+        in multi-agent research pipelines
+      what_remains_open: optimal intervention granularity, scalability beyond small
+        case studies, and generalization across user settings
+    - line: Benchmark and human-baseline evaluation
+      what_it_solves: comparing AI scientists on real scientific datasets, discovery
+        questions, and long-horizon improvement tasks
+      what_remains_open: agreement between proxy metrics and real scientific utility,
+        coverage of diverse domains, and robust human baselines
     consensus:
-    - The field converges on a closed-loop research workflow in which LLM-generated
-      hypotheses or code changes are tested experimentally and later iterations are
-      conditioned on observed outcomes.
-    - Reliability mechanisms such as validity gates, deterministic authority, or grounded
-      reporting are considered necessary because LLM ideation alone can produce silent
-      failures or unsupported claims.
-    - Current agents improve benchmark results or task-specific architectures but
-      are not yet fully autonomous in open-ended scientific discovery or conference-ready
-      writing.
+    - Systems increasingly separate open-ended hypothesis generation from deterministic
+      execution, evaluation, or promotion authority to improve auditability and repeatability.
+    - Current agents can improve baseline metrics and produce runnable artifacts,
+      but evidence suggests gains are often from engineering implementation rather
+      than new scientific insight.
+    - Targeted validity checks and self-correction improve metric-bearing output and
+      result reliability compared with reflection-only baselines.
     disagreements:
-    - 'Correction and verification are implemented differently: external physics/vision
-      gates and deterministic program authorities coexist with LLM-driven debate,
-      reflection, and self-healing.'
-    - 'Evaluation settings differ: domain-specific physical and biological tasks emphasize
-      valid artifacts, while general research benchmarks emphasize broad improvement
-      across many ML topics.'
-    - Interaction modes range from fully autonomous execution to targeted human intervention
-      and interactive supervision, reflecting different assumptions about oversight.
-    - 'Gain interpretation conflicts: one long-horizon testbed attributes most improvement
-      to ML-engineering tricks, while domain-specific systems report discovered model
-      corrections, leaving open how to separate engineering from hypothesis-level
-      progress.'
+    - 'The role and granularity of human oversight differ: some claim targeted human
+      collaboration at high-leverage decisions outperforms full autonomy and exhaustive
+      stepwise oversight, while others push fully autonomous loops with checkable
+      gates.'
+    - 'Evaluation settings differ: some rely on real scientific datasets and human
+      baselines, others on expert judges or benchmark score improvement, and still
+      others on domain-specific physical error.'
+    - 'Verification mechanisms differ: deterministic program authority and source-edit
+      boundaries versus learned vision-language or physics checkers versus constrained
+      self-reporting, each with different failure modes and coverage assumptions.'
     open_questions:
-    - Do these systems produce conceptual scientific insight or mostly optimize engineering
-      choices, and under what evaluation conditions can this be distinguished?
-    - How can domain-specific verification gates and self-correction mechanisms be
-      made robust when some silent failures are missed?
-    - Do current benchmarks and human/expert judgments predict real scientific discovery
-      utility outside the evaluated case studies?
-    - What granularity of human collaboration provides reliability without reverting
-      to exhaustive oversight?
-    - Can research agents generate complete scientific outputs with verified citations
-      and measured results rather than hallucinated or premature claims?
+    - How can evaluation distinguish novel domain-relevant hypotheses from generic
+      engineering optimization?
+    - What verification architecture generalizes across domains without missing silent
+      failures or imposing overly rigid edit boundaries?
+    - How should human oversight be allocated when autonomous research scales beyond
+      a few curated case studies?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 闭环假设生成与执行
-      解决的问题: 将文献、任务诊断和历史失败转化为候选假设或代码变更，并利用执行反馈更新研究方向。
-      尚未覆盖: 生成的变化是否体现领域洞见还是局部工程或超参数优化，以及能否迁移到目标任务之外。
-    - 路线: 自主研究中的验证与自我纠正
-      解决的问题: 通过有效性门控、失败归因和基于测量结果的约束，减少静默失败、伪造输出和失败实验。
-      尚未覆盖: 门控可能漏掉植入失败，多假设归因也可能误定位根因，且开放写作任务仍难保证。
-    - 路线: AI 研究智能体的评测与证据设计
-      解决的问题: 通过任务特定基准、人类基线以及轨迹级成功或失败分析，使自主研究主张具有可比性。
-      尚未覆盖: 基准增益和专家判断是否与真实科学发现效用一致，以及能否泛化到小案例之外。
-    - 路线: 人机协作与交互式研究平台
-      解决的问题: 提供监督、干预、监控、回滚和角色定制，以提升多智能体研究循环的可靠性和可用性。
-      尚未覆盖: 最优干预粒度以及内部案例之外的泛化；平台成熟度仍是早期验证缺口。
-    - 路线: 智能体科学发现的分类与综述
-      解决的问题: 按领域和能力组织智能体系统，梳理评测指标、框架、数据集以及可靠性和伦理挑战。
-      尚未覆盖: 这些分类是否能预测模型行为或指导设计，仍缺少直接实证验证。
+    - 路线: 自主假设到实验闭环
+      解决的问题: 把生成的研究假设转化为可执行代码修改、仿真改动和可重跑实验
+      尚未覆盖: 如何区分真正新颖的情境相关假设与通用工程调优，以及新颖性误判
+    - 路线: 证据驱动的验证与自我纠正
+      解决的问题: 通过有效性门控、失败归因和可验证报告减少虚假结果与静默实验失败
+      尚未覆盖: 学习式或规则式门控仍可能漏检，且缺少跨领域外部验证
+    - 路线: 人机协作研究流程设计
+      解决的问题: 确定在多智能体研究流水线中何时以及以多大粒度插入人类监督
+      尚未覆盖: 最佳干预粒度、能否扩展到小案例之外以及跨用户设置泛化
+    - 路线: 基准与人类基线评测
+      解决的问题: 在真实科学数据、发现性问题和长程改进任务上比较AI科学家
+      尚未覆盖: 代理指标与真实科学效用之间的一致性、多领域覆盖和稳健人类基线
     共识:
-    - 领域内系统收敛于闭环研究流程：LLM 生成假设或代码变更，实验测试后，后续迭代以观测结果作为条件。
-    - 有效性门控、确定性权威或基于事实的报告被视为必要可靠性机制，因为仅靠 LLM 构思可能产生静默失败或无支撑主张。
-    - 当前智能体能在基准或特定任务上改进结果，但尚未实现完全自主的开放科学发现或可提交论文的写作。
+    - 系统越来越多地把开放式假设生成与确定性执行、评测或晋升权威分离，以提升可审计性和可重复性。
+    - 当前智能体能改善基线指标并生成可运行工件，但证据提示收益常来自工程实现而非新的科学洞察。
+    - 有针对性的有效性检查和自我纠正相比仅反思基线能提高带指标输出和结果可靠性。
     分歧:
-    - 纠错和验证的实现不同：外部物理或视觉门控和确定性程序权威，与 LLM 驱动的辩论、反思和自我修复并存。
-    - 评测设置不同：领域特定物理和生物任务强调有效工件，通用研究基准强调跨 ML 主题的广泛改进。
-    - 交互模式不同：存在全自动执行、精准人类干预和交互式监督，隐含着对监督程度的不同假设。
-    - 对增益的解释存在冲突：长周期测试床认为多数改进来自 ML 工程技巧，而领域系统报告发现模型修正，如何区分工程与假设级进展仍未解决。
+    - 对人类监督的作用与粒度有分歧：一些认为在高杠杆决策点精准人机协作优于完全自主和逐步监督，另一些则推进带门控的全自动闭环。
+    - 评测设置不同：有的依赖真实科学数据和人类基线，有的使用专家评审或基准分数改善，还有的采用领域特定物理误差。
+    - 验证机制不同：确定性程序权威和源码编辑边界、学习式视觉语言或物理检查器、以及受约束的自我报告各自隐含不同失效模式与覆盖假设。
     开放问题:
-    - 这些系统是否产出概念性科学洞见，还是主要优化工程选择；应在何种评测条件下区分二者？
-    - 当部分静默失败被漏掉时，如何提高领域特定门控和自我纠正机制的鲁棒性？
-    - 当前基准和人类或专家判断能否预测评估案例之外的真实科学发现效用？
-    - 何种人机协作粒度能在不退回全面逐步监督的情况下提供可靠性？
-    - 研究智能体能否生成带有已验证引用和实测结果、而非幻觉或不成熟主张的完整科学输出？
+    - 如何区分新颖且与领域相关的假设与通用工程优化？
+    - 什么样的验证架构能跨领域泛化，既不漏检静默失败也不施加过严编辑边界？
+    - 当自主研究扩展到少数精选案例之外时，应如何分配人类监督？
   synthesis_status: llm
   generation_notes: []
 - id: experiment_automation
@@ -392,7 +342,7 @@ topics:
   description: Agents that design, execute, monitor, analyze, or iterate experiments,
     including code-based and lab-based experimentation.
   description_zh: ''
-  paper_count: 268
+  paper_count: 269
   top_tags:
   - AI
   - LG
@@ -408,7 +358,7 @@ topics:
     graph_prestige: 0.0
     methodology_quality: 62.1
     recency: 95.2
-    reproducibility: 40.5
+    reproducibility: 40.4
     topical_relevance: 40.0
   top_papers:
   - id: reasflow-assisting-reasoning-centric-scientific-discovery-i-2026
@@ -457,125 +407,101 @@ topics:
     score: 73.9
     url: https://arxiv.org/abs/2606.21024v1
   related_work_outline:
-  - 'Mainstream direction: end-to-end autonomous research agents that turn ideas into
-    code, experiments, results, and manuscripts, with verification or review loops.'
-  - 'Shared research pattern: closed-loop experimentation workflows with modular roles,
-    environment feedback, and memory; evaluation increasingly tests complete discovery
-    cycles rather than fixed leaderboards.'
-  - 'Key differences: success is defined by automated LLM/VLM review, workshop peer
-    review, or virtual task completion, and automation ranges from fully autonomous
-    runs to human-monitored interactive dashboards.'
-  - 'Trend evolution: 2024 established virtual discovery environments and autonomous
-    paper generation; 2025 added a peer-review-accepted AI-generated workshop paper;
-    2026 brought failure-aware memory, interactive teams, and in-the-wild scientific
-    ML benchmark audits within the current frontier.'
-  - 'Open questions: whether gains reflect research insight or engineering tricks,
-    whether proxy reviews match human utility, and how far memory and verification
-    components transfer beyond their evaluation domains.'
+  - 'Mainstream direction: Autonomous agent pipelines are being built to cover the
+    full experiment lifecycle, from hypothesis or idea generation through code execution,
+    result analysis, and paper drafting, often with automated review or verification
+    loops.'
+  - 'Shared research pattern: Most systems coordinate multiple LLM roles or agentic
+    loops and add feedback mechanisms such as internal verification, simulated review,
+    or failure memory to catch errors before presenting results.'
+  - 'Key differences: Evaluation targets differ sharply across simulated discovery
+    tasks, in-the-wild scientific ML benchmark improvements, applied-math theory generation,
+    and interactive multi-agent workflows; evidence ranges from reviewer scores to
+    peer acceptance and expert preference.'
+  - 'Trend evolution: The 2024 evidence introduces broad frameworks and virtual environments,
+    2025 extends toward workshop-level peer review and tree search, and 2026 shifts
+    toward failure-aware memory, dashboard-based infrastructure, and diagnostic testbeds.'
+  - 'Open questions: Whether current gains reflect genuine research novelty or engineering
+    tricks; whether LLM-based review and task completion predict real scientific validity;
+    and whether systems generalize beyond narrow or internally evaluated settings.'
   related_work_outline_zh:
-  - 主流方向：端到端自主研究智能体，覆盖从想法生成、代码/实验执行到结果分析和论文写作，并加入验证或评审回路。
-  - 研究共性：把实验自动化视为闭环智能体流程，包含模块化角色、环境反馈和记忆；评测开始强调完整发现循环而非固定排行榜。
-  - 关键差异：成功的定义分为自动LLM/VLM评审、工作坊同行评审和虚拟任务完成度；自动化程度从全自动运行到人工监控交互式仪表板不等。
-  - 趋势演进：2024年确立虚拟发现环境和自动论文生成，2025年出现同行评审接受的AI生成工作坊论文，2026年在当前前沿内加入失败记忆、交互式团队和真实科学机器学习基准审计。
-  - 开放问题：改进来自研究洞见还是工程技巧；代理评审是否与人类效用一致；记忆与验证组件能否跨出当前评测领域迁移。
+  - 主流方向：构建覆盖实验全生命周期的自主智能体流程，从假设或想法生成、代码执行与结果分析，到论文撰写，并常加入自动评审或验证反馈。
+  - 研究共性：多数系统用多个LLM角色或智能体循环组织工作，并引入内部验证、模拟评审或失败记忆等机制，在结果交付前发现并修正错误。
+  - 关键差异：评测目标明显不同，包括模拟发现任务、真实科学ML基准改进、应用数学理论生成，以及交互式多智能体研究流程；证据从评审得分、同行接受到专家偏好判断不等。
+  - 趋势演进：2024年证据提出总体框架和虚拟环境，2025年推进到工作坊级同行评审与树搜索，2026年转向失败感知记忆、仪表板式基础设施和诊断性评测环境。
+  - 开放问题：当前提升究竟来自真实研究新颖性还是工程技巧；基于LLM的评审和任务完成度能否预测真实科学有效性；系统能否泛化到狭窄或内部评估之外。
   literature_review:
     line_of_work_matrix:
-    - line: Autonomous end-to-end research agents
-      what_it_solves: Running a full experiment lifecycle from idea generation and
-        code execution to analysis and manuscript writing with limited or no human
-        intervention.
-      what_remains_open: 'Consistency is still uncertain: AI Scientist-v2 passed only
-        one of three workshop submissions, and several systems lack stated limitations
-        or external validation beyond ML and applied mathematics.'
-    - line: Scientific discovery benchmark environments
-      what_it_solves: Making agent capabilities comparable across complete discovery
-        cycles, hypothesis tests, and task completion metrics rather than static leaderboard
-        scores.
-      what_remains_open: Strong prior agents still struggle on DISCOVERYWORLD tasks,
-        but virtual/text environments and automatic metrics may not capture real-world
-        scientific contribution or lab constraints.
-    - line: Failure-aware memory and experiment management
-      what_it_solves: Recording failed attempts as explicit, typed negative knowledge
-        so later agents can avoid repeated errors and transfer lessons across related
-        tasks.
-      what_remains_open: Evidence is limited to ScienceAgentBench and nonlinear PDE
-        tasks; generalization to broader experiment types, memory quality, and contamination
-        is unverified.
-    - line: Automated verification and review feedback
-      what_it_solves: Using LLM/VLM-based review and logical audit loops to catch
-        errors before human inspection and score generated scientific papers.
-      what_remains_open: Near-human review evidence is constrained to curated rubrics
-        and workshop-level acceptance; correlation with real human peer review and
-        long-term impact remains unknown.
-    - line: Interactive multi-agent research infrastructure
-      what_it_solves: Organizing research work into customizable multi-agent teams
-        with dashboards, rollback/resume control, and code harnesses that feed execution
-        artifacts back into the loop.
-      what_remains_open: Evaluation covers only five internal AI case studies; the
-        platform is described as an early step and lacks broader cross-domain validation.
+    - line: End-to-end idea-to-paper autonomous research pipelines
+      what_it_solves: Automating hypothesis formation, code writing, experiment execution,
+        visualization, and manuscript drafting as a single loop.
+      what_remains_open: Consistency across multiple runs and domains, peer-review-level
+        rigor beyond workshop examples, and whether generated papers reflect valid
+        scientific contribution.
+    - line: Benchmarked discovery environments and diagnostic testbeds
+      what_it_solves: Providing controllable tasks and metrics for complete discovery
+        cycles or in-the-wild improvement of published scientific ML models.
+      what_remains_open: Whether task completion or leaderboard-style gain corresponds
+        to real discovery quality; novelty miscalibration and engineering shortcut
+        issues remain.
+    - line: Interactive multi-agent research platforms and experiment harnesses
+      what_it_solves: Turning autonomous research into monitorable, role-customizable
+        workflows that connect local codebases and datasets to agent reasoning.
+      what_remains_open: Validation is limited to internal case studies or narrow
+        domains; external and multi-setting reproducibility is not yet established.
+    - line: Failure-aware memory and verification mechanisms
+      what_it_solves: Recording past failures or logical inconsistencies so downstream
+        agents can adopt, reject, or correct them before proposing new experiments.
+      what_remains_open: Transfer of failure knowledge beyond similar PDE or benchmark
+        tasks, and whether verification scales to noisy empirical domains.
     consensus:
-    - Agents can autonomously execute multiple stages of the scientific loop, including
-      hypothesis formation, experiment execution, analysis, and paper writing.
-    - Verification, review, and failure memory improve agent outputs or efficiency;
-      negative knowledge reduces token use while improving success on PDE tasks.
-    - Frontier agents can improve published best models on scientific ML benchmarks,
-      but reported gains are largely engineering improvements rather than domain-level
-      insight.
-    - Human roles persist as oversight, curator, or reviewer; fully autonomous runs
-      are not yet consistently reliable.
+    - Agents can execute at least part of the autonomous experiment cycle in constrained
+      settings.
+    - Feedback, verification, and memory components are widely added to reduce uncorrected
+      failures.
+    - Evaluation is shifting toward full discovery workflows, including experiment
+      quality and final artifacts, rather than isolated model metrics.
     disagreements:
-    - 'Evaluation validity: automated LLM/VLM review, workshop peer review, and benchmark
-      task completion define scientific success differently.'
-    - 'Task scope: applied mathematics reasoning, ML subfields, virtual discovery
-      worlds, and scientific ML benchmarks are not directly comparable.'
-    - 'Automation stance: systems range from fully automated paper generation to interactive
-      dashboards with rollback/resume and memory banks requiring explicit adoption
-      or rejection of past failures.'
-    - 'What counts as scientific progress: one line accepts generated papers and review
-      scores, while another audits whether improvements are novelty-driven or only
-      local engineering sweeps.'
+    - Systems differ on whether success is shown by simulated review scores, peer
+      acceptance, benchmark improvement, or human-judge preference.
+    - Some evidence treats generated outputs as near-human research contributions,
+      while a diagnostic study attributes gains mainly to ML-engineering tricks rather
+      than research insight.
+    - Deployment varies from fully autonomous pipelines to human-in-the-loop, dashboard-monitored
+      multi-agent teams.
     open_questions:
-    - How can evaluation separate research-level novelty from engineering tricks when
-      long-horizon scientific ML benchmark audits report gains almost entirely from
-      the latter?
-    - Will automated reviewer scores and virtual task completion predict human peer
-      review, real lab reproducibility, or downstream scientific utility?
-    - Do failure-aware memory and verification loops transfer beyond ScienceAgentBench,
-      PDE settings, applied mathematics, or ML domains?
-    - What failure modes and safety controls are needed for fully autonomous experiment
-      agents that generate, run, and review their own experiments?
+    - Do current improvements represent robust scientific novelty or overfitted engineering
+      sweeps and task-specific heuristics?
+    - Can LLM-based review and automated task metrics substitute for external reproducibility
+      and real-world validity?
+    - How well do failure memory and verification mechanisms transfer to domains beyond
+      internal case studies or similar PDE tasks?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 端到端自主研究智能体
-      解决的问题: 在有限或零人工干预下完成从想法生成、代码执行、实验分析到论文撰写的完整研究生命周期。
-      尚未覆盖: 一致性仍不确定：AI Scientist-v2 仅三篇中一篇通过工作坊评审；多个系统缺少明确局限性或跨ML、应用数学外的外部验证。
-    - 路线: 科学发现评测环境
-      解决的问题: 通过完整发现循环和任务完成指标，让自动化科学发现智能体的能力可比较，而不是只看静态排行榜。
-      尚未覆盖: 强基线在 DISCOVERYWORLD 上仍表现困难；虚拟/文本环境与自动指标未必对应真实科学贡献或实验室约束。
-    - 路线: 失败感知记忆与实验管理
-      解决的问题: 把失败尝试转化为显式有类型的负知识，避免重复错误并在相关任务间迁移经验。
-      尚未覆盖: 证据限于 ScienceAgentBench 和非线性偏微分方程任务；更广实验类型、记忆质量与污染问题未验证。
-    - 路线: 自动验证与评审反馈
-      解决的问题: 用LLM/VLM评审或逻辑审计回路在人工检查前发现错误并评估生成论文质量。
-      尚未覆盖: 近人类评审证据受限于评分标准和工作坊场景；与真实人类同行评审和长期影响的相关性未知。
-    - 路线: 交互式多智能体研究基础设施
-      解决的问题: 把研究工作组织成可定制多智能体团队，提供仪表板监控、回滚/恢复和代码工具，把执行工件反馈到研究循环。
-      尚未覆盖: 评估仅覆盖五个内部AI案例，平台被描述为早期步骤，缺少跨领域验证。
+    - 路线: 端到端从想法到论文的自主研究流程
+      解决的问题: 自动完成假设形成、代码编写、实验执行、可视化和手稿撰写等完整循环。
+      尚未覆盖: 多轮运行与跨领域一致性、超过工作坊示例的同行评审严格性，以及生成论文是否代表有效科学贡献尚不明确。
+    - 路线: 基准化发现环境与诊断性评测集
+      解决的问题: 提供可控任务和指标，评估完整发现循环或在真实设置中改进已发表科学机器学习模型。
+      尚未覆盖: 任务完成度或排行榜提升是否对应真实发现质量；新颖性误判和工程捷径问题仍未解决。
+    - 路线: 交互式多智能体研究平台与实验工具链
+      解决的问题: 把自主研究转化为可监控、角色可定制的工作流，并连接本地代码库和数据集。
+      尚未覆盖: 验证局限于内部案例或狭窄领域；跨外部环境和多设置可复现性尚未建立。
+    - 路线: 失败感知记忆与验证机制
+      解决的问题: 记录历史失败或逻辑不一致，使下游智能体在提出新实验前采纳、拒绝或纠正这些信息。
+      尚未覆盖: 失败知识能否迁移到相似偏微分方程或基准之外，以及验证机制能否扩展到噪声较大的实证领域。
     共识:
-    - 智能体可自主执行科学循环的多个阶段，包括提出假设、执行实验、分析结果和撰写论文。
-    - 验证、评审和失败记忆能改善输出或效率；负知识在减少token使用的同时提升偏微分方程任务成功率。
-    - 前沿智能体能在部分科学机器学习基准上超过既有最优模型，但报告收益主要来自工程技巧而非领域洞察。
-    - 人类仍以监督者、策展者或评审者角色存在，完全自主运行尚未稳定可靠。
+    - 在受限环境中，智能体至少能完成自主实验循环的一部分。
+    - 反馈、验证和记忆组件被广泛引入，以减少未被纠正的失败。
+    - 评测正在从孤立模型指标转向包含实验质量和最终产物的完整研究流程。
     分歧:
-    - 评测效度不同：自动LLM/VLM评审、工作坊同行评审和基准任务完成度对科学成功的定义不同。
-    - 任务范围跨度大：应用数学推理、机器学习子领域、虚拟发现世界与科学机器学习基准难以直接比较。
-    - 自动化立场不同：从全自动论文生成，到带监控与回滚的交互式平台，再到需要显式采纳/拒绝失败记忆的机制。
-    - 对科学进展的定义不同：一方接受生成论文与评审分数，另一方审计改进是否只是局部工程扫描而非新颖洞见。
+    - 系统在成功证据上不一致，有的依赖模拟评审得分，有的依赖同行接受、基准改进或专家偏好判断。
+    - 部分证据将生成结果视为接近人类的研究贡献，而诊断研究认为提升主要来自机器学习工程技巧而非研究洞察。
+    - 部署方式从全自动流程到人工参与的、仪表板监控的多智能体团队不等。
     开放问题:
-    - 当长程科学机器学习基准审计报告收益几乎全部来自工程技巧时，评测如何区分研究级新颖性与局部工程改进？
-    - 自动评审分数和虚拟任务完成度能否预测人类同行评审、真实实验室可复现性或下游科学效用？
-    - 失败感知记忆和验证回路能否在 ScienceAgentBench、偏微分方程、应用数学或机器学习之外迁移？
-    - 面向可自主生成、运行和评审实验的智能体，需要哪些失效模式与安全控制？
+    - 当前改进是否代表稳健的科学新颖性，还是过度拟合的工程搜索和任务特定启发式？
+    - 基于LLM的评审和自动任务指标能否替代外部可复现性与真实世界有效性？
+    - 失败记忆和验证机制在内部案例或相似偏微分方程任务之外能迁移多远？
   synthesis_status: llm
   generation_notes: []
 - id: ai_scientist_systems
@@ -584,7 +510,7 @@ topics:
   description: End-to-end autonomous research agents that combine ideation, experimentation,
     analysis, and manuscript generation.
   description_zh: ''
-  paper_count: 565
+  paper_count: 569
   top_tags:
   - AI
   - LG
@@ -598,10 +524,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 58.1
-    recency: 95.6
-    reproducibility: 40.7
-    topical_relevance: 37.4
+    methodology_quality: 58.0
+    recency: 95.7
+    reproducibility: 40.6
+    topical_relevance: 37.3
   top_papers:
   - id: reasflow-assisting-reasoning-centric-scientific-discovery-i-2026
     title: 'ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied
@@ -651,131 +577,101 @@ topics:
     score: 76.9
     url: https://arxiv.org/abs/2504.08066v1
   related_work_outline:
-  - 'Mainstream direction: building end-to-end autonomous research agents that chain
-    ideation, code/experiment execution, analysis, and manuscript generation, increasingly
-    coupled with automated review or verification.'
-  - 'Shared research pattern: LLM-backed agentic loops propose hypotheses, run experiments,
-    write papers, and rely on some automated evaluator; verification gates or controlled
-    benchmarks are added to make claims more defensible.'
-  - 'Key differences: general-purpose ML discovery pipelines vs domain-specific agents
-    with mathematical or physical verification gates; evaluation targets span generated-paper
-    review, simulated task completion, and evidence maturity on blind tasks; interaction
-    ranges from fully autonomous to PI/grad-student collaboration.'
-  - 'Trend evolution: from 2024 end-to-end frameworks and discovery benchmark environments,
-    to 2025 workshop-level peer-reviewed generation via agentic tree search, to 2026
-    domain-specific verification and evidence-grounded evaluation; emphasis shifts
-    from producing papers to auditing scientific validity.'
-  - 'Open questions: whether automated reviewers align with real peer-review utility;
-    reliability of silent-failure detection; base-model vs agent-design attribution;
-    standardized evidence maturity across domains; cross-model and limitation evidence
-    remains a verification gap.'
+  - 'Mainstream direction: end-to-end autonomous research agents that couple ideation,
+    code or experiment execution, analysis, verification, and manuscript generation
+    into one system.'
+  - 'Shared research pattern: use frontier language models as the backbone, add domain
+    tools or simulations, and introduce an automated reviewer or validity gate before
+    claims are accepted.'
+  - 'Key differences: domain-specific physics/logic verification versus general LLM
+    review; simulated task evaluation versus blinded evidence maturity versus real
+    workshop peer review; fixed retrieval versus tree search versus parallel hypothesis
+    search.'
+  - 'Trend evolution: within the 2024-2026 frontier, work moves from general open-ended
+    frameworks and discovery environments toward domain-aware verification, agentic
+    search, and blinded evidence-grounded evaluation.'
+  - 'Open questions: whether automated gates detect silent failures, whether LLM judges
+    measure real scientific validity, and whether outputs contain controls, robustness,
+    falsifiability, and reproducible generalization.'
   related_work_outline_zh:
-  - 主流方向：构建端到端自主科研智能体，串联想法生成、代码/实验执行、分析和论文撰写，并逐步加入自动评审或验证。
-  - 研究共性：LLM驱动的智能体循环提出假设、运行实验、撰写论文，并依赖自动评估；为提升可辩护性加入验证门控或受控基准。
-  - 关键差异：通用机器学习发现流程 vs 面向应用数学或计算流体动力学的领域验证智能体；评测目标包括生成论文评审、模拟任务完成和盲任务证据成熟度；交互模式包含全程自主与PI/研究生式协作。
-  - 趋势演进：从2024年端到端框架和发现基准环境，到2025年通过智能体树搜索实现工作坊级同行评审，再到2026年领域验证和证据锚定评测；重点从生成论文转向验证科学有效性。
-  - 开放问题：自动评审是否对齐真实同行评审效用；静默失败检测可靠性；性能有多少来自基座模型而非智能体设计；跨领域证据成熟度如何标准化；跨模型和局限性证据仍存在验证缺口。
+  - 主流方向：构建端到端自主研究智能体，把构思、代码或实验执行、分析、验证和手稿写作整合为一条流水线。
+  - 研究共性：以大型语言模型为骨干，接入领域工具或仿真环境，并在主张被接受前引入自动评审或有效性门控。
+  - 关键差异：领域物理/逻辑验证与通用LLM审查不同；虚拟任务、盲化证据评测与真实工作坊投稿不同；检索增强、树搜索与并行假设搜索不同。
+  - 趋势演进：在2024-2026前沿内，从通用开放式框架和发现环境走向领域感知验证、智能体搜索和盲化证据评估。
+  - 开放问题：自动门控能否发现静默失败，LLM评审是否衡量真实科学有效性，以及输出是否具备对照、稳健性、可证伪性和可复现泛化。
   literature_review:
     line_of_work_matrix:
-    - line: End-to-end discovery pipelines
-      what_it_solves: Integrating idea generation, experiment execution, result visualization,
-        manuscript writing, and simulated review into one autonomous loop.
-      what_remains_open: Success or acceptance rate is inconsistent; validation remains
-        at workshop level rather than full peer review; results depend on automated
-        review acceptance.
-    - line: Domain-specific discovery agents with verification
-      what_it_solves: Grounding autonomous workflows in mathematical or physics constraints
-        and adding verification gates to detect logical or flow-field failures before
-        writing.
-      what_remains_open: Gates still miss some planted silent failures; evidence is
-        limited to specific domains and limited baselines; cross-domain generalization
-        is not established.
-    - line: Simulated environments and evaluation tasks
-      what_it_solves: Providing controlled tasks and automatic metrics for complete
-        discovery cycles and evidence maturity without relying on hidden target reproduction.
-      what_remains_open: Strong agents still struggle on discovery tasks; some results
-        rely on a single frozen base model; proxy metrics may not equal real scientific
-        utility.
-    - line: Automated review and evidence evaluation
-      what_it_solves: Scoring generated papers or agent claims with LLM/VLM judges
-        and making evaluation repeatable and lower-cost.
-      what_remains_open: Judges are only near-human proxies; they do not guarantee
-        external validity and may overlook missing controls, robustness, and falsifiability.
-    - line: Reproducible system stacks and artifacts
-      what_it_solves: Turning standalone agent ideas into runnable open-source workflows
-        or framework artifacts.
-      what_remains_open: Evidence of external validation across hardware, datasets,
-        and user settings remains sparse; some reports lack explicit limitation or
-        replication details.
+    - line: End-to-end autonomous research agent systems
+      what_it_solves: turning ideation, experiment execution, analysis, and manuscript
+        generation into a runnable pipeline with minimal human intervention
+      what_remains_open: reliability and consistency beyond selected domains or workshop-level
+        demonstrations, and separation of writing fluency from scientific validity
+    - line: Domain-aware verification and validity gates
+      what_it_solves: catching silent failures and internally fluent but physically
+        or logically invalid claims before results are accepted or written
+      what_remains_open: missed failures, dependence on domain-specific checks, and
+        lack of evidence that gates cover controls, robustness, and falsifiability
+    - line: Discovery environments and evidence-maturity benchmarks
+      what_it_solves: making autonomous discovery agents comparable through tasks,
+        frozen data, blind objectives, and automatic or rubric-based scoring
+      what_remains_open: whether proxy metrics and LLM judges agree with real scientific
+        utility, and whether results generalize across base models and domains
+    - line: Iterative search and self-improvement mechanisms
+      what_it_solves: moving beyond fixed templates toward hypothesis exploration,
+        knowledge retrieval, and progressive experiment selection
+      what_remains_open: whether search produces genuinely novel, defensible discoveries
+        or mostly improves surface completeness on selected cases
     consensus:
-    - Current agents can perform the full ideation-to-manuscript loop and produce
-      documented analyses at low cost.
-    - Automated evaluators are widely used because human review does not scale, but
-      they remain proxy signals.
-    - Verification gates and controlled benchmark tasks make scientific claims more
-      defensible than unverified generation.
-    - 'Systems still broadly lack reliable scientific judgment: controls, robustness
-      checks, falsifiability, and generalization are weak or unreported.'
-    - Missing cross-model and cross-domain reproducibility evidence is a recurring
-      verification gap.
+    - End-to-end systems increasingly combine idea formation, execution, analysis,
+      and writing inside one agentic workflow.
+    - Automated verification or reviewer gates are treated as necessary because generated
+      outputs can be fluent while lacking scientific validity.
+    - Current demonstrations are narrow, relying on selected tasks, curated rubrics,
+      simulated environments, or workshop-level validation rather than broad external
+      evidence.
     disagreements:
-    - Some work pursues general-purpose autonomous discovery across ML subfields,
-      while other work embeds domain-specific mathematical or physical constraints.
-    - 'Evaluation target differs: paper review acceptance vs task completion in simulated
-      environments vs evidence maturity on blind frozen data, changing what counts
-      as success.'
-    - 'Interaction mode differs: fully autonomous operation vs a PI/grad-student human-AI
-      division of labor.'
-    - 'Supervision signal differs: internal LLM/VLM review, visual-physics gates,
-      or hidden peer-reviewed study tasks.'
-    - Deployment setting ranges from low-cost ML subfields and virtual text environments
-      to applied mathematics and computational fluid dynamics.
+    - 'Verification emphasis differs: logical coherence auditing, physics-aware rendered-result
+      inspection, and LLM-based evidence-maturity or peer-review scoring impose different
+      validity checks.'
+    - 'Evaluation setting differs: simulated text-based discovery tasks, blinded peer-reviewed
+      study data, and actual workshop paper submission create different pressures
+      and credibility levels.'
+    - 'Exploration strategy differs: retrieval-augmented fixed pipelines, progressive
+      agentic tree search, and domain-specific parallel hypothesis search trade openness
+      for controllability.'
     open_questions:
-    - Do automated reviewer or judge scores predict real peer-review outcomes or scientific
-      utility?
-    - Can a single verification gate reliably detect silent failures across different
-      domains without excessive miss rates?
-    - How much of observed performance comes from the base model rather than the agent
-      architecture, given coding agents show no reliable pairwise separation?
-    - What evaluation protocol can certify that an agent produced new knowledge rather
-      than only documented reproducible analysis?
-    - How do these systems generalize beyond the reported domains, base models, and
-      available artifacts?
+    - Can current verification gates reliably detect silent failures outside their
+      training domains instead of missing only a few planted cases?
+    - Do automated reviewers evaluate scientific evidence quality and judgment, or
+      mainly the completeness and coherence of analysis artifacts?
+    - How can systems demonstrate novel discoveries with controls, robustness, falsifiability,
+      and generalization rather than only competent analysis execution and documentation?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 端到端发现流水线
-      解决的问题: 将想法生成、实验执行、结果可视化、论文撰写和模拟评审整合到一条自主循环中。
-      尚未覆盖: 成功或接受率不稳定；验证主要停留在workshop级别而非完整同行评审；结果依赖自动评审接受阈值。
-    - 路线: 带验证的领域专用发现智能体
-      解决的问题: 将自主工作流约束在数学或物理规则内，并用验证门控在写作前检测逻辑或流场错误。
-      尚未覆盖: 门控仍会漏掉部分植入的静默失败；证据限于特定领域和有限基线；跨领域泛化尚未建立。
-    - 路线: 模拟环境与评测任务
-      解决的问题: 通过受控任务和自动指标评估完整发现循环和证据成熟度，避免仅复现隐藏目标。
-      尚未覆盖: 强智能体在发现任务上仍表现困难；部分结果基于单一冻结基座模型；代理指标未必等于真实科学效用。
-    - 路线: 自动评审与证据评估
-      解决的问题: 用LLM/VLM评审器对生成论文或智能体主张打分，并将评估变为可重复且低成本。
-      尚未覆盖: 评审器只是近人类代理；不能保证外部效度，可能忽略缺失的对照、稳健性和可证伪性。
-    - 路线: 可复现系统栈与工件
-      解决的问题: 把单点智能体想法转化为可运行的开源工作流或框架工件。
-      尚未覆盖: 跨硬件、数据集和用户设置的外部验证证据稀疏；部分工作缺少明确局限或复现细节。
+    - 路线: 端到端自主研究智能体系统
+      解决的问题: 把问题构思、实验执行、分析和手稿写作整合为一条可运行流程，减少人工干预
+      尚未覆盖: 在选定领域或工作坊级演示之外的可靠性与一致性，以及写作流畅性与科学有效性之间的区分
+    - 路线: 领域感知验证与有效性门控
+      解决的问题: 在结果被接受或写入前，捕获静默失败以及表面通顺但物理或逻辑无效的主张
+      尚未覆盖: 漏检失败、依赖领域特定检查，以及门控是否覆盖对照、稳健性和可证伪性仍缺少证据
+    - 路线: 发现环境与证据成熟度基准
+      解决的问题: 通过任务、冻结数据、盲化目标和自动或评分标准，让自主发现智能体之间可比
+      尚未覆盖: 代理指标和LLM评审是否与真实科学效用一致，以及结果能否跨基座模型和领域泛化
+    - 路线: 迭代搜索与自我改进机制
+      解决的问题: 从固定模板走向假设探索、知识检索和渐进式实验选择
+      尚未覆盖: 搜索是否产生真正新颖且可辩护的发现，还是仅在选定案例上提升表面完整度
     共识:
-    - 现有智能体能够在低成本和较少人工干预下完成从构思到论文的完整循环，并给出可审计的分析记录。
-    - 自动评审被广泛用于扩展评估，但仍是近人类代理信号。
-    - 验证门控和受控基准任务使科学主张比无验证生成更具可辩护性。
-    - 系统仍普遍缺乏可靠的科研判断：对照、稳健性检查、可证伪性和泛化性不足或未报告。
-    - 跨基座模型和跨领域的可复现性证据仍是一个常见验证缺口。
+    - 端到端系统普遍把想法形成、执行、分析和写作纳入同一个智能体工作流。
+    - 自动验证或评审门控被认为必要，因为生成内容可能表达流畅但缺乏科学有效性。
+    - 当前演示仍较窄，依赖选定任务、策划评分、仿真环境或工作坊级验证，而非广泛的外部证据。
     分歧:
-    - 一部分工作追求通用机器学习发现的自主性，另一部分则嵌入应用数学或计算流体动力学的领域约束。
-    - 评测目标不同：论文评审接受度、模拟环境任务完成度、盲任务证据成熟度；这会改变对成功的判定。
-    - 交互模式不同：全程自主运行与PI/研究生式人机协作并存。
-    - 监督信号不同：内部LLM/VLM评审、视觉物理门控或隐藏同行评审任务。
-    - 部署场景从低成本ML子领域和虚拟文本环境，延伸到应用数学与计算流体动力学。
+    - 验证重点不同：逻辑一致性审计、物理感知的可视化检查，以及基于LLM的证据成熟度或同行评审评分施加了不同的有效性约束。
+    - 评测场景不同：仿真文本发现任务、盲化同行研究数据和真实工作坊投稿造成不同的压力与可信度差异。
+    - 探索策略不同：检索增强固定流水线、渐进式智能体树搜索和领域特定并行假设搜索在开放性与可控性上取舍不同。
     开放问题:
-    - 自动评审或裁判得分能否预测真实同行评审结果或科学效用？
-    - 单一验证门控能否在不同领域可靠检测静默失败，同时避免过高漏检率？
-    - 在编码智能体之间无可区分差异的情况下，观察到的性能有多少应归因于基座模型而非智能体设计？
-    - 何种评测协议能证明智能体产生了新知识，而不只是完成了可复现分析？
-    - 这些系统在既有报告之外的领域、基座模型和工件可得性下如何泛化？
+    - 现有验证门控能否在训练领域之外可靠识别静默失败，而不只是漏检少数植入案例？
+    - 自动评审器衡量的是科学证据质量与判断力，还是主要衡量分析工件和文本的完整与连贯？
+    - 系统如何证明产出具备对照、稳健性、可证伪性和泛化性的新发现，而非仅展示分析执行和文档记录能力？
   synthesis_status: llm
   generation_notes: []
 - id: writing_and_communication
@@ -784,7 +680,7 @@ topics:
   description: Automatic paper writing, manuscript drafting, scientific reporting,
     peer review assistance, and research communication.
   description_zh: ''
-  paper_count: 409
+  paper_count: 415
   top_tags:
   - AI
   - LG
@@ -798,10 +694,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 51.1
-    recency: 95.0
-    reproducibility: 40.3
-    topical_relevance: 33.4
+    methodology_quality: 51.0
+    recency: 95.1
+    reproducibility: 40.2
+    topical_relevance: 33.2
   top_papers:
   - id: reasflow-assisting-reasoning-centric-scientific-discovery-i-2026
     title: 'ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied
@@ -850,118 +746,105 @@ topics:
     score: 74.0
     url: https://arxiv.org/abs/2606.31478v1
   related_work_outline:
-  - 'Mainstream direction: End-to-end autonomous research agents that ideate, execute
-    experiments, verify results, and generate complete manuscripts rather than isolated
-    text polishing.'
-  - 'Shared research pattern: Multi-agent LLM pipelines treat writing as the final
-    reporting stage of a broader discovery loop, with verification and grounding to
-    reduce invalid claims.'
-  - 'Key differences: Systems vary by domain-specific verification, human oversight
-    granularity, evaluation from rubric scores to peer review, and reproducibility
-    artifacts.'
-  - 'Trend evolution: Work moves from comprehensive automation toward specialized
-    verification gates, targeted human-AI collaboration, and failure-attribution correction
-    within 2024-2026.'
-  - 'Open questions: Whether generated papers show real scientific utility beyond
-    simulated review, how verification gaps generalize, and which oversight levels
-    are necessary remain unresolved.'
+  - 'Mainstream direction: End-to-end autonomous scientific discovery integrated with
+    manuscript generation, from ideation, code execution, and experiments through
+    paper drafting and simulated review.'
+  - 'Shared research pattern: Multi-agent workflows assign distinct roles to generation,
+    execution, verification, and reporting, while adding constraints against hallucinated
+    results, citations, or figures.'
+  - 'Key differences: Systems vary in autonomy level, whether they use domain-specific
+    verification gates or general logical checks, and whether success is measured
+    by benchmark scores, workshop review, or domain metrics.'
+  - 'Trend evolution: Visible evidence moves from a 2024 proof-of-concept framework,
+    to 2025 workshop-level peer acceptance, to 2026 domain-bound, human-collaborative,
+    and failure-aware systems; earlier evidence is not visible in this packet.'
+  - 'Open questions: Whether simulated review predicts external scientific value,
+    how much gain comes from writing rather than execution or verification, and how
+    to reduce inconsistency in fully autonomous manuscripts.'
   related_work_outline_zh:
-  - 主流方向：端到端自主研究智能体，完成构思、实验、验证并生成完整论文，而非孤立文本润色。
-  - 研究共性：多智能体大模型流水线将写作视为发现循环的最终报告阶段，并通过验证与事实约束减少无效主张。
-  - 关键差异：系统在领域特定验证、人类监督粒度、从评分到同行评审的评测目标以及可复现工件上存在差异。
-  - 趋势演进：2024年至2026年间从前沿自动化走向专用验证门控、精准人机协作与失败归因纠错。
-  - 开放问题：生成论文是否具备超越模拟评审的真实科学效用、验证缺口如何泛化、以及所需人为监督水平仍未解决。
+  - 主流方向：将端到端自主科学发现与论文写作、评审模拟打包，从想法、代码、实验延伸到完整稿件生成。
+  - 研究共性：多智能体流水线分工完成生成、执行、验证和报告，并普遍加入约束以抑制伪造数字、引用和图表。
+  - 关键差异：系统在完全自主程度、领域特定验证与通用逻辑检查、以及基准、工作坊评审或领域指标等评测目标上不同。
+  - 趋势演进：可见证据从2024年概念验证，到2025年工作坊级同行接受，再到2026年领域绑定、人机协作和失败感知系统；更早证据在本数据包中不可见。
+  - 开放问题：模拟评审能否预测外部科学价值，收益中有多少来自写作而非执行或验证，以及如何降低全自主稿件的不稳定性。
   literature_review:
     line_of_work_matrix:
-    - line: End-to-end autonomous research and manuscript generation
-      what_it_solves: Converts a research goal into code, experiments, figures, and
-        full paper text with minimal human intervention.
-      what_remains_open: Whether outputs are defensible beyond simulated review; workshop
-        acceptance is inconsistent and full conference-level readiness remains unproven.
-    - line: Domain-specific verification-gated scientific writing
-      what_it_solves: Embeds physics, logical, or literature checks into drafting
-        so generated claims are less likely to be physically or mathematically invalid.
-      what_remains_open: Verification gates still miss some silent failures and have
-        been demonstrated mainly in narrow CFD or applied mathematics cases.
-    - line: Human-AI collaborative authoring and targeted oversight
-      what_it_solves: Reduces fabricated numbers and hallucinated citations by verifiable
-        reporting and structured human intervention at high-leverage decision points.
-      what_remains_open: Optimal intervention modes are not fully formalized; evaluation
-        on experiment-stage benchmarks may not transfer to long-horizon writing.
-    - line: Failure attribution and self-correcting report generation
-      what_it_solves: Diagnoses execution or writing failures through multi-hypothesis
-        causal reasoning and constrains draft results to measured values.
-      what_remains_open: Fully autonomous conference-ready writing remains unsolved;
-        measured gains concentrate in code execution rather than final manuscript
-        quality.
-    - line: Automated review and rubric-based paper evaluation
-      what_it_solves: Provides scalable assessment of AI-generated manuscripts through
-        LLM rubrics, simulated review, or peer-review thresholds.
-      what_remains_open: Agreement between rubric scores and real scientific utility
-        or consistent peer acceptance is not established.
+    - line: End-to-end autonomous discovery-to-manuscript workflows
+      what_it_solves: Turning a minimal research prompt into generated hypotheses,
+        code, experiments, visualizations, and full paper drafts while simulating
+        review to scale paper production.
+      what_remains_open: 'Output consistency is weak: acceptance evidence is narrow
+        and often based on LLM-rubric or partial peer review, with limited external
+        validation of scientific quality or reproducibility.'
+    - line: Domain-grounded generation with physical or visual verification gates
+      what_it_solves: Binding manuscript and figure content to verified simulation
+        outputs in specialized domains such as computational fluid dynamics.
+      what_remains_open: Silent-failure detection is still imperfect, and evidence
+        rests on a single domain metric, leaving cross-domain generality and verification
+        coverage unresolved.
+    - line: Human-AI collaborative research reporting
+      what_it_solves: Reducing fabricated numbers and citations through verifiable
+        reporting and targeted human intervention at high-leverage decision points
+        rather than full autonomy.
+      what_remains_open: Optimal intervention modes and human cost tradeoffs remain
+        untested across multiple domains and long-horizon research tasks.
+    - line: Failure attribution and self-correction for research artifacts
+      what_it_solves: Diagnosing failed experiments, routing corrections to the right
+        stage, and grounding reports in measured values to improve artifact quality
+        and output completeness.
+      what_remains_open: Conference-ready fully autonomous writing remains unresolved,
+        and failure modes such as implementation drift, memory degradation, and weak
+        scientific taste are only partially addressed.
     consensus:
-    - LLM-based multi-agent systems can cover ideation, execution, verification, and
-      manuscript generation in a unified pipeline.
-    - Verification or grounding components are considered necessary to prevent fabricated
-      metrics, invalid claims, and hallucinated citations.
-    - Human involvement is shifting from exhaustive step-by-step oversight toward
-      targeted intervention or internal verification loops.
-    - Automated review and rubric-based scoring are common evidence mechanisms, but
-      human or workshop acceptance remains limited and unstable.
+    - Manuscript generation is usually embedded in a broader autonomous research pipeline
+      rather than evaluated as an isolated writing capability.
+    - Systems add verification, gatekeeping, or reporting constraints to prevent fabricated
+      results, citations, figures, or invalid experimental claims from entering drafts.
+    - Evaluation mixes LLM-based review, partial peer acceptance, and task-specific
+      metrics; no standardized external benchmark covers the full research-writing
+      workflow.
     disagreements:
-    - Verification strategy ranges from domain-specific perception checks on physics
-      fields to internal logical proof audits to grounded reporting against measured
-      values.
-    - 'Human interaction modes differ substantially: full autonomy, principal-investigator/graduate-student
-      collaboration, and multiple intervention levels with targeted oversight.'
-    - Evaluation targets diverge between physical error reduction on domain tasks,
-      benchmark success rates, LLM rubric scores, and peer-review acceptance.
-    - Domain scope varies from applied mathematics and computational fluid dynamics
-      to general machine learning subfields and experiment-stage research benchmarks.
+    - Full autonomy is treated as a scalable production mechanism in some systems,
+      while others argue that targeted human collaboration at key decisions outperforms
+      both full autonomy and exhaustive oversight.
+    - General logical or internal verification loops differ from domain-specific visual/physics
+      gates, changing which silent failures can be caught before writing.
+    - Success is measured by different targets such as workshop peer acceptance, LLM-rubric
+      score, benchmark improvement, or a domain-specific metric, making reported results
+      difficult to compare.
     open_questions:
-    - Can domain-specific verification gates generalize beyond the demonstrated CFD
-      and applied mathematics settings while reducing missed failures?
-    - What evidence would demonstrate that generated manuscripts provide real scientific
-      utility rather than only passing simulated or workshop peer review?
-    - How much of reported improvement comes from the base language model, the verification
-      architecture, or task-specific priors?
-    - Which human intervention modes yield reliable and reproducible autonomous writing
-      over long-horizon, multi-domain research?
-    - How can systems close the gap between producing metrics-bearing outputs and
-      producing conference-ready, scientifically sound manuscripts?
+    - Does LLM-based or simulated review predict human peer acceptance and long-term
+      research impact for generated manuscripts?
+    - How much of reported improvement comes from the writing and reporting layer
+      rather than code execution, experiment design, or domain-specific verification?
+    - Can failure attribution and targeted human feedback reduce long-horizon failure
+      modes outside the benchmark domains shown in the available evidence?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 端到端自主研究与论文生成
-      解决的问题: 将研究目标转化为代码、实验、图表和完整论文文本，尽量降低人工干预。
-      尚未覆盖: 输出能否在模拟评审之外站得住脚；工作坊接受结果不一致，完整会议级准备度尚未验证。
-    - 路线: 领域特定验证门控下的科学写作
-      解决的问题: 在起草中嵌入物理、逻辑或文献检查，降低生成内容出现物理或数学无效主张的概率。
-      尚未覆盖: 验证门控仍会遗漏部分静默失败，且主要在狭窄的CFD或应用数学案例中展示。
-    - 路线: 人机协作写作与精准监督
-      解决的问题: 通过可验证报告和高杠杆决策点的结构化人工干预，减少伪造数字与幻觉引用。
-      尚未覆盖: 最优干预模式尚未完全形式化；实验阶段基准上的评估可能无法迁移到长程写作任务。
-    - 路线: 失败归因与自我纠正的报告生成
-      解决的问题: 通过多假设因果诊断定位执行或写作失败，并将草稿结果约束为实际测量值。
-      尚未覆盖: 完全自主的会议级写作仍未解决；已测得的提升集中在代码执行而非最终论文质量。
-    - 路线: 自动评审与基于评分标准的论文评估
-      解决的问题: 通过大模型评分标准、模拟评审或同行评审阈值，对AI生成论文进行可扩展评估。
-      尚未覆盖: 评分标准与真实科学效用、稳定同行接受之间的一致性尚未建立。
+    - 路线: 端到端自主发现到论文写作流程
+      解决的问题: 把极简研究提示转化为假设、代码、实验、可视化和完整论文草稿，并以模拟评审扩展论文产出。
+      尚未覆盖: 输出一致性不足，接受证据较窄且多依赖LLM评分或部分同行评审，科学质量与可复现性缺乏外部验证。
+    - 路线: 结合领域验证门控的生成与写作
+      解决的问题: 在计算流体等专业领域将手稿内容和图表绑定到已验证的仿真结果。
+      尚未覆盖: 静默失败检测仍会漏检，证据只来自单一领域指标，跨领域一般性和验证覆盖率未解决。
+    - 路线: 人机协作式研究报告生成
+      解决的问题: 通过可验证报告和在高杠杆决策点进行定向人工介入，减少伪造数字和引用。
+      尚未覆盖: 最优介入模式和人力成本权衡尚未在多个领域与长程研究任务中验证。
+    - 路线: 失败归因与科研产物自纠正
+      解决的问题: 定位失败实验原因，将纠正路由到正确阶段，并约束报告基于实测值，以提高工件质量和输出完整性。
+      尚未覆盖: 会议级全自主写作仍然困难，实现漂移、记忆退化和科学品味薄弱等失败模式仅被部分解决。
     共识:
-    - 大模型多智能体系统能够统一覆盖构思、执行、验证和论文生成流水线。
-    - 验证或事实约束组件被视为防止伪造指标、无效主张与幻觉引用的必要部分。
-    - 人工参与从逐步监督转向精准干预或内部验证循环。
-    - 自动评审和评分标准是常见证据机制，但人类或工作坊接受仍有限且不稳定。
+    - 论文生成通常被嵌入更广泛的自主研究流水线，而不是作为独立写作能力单独评估。
+    - 系统普遍加入验证、门控或报告约束，以防止伪造结果、引用、图表或无效实验结论进入草稿。
+    - 评测混合LLM评审、部分同行接受和任务指标，缺少覆盖完整科研写作流程的标准化外部基准。
     分歧:
-    - 验证策略不同，从物理场的领域特定感知检查，到逻辑证明的内部审计，再到基于测量值的事实约束报告。
-    - 人机交互模式差异显著，包括完全自主、首席研究员与研究生协作，以及多级干预和精准人工监督。
-    - 评测目标不同，分别聚焦领域任务物理误差、基准成功率、大模型评分标准和同行评审接受。
-    - 领域范围涵盖应用数学、计算流体动力学、通用机器学习子领域和实验阶段研究基准。
+    - 完全自主被视为可扩展的生产机制，而另一些系统认为在高杠杆决策处进行定向人工介入优于完全自主或逐步全面监督。
+    - 通用逻辑验证和领域特定的视觉/物理门控不同，导致在写作前能捕捉到的静默失败类型不同。
+    - 成功目标不同，包括工作坊同行接受、LLM评分、基准改进或领域特定指标，使结果难以直接比较。
     开放问题:
-    - 领域特定验证门控能否在已展示的CFD和应用数学设置之外泛化，并减少静默失败遗漏？
-    - 什么证据能证明生成论文具有真实科学效用，而不仅是模拟评审或工作坊评审通过？
-    - 报告性能提升中有多少来自基础语言模型、验证架构或任务特定先验？
-    - 哪种人工干预模式能在长程、多领域研究中带来可靠且可复现的自主写作？
-    - 如何缩小从产生带指标输出到产出会议级、科学可靠论文之间的差距？
+    - LLM或模拟评审能否预测生成稿件的人类同行接受度和长期研究影响？
+    - 报告中的提升有多少来自写作与报告层，而非代码执行、实验设计或领域特定验证？
+    - 失败归因和定向人工反馈能否在现有证据所涉基准领域之外缓解长程失败模式？
   synthesis_status: llm
   generation_notes: []
 - id: evaluation_and_governance
@@ -970,7 +853,7 @@ topics:
   description: Evaluation, reproducibility, safety, epistemic reliability, governance,
     and benchmark infrastructure for automated research.
   description_zh: ''
-  paper_count: 490
+  paper_count: 495
   top_tags:
   - AI
   - CL
@@ -984,10 +867,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 58.7
-    recency: 95.3
-    reproducibility: 40.7
-    topical_relevance: 35.4
+    methodology_quality: 58.6
+    recency: 95.4
+    reproducibility: 40.6
+    topical_relevance: 35.2
   top_papers:
   - id: ai-cfd-scientist-toward-open-ended-computational-fluid-dyna-2026
     title: 'AI CFD Scientist: Toward Open-Ended Computational Fluid Dynamics Discovery
@@ -1036,135 +919,101 @@ topics:
     score: 76.8
     url: https://arxiv.org/abs/2505.08341v2
   related_work_outline:
-  - 'Mainstream direction: Building autonomous research agents that combine ideation,
-    code execution, experiment running, and writing with verification gates, while
-    benchmark infrastructure tests the reliability, reproducibility, and defensibility
-    of those agents.'
-  - 'Shared research pattern: Systems close the loop from hypothesis generation to
-    evidence generation and documentation; verification gates or authority boundaries
-    are added to catch silent failures; evaluation increasingly uses hidden evidence,
-    domain-specific tasks, or evidence-maturity scoring.'
-  - 'Key differences: Some work targets end-to-end manuscript generation, while others
-    target domain-specific discovery loops; success signals range from physical or
-    forecasting metrics to LLM-judged evidence maturity, human baselines, and peer-review
-    acceptance; verification ranges from physics-aware visual gates to deterministic
-    program authority.'
-  - 'Trend evolution: Within the available 2024–2026 frontier, work is moving from
-    broad autonomous discovery frameworks and virtual task environments toward domain-specific
-    agents with verification gates and evidence-grounded benchmarks that expose capability
-    plateaus.'
-  - 'Open questions: How reliable are LLM judges for evidence maturity? Can agents
-    transfer across base models, domains, and selected cases? Which verification gates
-    catch silent failures without blocking valid novel claims? What evidence threshold
-    makes a discovery claim defensible?'
+  - 'Mainstream direction: Automated scientific discovery agents are being coupled
+    with evaluation, validity gating, and governance layers that target evidence reliability
+    rather than raw task completion.'
+  - 'Shared research pattern: Most systems chain LLM-based ideation, execution, analysis,
+    and write-up, then add benchmark rubrics, automated reviewers, or domain-specific
+    validity checks to make claims auditable.'
+  - 'Key differences: They differ in evaluation target such as task completion, blind
+    evidence interpretation, peer-review acceptance, or domain metric gain, and in
+    the grounding signal and authority boundary used for verification.'
+  - 'Trend evolution: From 2024 virtual environments and open-ended manuscript generation
+    toward 2025-2026 domain-specific validity gates, blind evidence-grounded benchmarks,
+    human baselines, and reliability controls.'
+  - 'Open questions: Whether automated judges measure real scientific value, which
+    minimum evidence standards should be enforced, and whether results transfer across
+    domains, base models, and deployment settings remain unresolved.'
   related_work_outline_zh:
-  - 主流方向：构建自动化科研智能体，将构思、代码执行、实验运行和写作与验证门控结合，并用基准基础设施测试智能体的可靠性、可复现性和可辩护性。
-  - 研究共性：系统把从假设生成到证据生成和记录的闭环打通；加入验证门控或权威边界以拦截静默失败；评测逐渐采用隐藏证据、领域任务或证据成熟度评分。
-  - 关键差异：有的面向端到端论文生成，有的面向领域发现循环；成功信号从物理或预测指标到 LLM 证据成熟度、人类基线和同行评审接受度各异；验证方式从物理感知视觉门控到确定性程序权威不同。
-  - 趋势演进：在可获得的 2024–2026 前沿证据中，工作正在从通用自主发现框架和虚拟任务环境，转向带验证门控的领域专用智能体和暴露能力平台期的证据锚定基准。
-  - 开放问题：LLM 裁判对证据成熟度的判断是否可靠？智能体能否跨基座模型、领域和案例迁移？哪些验证门控能拦截静默失败而不阻断有效新假设？怎样的证据阈值足以支撑可辩护发现主张？
+  - 主流方向：自动科研发现智能体正与评测、有效性门控和治理层结合，目标从任务完成转向证据可靠性和可信声明。
+  - 研究共性：多数系统串联LLM构思、执行、分析与写作，并以基准量表、自动评审或领域验证来增强可审计性，但执行较强、科学判断仍弱。
+  - 关键差异：自主生成与控制边界不同，评测目标涵盖任务完成、盲数据解释、同行评审接受和领域指标提升，验证信号也各有侧重。
+  - 趋势演进：从2024年虚拟环境和全自动论文生成，发展到2025-2026年的领域验证、证据盲测、人工基线和可靠性控制。
+  - 开放问题：自动裁判是否反映真实科研价值、应强制执行哪些最低证据标准，以及结果能否跨领域、跨基座模型和部署环境迁移。
   literature_review:
     line_of_work_matrix:
-    - line: Autonomous end-to-end research agents
-      what_it_solves: Compresses ideation, code implementation, experiment execution,
-        visualization, and manuscript writing into an iterative agent loop, reducing
-        cost and manual overhead.
-      what_remains_open: Consistency under peer review and whether generated claims
-        survive controls, robustness checks, falsifiability, and cross-task generalization.
-    - line: Task environments for discovery evaluation
-      what_it_solves: Makes complete discovery cycles comparable by providing many
-        tasks, difficulty levels, parametric variation, and automatic metrics such
-        as task completion and explained knowledge.
-      what_remains_open: Whether virtual or narrow task performance transfers to real-world
-        scientific utility, and whether strong baseline failure reflects discovery
-        difficulty or environment limits.
-    - line: Evidence-grounded evaluation and automated review
-      what_it_solves: Hides source conclusions and expected analysis paths so agents
-        must determine what frozen data support, then scores evidentiary maturity
-        across multiple dimensions with LLM judges.
-      what_remains_open: LLM judge reliability, base-model generality, and alignment
-        between evidence-maturity scores and human scientific judgment.
-    - line: Domain-specific verification and authority controls
-      what_it_solves: Embeds physics-aware visual checks, deterministic source-edit
-        boundaries, canonical evaluation, and promotion decisions to prevent invalid
-        claims or unchecked modifications.
-      what_remains_open: Silent failures can still slip past domain gates; selected
-        cases and domain-specific tasks may not generalize across broader discovery
-        settings.
-    - line: Human-referenced domain benchmarks
-      what_it_solves: Establishes real dataset tasks and human baselines for cell
-        annotation and published-study-derived scientific questions, making AI scientist
-        gaps interpretable.
-      what_remains_open: Whether observed shortfalls reflect missing autonomy, benchmark
-        construct limits, or insufficient training-data coverage.
+    - line: Evidence-grounded benchmark design
+      what_it_solves: Turns open-ended discovery into repeatable tasks, rubrics, or
+        blind data interpretations that make agent claims comparable without relying
+        mainly on hidden target reproduction.
+      what_remains_open: Whether LLM-judge scores and task completion proxy real scientific
+        utility, generalizability, and enough domain diversity.
+    - line: End-to-end autonomous discovery pipelines
+      what_it_solves: Couples hypothesis generation, coding, experiment execution,
+        visualization, and manuscript writing into a running research workflow.
+      what_remains_open: Running a workflow does not establish trustworthy claims;
+        controls, robustness, falsifiability, and cross-dataset generalization are
+        frequently absent.
+    - line: Domain-grounded validity and authority control
+      what_it_solves: Reduces silent failures and unsafe edits by adding physics-aware
+        visual verification or deterministic program authority around LLM-generated
+        changes.
+      what_remains_open: Validity gates can still miss failures, and demonstrated
+        performance remains limited to narrow domains and selected baselines.
+    - line: Human-calibrated comparative evaluation
+      what_it_solves: Uses expert or graduate-level human baselines to contextualize
+        how well automated systems perform on real data tasks.
+      what_remains_open: Human baseline size and variability are not fully specified,
+        limiting generalization from observed comparisons.
     consensus:
-    - Automated discovery systems must execute experiments and document artifacts,
-      not merely generate claims or code; evidence auditability is treated as a core
-      requirement.
-    - Current agents plateau on tasks requiring controls, robustness, falsifiability,
-      cross-dataset generalization, or domain validity checks, despite competent execution
-      and writing.
-    - Some form of verification gate or authoritative evaluation boundary is necessary
-      to catch invalid or premature discovery claims.
-    - Benchmarks should evaluate the evidence supporting a claim under hidden or frozen
-      data rather than only measuring task completion or acceptance thresholds.
+    - Current automated systems can execute, document, and sometimes write up analyses,
+      but still fall short of trustworthy scientific judgment.
+    - Evaluation emphasis is shifting from simple task completion toward evidence
+      maturity, validity gates, rubric-based review, and reproducibility-oriented
+      checks.
+    - Controls, robustness, falsifiability, and cross-dataset generalization are repeatedly
+      identified as gaps rather than demonstrated strengths.
     disagreements:
-    - 'Verification placement differs: some approaches embed domain-specific checks
-      inside the agent loop, while others externalize verification to a benchmark
-      judge or deterministic program authority.'
-    - 'Evaluation target differs: physical or engineering metrics, forecasting performance,
-      LLM-judged evidence maturity, human baseline comparison, and peer-review acceptance
-      are used as success signals, making results hard to compare.'
-    - 'Autonomy boundary differs: one line pursues full manuscript generation with
-      simulated or actual peer review, while another constrains LLM cognition through
-      deterministic source-edit and promotion controls.'
-    - 'Reported limitation evidence is uneven: some works disclose missed silent failures,
-      single-base-model constraints, or workshop-level validation; others leave limitation
-      fields empty, creating verification gaps rather than proof of absence.'
+    - Some systems use largely end-to-end LLM autonomy, while others separate cognition
+      from deterministic authority to constrain edits and promotion.
+    - 'Evaluation targets differ: virtual task completion, blind evidence interpretation,
+      peer-review acceptance, or domain-specific metric improvement.'
+    - 'Verification signals differ: generic LLM/VLM review, domain-specific physics-aware
+      checking, or human expert baselines.'
     open_questions:
-    - Do LLM-based evidence-maturity judges align with human reviewers and with real-world
-      discovery value outside the benchmark distribution?
-    - Can autonomous research agents transfer across base models, scientific domains,
-      and selected case studies when current results rely on single or narrow settings?
-    - Which verification gates reduce silent failure rates without blocking heterodox
-      but valid hypotheses, and what missed-failure rate is acceptable?
-    - What minimal set of controls, robustness checks, and falsifiability tests should
-      define a defensible discovery claim?
-    - How should human baselines and benchmark tasks be calibrated to separate agent
-      capability gaps from limitations of the evaluation construct?
+    - How can automated rubrics and LLM judges be validated as proxies for real scientific
+      value across domains?
+    - Which minimum controls, robustness checks, falsifiability requirements, and
+      cross-dataset evidence should an automated system enforce before making a claim?
+    - Can these evaluation and governance frameworks transfer across base models,
+      hardware, data modalities, and user settings given the current lack of uniform
+      external validation evidence?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 端到端自主科研智能体
-      解决的问题: 将构思、代码实现、实验执行、可视化和论文写作压缩为迭代智能体闭环，降低人工成本和周期。
-      尚未覆盖: 同行评审下的一致性，以及生成的主张是否经得起对照、稳健性、可证伪性和跨任务泛化检验。
-    - 路线: 科学发现任务环境
-      解决的问题: 通过多任务、难度等级、参数变化和自动度量（如任务完成度、可解释知识）使完整发现循环可比较。
-      尚未覆盖: 虚拟任务或狭窄任务表现能否迁移到真实科研效用，以及强基线失败是否真正代表发现难度而非环境限制。
-    - 路线: 证据锚定评测与自动评审
-      解决的问题: 隐藏来源结论和分析路径，迫使智能体判断冻结数据支持什么主张，并以多维度 LLM 裁判评估证据成熟度。
-      尚未覆盖: LLM 裁判可靠性、跨基座模型通用性，以及证据成熟度分数与人类科学判断的一致性。
-    - 路线: 领域专用验证与权威控制
-      解决的问题: 通过物理感知视觉检查、确定性源码编辑边界、规范评估和晋升决策阻止无效主张或未受控修改。
-      尚未覆盖: 静默失败仍可能绕过领域门控；选定案例和领域任务未必泛化到更广泛发现场景。
-    - 路线: 人类参照的领域基准
-      解决的问题: 以真实数据集任务和人类基线评估细胞注释及已发表研究衍生科学问题，使智能体差距可解释。
-      尚未覆盖: 当前短板来自自主性不足、基准构造限制还是训练数据覆盖不足仍不明确。
+    - 路线: 证据锚定的评测设计
+      解决的问题: 将开放式科学发现转化为可重复的任务、量表或盲数据解释，使智能体主张具备可比性，减少对隐藏目标复现的依赖。
+      尚未覆盖: LLM裁判分数和任务完成是否代理真实科学效用、泛化能力及足够领域覆盖仍未解决。
+    - 路线: 端到端自动发现流水线
+      解决的问题: 将假设生成、编码、实验执行、可视化和论文写作串成可运行的研究闭环。
+      尚未覆盖: 流程可运行不等于结论可信，对照、稳健性、可证伪性和跨数据集泛化仍常缺失。
+    - 路线: 领域验证与权威控制
+      解决的问题: 通过物理感知视觉验证或确定性程序权威，降低静默失败与不安全编辑。
+      尚未覆盖: 验证门仍可能漏检，现有性能多限于窄领域和选定基线。
+    - 路线: 人工校准比较
+      解决的问题: 以专家或研究生水平人工基线为参照，判断自动系统在真实数据任务中的相对水平。
+      尚未覆盖: 人工基线的规模和个体差异未充分说明，限制比较结论外推。
     共识:
-    - 自动发现系统必须执行实验并记录工件，而不仅是生成主张或代码；证据可审计性被视为核心要求。
-    - 现有智能体在处理对照、稳健性、可证伪性、跨数据集泛化或领域有效性检查时普遍进入平台期，尽管执行和写作能力较好。
-    - 需要某种验证门控或权威评估边界来拦截无效或过早的发现主张。
-    - 基准应在隐藏或冻结数据下评估主张依据的证据，而不是只衡量任务完成度或接受阈值。
+    - 当前自动系统能执行、记录甚至生成分析，但在形成可信科学判断方面仍明显不足。
+    - 评测重点正从简单任务完成转向证据成熟度、验证门控、量表评审和可复现性检查。
+    - 对照、稳健性、可证伪性和跨数据集泛化被反复识别为缺口，而非已被证明的能力。
     分歧:
-    - 验证位置不同：有的把领域检查嵌入智能体循环，有的把验证外置给基准裁判或确定性程序权威。
-    - 评测目标不同：物理或工程指标、预测性能、LLM 证据成熟度分数、人类基线对比和同行评审接受被分别用作成功信号，结果难以比较。
-    - 自主边界不同：一条路线追求用模拟或真实同行评审完成全篇论文生成；另一条用确定性源码编辑和晋升控制约束 LLM 认知。
-    - 局限性证据不均衡：有些工作披露漏检静默失败、单基座模型限制或仅工作坊级验证；另一些局限字段为空，这构成验证缺口，而不是没有局限。
+    - 部分系统主要采用端到端LLM自主，另一些通过认知与确定性权威分离来限制修改和晋升。
+    - 评测目标不同：虚拟任务完成、盲数据证据解释、同行评审接受或领域指标改进。
+    - 验证信号不同：通用LLM/VLM评审、领域特定物理验证或人类专家基线。
     开放问题:
-    - 基于 LLM 的证据成熟度评委是否与人类评审及真实世界发现价值一致？
-    - 在现有结果依赖单一或狭窄设置时，自主科研智能体能否跨基座模型、科学领域和案例泛化？
-    - 哪些验证门控能在不阻挡有效新假设的情况下降低静默失败率，可接受的漏检率是多少？
-    - 怎样的对照、稳健性和可证伪性测试组合才能定义一个可辩护的发现主张？
-    - 如何校准人类基线和基准任务，以区分智能体能力缺口与评测构造本身的局限？
+    - 如何验证自动量表和LLM裁判能作为跨领域真实科研价值的代理指标？
+    - 自动系统在下结论前应强制执行哪些最低限度对照、稳健性、可证伪性和跨数据集证据？
+    - 在当前缺乏统一外部验证证据的情况下，这些评测与治理框架能否跨基座模型、硬件、数据模态和用户设置迁移？
   synthesis_status: llm
   generation_notes: []
 - id: literature_review_agents
@@ -1228,113 +1077,97 @@ topics:
     score: 26.3
     url: https://arxiv.org/abs/2407.16148
   related_work_outline:
-  - 'Mainstream direction: Systems ground literature review in live databases and
-    decompose writing into multi-agent or iterative workflows, with evaluation shifting
-    toward cited-evidence quality and fair leaderboard conditions.'
-  - 'Shared research pattern: Use one or multiple LLMs to retrieve, organize, and
-    generate review text, then compare against human reviews or strong baselines using
-    citation, writing, similarity, and agreement metrics.'
-  - 'Key differences: Retrieval-centric evidence layers, generation-centric multi-agent
-    pipelines, hierarchical study organization, and evaluation certification address
-    different bottlenecks and use different evidence types and benchmarks.'
-  - 'Trend evolution: From hierarchical study organization in 2024 to multi-agent
-    and iterative review workflows in 2025, then 2026 work on live-database knowledge
-    layers and leaderboard admissibility within a narrow frontier.'
-  - 'Open questions: Whether proxy metrics certify trustworthy reviews, how far iterative
-    or hierarchical workflows scale beyond narrow domains, and how to integrate retrieval,
-    generation, and verification into reproducible systems.'
+  - 'Mainstream direction: agentic LLM workflows that decompose literature review
+    into retrieval, organization, writing, editing, and verification, emphasizing
+    readability and citation quality.'
+  - 'Shared research pattern: evaluation focuses on citation accuracy, expert agreement,
+    similarity to human reviews, and grounding in curated scholarly databases.'
+  - 'Key differences: some work targets biomedical evidence retrieval and claim verification;
+    other work targets automated review writing, leaderboard certification, or broader
+    scientific discovery capability.'
+  - 'Trend evolution: evidence moves from LLM-assisted hierarchical organization around
+    2024 toward iterative and multi-agent generation in 2025, then knowledge-layer
+    and certifiable evaluation agents by 2026.'
+  - 'Open questions: cross-domain generalization, factual trustworthiness beyond proxy
+    metrics, standardized fair evaluation, and end-to-end component integration remain
+    unresolved.'
   related_work_outline_zh:
-  - 主流方向：将文献综述建立在实时数据库检索与证据提取上，并把综述写作分解为多智能体或迭代工作流，同时加强引用证据与评测公平性。
-  - 研究共性：利用单个或多个LLM完成检索、组织与综述生成，并用引用、写作质量、相似度、专家一致性等指标对比人类综述或强基线。
-  - 关键差异：检索证据层、多智能体生成管线、层级化研究组织、评测认证分别解决不同瓶颈，所需证据类型与基准不同。
-  - 趋势演进：2024年侧重层级化研究组织，2025年出现多智能体与迭代文献综述工作流，2026年转向实时数据库知识层与排行榜可采纳性，集中在当前前沿。
-  - 开放问题：代理指标能否认证可信综述，迭代与层级工作流能否跨领域扩展，以及检索、生成与验证如何整合为可复现系统。
+  - 主流方向：以LLM编排和多智能体流程将文献综述拆分为检索、提纲、写作、编辑与审校，并强调可读性和引用质量。
+  - 研究共性：围绕引用准确性、专家一致性、与人类综述的相似度，以及将检索锚定到精编文献库进行评估。
+  - 关键差异：部分工作面向生物医学证据检索与声明验证，部分面向自动综述写作、排行榜认证或更广泛的科学发现能力。
+  - 趋势演进：从2024年LLM辅助层级组织，到2025年迭代或多智能体生成，再到2026年知识层与可认证评测智能体，属于当前前沿内的演进。
+  - 开放问题：跨领域泛化、代理指标之外的事实可信度、标准化公平评测以及端到端组件集成验证仍然不足。
   literature_review:
     line_of_work_matrix:
-    - line: Retrieval and evidence grounding for literature agents
-      what_it_solves: Converts natural-language queries into cited evidence from live
-        literature databases and supports downstream synthesis, claim verification,
-        and open-domain QA.
-      what_remains_open: Cross-domain coverage and agreement between retrieval metrics
-        and real review trustworthiness remain underevidenced.
-    - line: Multi-agent and iterative review generation
-      what_it_solves: Automates review writing by decomposing outlining, subsection
-        writing, editing, and reviewing into specialized agents or iterative passes.
-      what_remains_open: Visible evidence is limited to specific review datasets;
-        retrieval quality in uncontrolled settings and scalability need further validation.
-    - line: Hierarchical organization and survey structuring
-      what_it_solves: Organizes scientific studies into hierarchical structures to
-        reduce cognitive load before full review generation.
-      what_remains_open: No evaluation evidence is visible in the packet, so the effect
-        on final review quality is a verification gap.
-    - line: Evaluation and certification of review agents
-      what_it_solves: Defines benchmark conditions under which biomedical literature-review
-        agent comparisons are admissible and controllable.
-      what_remains_open: What a leaderboard can certify beyond narrow biomedical settings
-        and whether compositional controllability transfers to other domains remains
-        open.
-    - line: Integrated AI scientist framing
-      what_it_solves: Places literature work within broader autonomous scientific
-        discovery, from hypothesis and experiment to revised belief.
-      what_remains_open: Integration across components remains the central unsolved
-        problem, with no quantitative review-specific results visible in the packet.
+    - line: Integrated multi-agent literature review writing
+      what_it_solves: Decomposes review generation into planning, writing, editing,
+        and reviewing to improve readability and citation quality against automated
+        baselines.
+      what_remains_open: Generalization beyond the evaluated review corpora and whether
+        improved similarity or citation metrics imply factual trustworthiness.
+    - line: Evidence retrieval and verifiable grounding in curated literature
+      what_it_solves: Connects review agents to live scholarly databases and uses
+        LLM orchestration to retrieve papers and extract claim-level evidence.
+      what_remains_open: Coverage beyond life-science corpora and direct validation
+        of downstream claim verifiability outside the reported benchmarks.
+    - line: Evaluation and comparability design for literature-review agents
+      what_it_solves: Introduces benchmarks and controllability criteria to make leaderboard
+        comparisons fair and expose inadmissible evaluation settings.
+      what_remains_open: Limited visibility into metric baselines, datasets, and alignment
+        between certified controllability and real review utility.
+    - line: Conceptual framing of autonomous scientific literature synthesis
+      what_it_solves: Surveys component capabilities and integration barriers for
+        automated scientific agents, positioning literature work inside broader discovery
+        systems.
+      what_remains_open: No quantitative evidence in the packet that component-level
+        automation composes into reliable end-to-end literature review or discovery.
     consensus:
-    - Grounding in literature databases improves citation-level metrics compared with
-      less anchored retrieval.
-    - Decomposing literature review into retrieval, planning, writing, and reviewing
-      steps is a common surrogate for the human review workflow.
-    - Evaluation relies on citation quality, writing quality, expert agreement, or
-      similarity to human reviews, but no single shared metric has emerged.
+    - Reviewed works converge on decomposing literature review into subtasks such
+      as query planning, evidence retrieval, organization, and synthesis.
+    - Citation quality, factual agreement with experts, and similarity to human review
+      are recurrent evaluation signals.
+    - Grounding in curated scholarly databases improves evidence retrieval over open
+      web search in reported results.
     disagreements:
-    - 'System bottleneck differs: some focus on live evidence retrieval, others on
-      multi-agent generation quality, and others on benchmark admissibility.'
-    - 'Interaction mode differs: single-LLM orchestration over a database, separate
-      specialized agents, or iterative generation passes.'
-    - 'Evaluation target differs: citation F1 and expert agreement for claim verification,
-      writing and citation quality for generated reviews, and controllability for
-      leaderboard comparisons.'
-    - 'Deployment setting differs: open-domain or life-science literature, biomedical
-      review benchmarks, and broader scientific discovery narratives.'
+    - One line optimizes end-to-end generated review readability; another prioritizes
+      claim-level evidence retrieval and verification before synthesis.
+    - Evaluation targets differ between certified leaderboard admissibility, automated
+      writing quality, and broad scientific discovery capability.
+    - 'Deployment assumptions differ: autonomous multi-agent writing versus interactive
+      organization support for literature review.'
     open_questions:
-    - Which metrics predict whether a generated literature review is actually useful
-      to a researcher?
-    - Can iterative or hierarchical review workflows scale outside narrow life-science
-      and biomedical corpora?
-    - How should leaderboard comparisons be adjusted when retrieval, model, and evaluation
-      conditions are not compositionally controlled?
-    - What evidence is needed to close the integration gap between retrieval, generation,
-      and verification in reproducible systems?
+    - How can generated reviews be validated beyond citation F1 and similarity metrics
+      for factual reliability across domains?
+    - What standardized baselines and controllability criteria are needed to avoid
+      inadmissible leaderboard comparisons?
+    - How should evidence retrieval, synthesis, and verification components be integrated
+      and tested outside curated biomedical corpora?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 文献检索与证据锚定
-      解决的问题: 将自然语言查询转化为来自实时文献数据库的带引用证据，支撑综述、声明验证和开放域问答。
-      尚未覆盖: 跨领域覆盖，以及检索指标与综述真实可信度之间的一致性仍证据不足。
-    - 路线: 多智能体与迭代综述生成
-      解决的问题: 把综述写作分解为大纲、撰写、编辑、审校的专门智能体或迭代流程，自动生成可读文本。
-      尚未覆盖: 可见证据集中在少数综述数据集；无控设置下的检索质量与可扩展性仍需验证。
-    - 路线: 层级化研究组织
-      解决的问题: 将科学研究组织成层级结构，在完整生成前降低文献综述的认知负担。
-      尚未覆盖: 数据包中看不到该路线可用的评测证据，对最终综述质量的影响属于验证缺口。
-    - 路线: 文献综述智能体的评测与认证
-      解决的问题: 定义生物医学文献综述智能体比较在何种基准条件下可采纳且可控。
-      尚未覆盖: 排行榜在生物医学之外的认证能力，以及组合可控性是否可迁移仍未解决。
-    - 路线: 通用AI科学发现框架
-      解决的问题: 将文献工作置于从假设、实验到信念修正的自主科学发现框架中。
-      尚未覆盖: 组件集成仍是最主要的未解决问题，数据包中也没有可见的综述专属定量结果。
+    - 路线: 集成式多智能体文献综述写作流程
+      解决的问题: 将综述生成拆解为规划、写作、编辑和审校，以提高可读性和相对自动基线的引用质量。
+      尚未覆盖: 在已评测综述语料之外的泛化性，以及更高的相似度或引用指标是否等同于事实可信度。
+    - 路线: 文献证据检索与可验证知识层接入
+      解决的问题: 将综述智能体接入实时学术数据库，用LLM编排检索论文并提取声明级证据。
+      尚未覆盖: 生命科学语料之外的覆盖范围，以及在报告基准之外对下游声明可验证性的直接验证。
+    - 路线: 文献综述智能体的评测与可比性设计
+      解决的问题: 通过基准和可控性标准使排行榜比较更公平，并揭示不可采纳的评测设置。
+      尚未覆盖: 指标基线、数据集可见性不足，以及认证可控性与真实综述效用之间的一致性仍不清楚。
+    - 路线: 自主科学文献综合的概念框架
+      解决的问题: 综述组件能力和集成障碍，将文献工作置于更广泛的自动科学发现系统中。
+      尚未覆盖: 证据包中缺乏定量证据，表明组件级自动化能够组合成可靠的端到端文献综述或发现。
     共识:
-    - 基于文献数据库的检索能提高引用级指标，优于较少锚定的检索方式。
-    - 把文献综述拆分为检索、规划、撰写、审校等步骤，是模拟人类综述流程的常见做法。
-    - 评测依赖引用质量、写作质量、专家一致性或与人类综述的相似度，尚未形成统一指标。
+    - 现有工作普遍将文献综述拆分为查询规划、证据检索、组织和综合等子任务。
+    - 引用质量、与专家事实一致性以及与人类综述的相似度是反复出现的评测信号。
+    - 将检索锚定到精编学术数据库，在已有结果上优于开放网络搜索。
     分歧:
-    - 系统瓶颈不同：有的聚焦实时证据检索，有的聚焦多智能体生成质量，有的聚焦基准可否采纳。
-    - 交互方式不同：单LLM在数据库上编排、多个专门智能体协作，或迭代式生成。
-    - 评测目标不同：声明验证用引用F1和专家一致性，综述生成用写作与引用质量，排行榜则检验比较可控性。
-    - 部署语境不同：开放领域或生命科学文献、生物医学综述基准，以及更宽泛的科学发现叙事。
+    - 一些路线优化端到端生成综述的可读性，另一些路线优先声明级证据检索和综合前的验证。
+    - 评测目标存在差异：排行榜可采纳性认证、自动写作质量或广泛科学发现能力分别被强调。
+    - 部署假设不同：自主多智能体写作与面向文献综述的交互式组织支持并存。
     开放问题:
-    - 哪些指标能预测生成综述对研究者的实际效用？
-    - 迭代或层级式综述工作流能否在生命科学和生物医学语料之外扩展？
-    - 当检索、模型与评测条件未组合受控时，应如何调整排行榜比较？
-    - 需要哪些证据来弥补检索、生成与验证在可复现系统中的集成缺口？
+    - 如何超越Citation F1和相似度指标，验证生成综述在跨领域场景中的事实可靠性？
+    - 需要哪些标准化基线和可控性标准来避免不可采纳的排行榜比较？
+    - 如何在精编生物医学语料之外集成并测试证据检索、综合与验证组件？
   synthesis_status: llm
   generation_notes: []
 - id: survey_generation
@@ -1342,7 +1175,7 @@ topics:
   label_zh: ''
   description: Papers and resources related to Survey Generation.
   description_zh: ''
-  paper_count: 46
+  paper_count: 47
   top_tags:
   - CL
   - AI
@@ -1354,10 +1187,10 @@ topics:
     citation_impact: 0.0
     citation_velocity: 0.0
     graph_prestige: 0.0
-    methodology_quality: 53.9
-    recency: 89.6
-    reproducibility: 42.2
-    topical_relevance: 34.7
+    methodology_quality: 53.6
+    recency: 89.8
+    reproducibility: 42.0
+    topical_relevance: 34.2
   top_papers:
   - id: arise-agentic-rubric-guided-iterative-survey-engine-for-aut-2025
     title: 'ARISE: Agentic Rubric-Guided Iterative Survey Engine for Automated Scholarly
@@ -1406,128 +1239,102 @@ topics:
     score: 62.8
     url: https://arxiv.org/abs/2510.17263v1
   related_work_outline:
-  - 'Mainstream direction: Agentic LLM-based multi-stage survey generation is dominant,
-    combining retrieval, structuring, drafting, iterative refinement, and rubric-
-    or multi-LLM-based evaluation.'
-  - 'Shared research pattern: Systems decompose survey writing into retrieval, organization/outlining,
-    evidence-aware synthesis, citation grounding, and quality evaluation, then use
-    iterative loops to improve coverage, structure, and reliability.'
-  - 'Key differences: Representation choices vary from flat retrieval and paper cards
-    to method-entity knowledge graphs and full-text structured keynotes; evaluation
-    targets range from rubric quality to taxonomy alignment, citation support, or
-    governed biomedical validity.'
-  - 'Trend evolution: The 2023-2026 frontier moves from broad pipeline automation
-    toward structured method relations, evidence gates, taxonomy benchmarks, and scientist-in-the-loop
-    governed workflows, while citation and taxonomy evaluation become more explicit.'
-  - 'Open questions: Retrieval recall and taxonomy alignment remain low; semantic
-    relation evidence is incomplete; proxy metrics need stronger validation against
-    expert judgment; reproducibility and cross-domain external evidence are limited.'
+  - 'Mainstream direction: Agentic, multi-stage survey generation systems combine
+    retrieval, planning, drafting, and iterative rubric- or multi-LLM-based refinement.'
+  - 'Shared research pattern: Systems decompose survey writing into retrieval, outline
+    organization, evidence-backed section drafting, and critique; evaluation focuses
+    on coverage, structure, citation quality, and taxonomy alignment.'
+  - 'Key differences: Representation substrates range from flat lexical retrieval
+    and paper cards to methods-entity knowledge graphs, citation graphs, and taxonomy
+    trees; evaluation targets differ among rubric quality, expert taxonomy alignment,
+    citation support, and pairwise preference.'
+  - 'Trend evolution: 2025 work centers on iterative agent workflows and rubric/multi-LLM
+    scoring, while 2026 work adds graph- and taxonomy-structured retrieval, evidence
+    gates, citation verification, and diagnostic benchmarks such as TaxoBench.'
+  - 'Open questions: Evidence gaps remain around low expert-cited retrieval recall,
+    incomplete semantic relation support, limited cross-domain validation, sparse
+    code/artifact release, and whether rubric or taxonomy reference metrics track
+    real survey utility.'
   related_work_outline_zh:
-  - 主流方向：以智能体大语言模型为核心的多阶段综述生成，包括检索、结构化、草稿生成、迭代优化，并通过评分准则、多LLM或专家对齐评估提升质量。
-  - 研究共性：将综述写作分解为检索、组织或大纲生成、证据感知综合、引用落地和质量评估，并以迭代循环改善覆盖度、结构和可靠性。
-  - 关键差异：表示方式从扁平检索和论文卡片到方法-实体知识图谱与全文结构化要点；评估目标覆盖评分准则质量、分类法对齐、引用支持或受管控生物医学有效性。
-  - 趋势演进：在2023-2026前沿期内，工作从宽泛流水线自动化转向结构化方法关系、证据门控、分类法基准和人在环治理系统，引用与分类评估更显式。
-  - 开放问题：检索召回与分类法对齐仍偏低；语义关系证据不完整；代理指标需与专家判断更强验证；可复现性与跨领域外部证据有限。
+  - 主流方向：基于智能体的多阶段综述生成系统，结合检索、规划、起草，并通过评分准则或多LLM迭代优化。
+  - 研究共性：将综述任务拆分为检索、组织/大纲、证据支撑写作和批判性优化，并围绕覆盖度、结构、引用质量、分类对齐进行评估。
+  - 关键差异：表示基础从扁平检索和论文卡片，扩展到方法实体知识图谱、引文图和分类树；评测目标在评分质量、专家分类对齐、引用支持与偏好比较之间不同。
+  - 趋势演进：2025年集中在迭代智能体工作流和评分准则/多LLM评价；2026年转向图结构和分类结构检索、证据门控、引用验证及诊断基准。
+  - 开放问题：专家引用论文检索召回偏低、语义关系支持不完整、跨领域和跨基准验证有限，以及评分或分类参考指标能否反映真实综述效用仍需证据。
   literature_review:
     line_of_work_matrix:
-    - line: Agentic rubric-guided survey generation
-      what_it_solves: Produces full academic survey drafts by decomposing tasks across
-        specialized LLM agents and using iterative refinement with rubric-based or
-        multi-LLM reviewers.
-      what_remains_open: Reported gains rely mainly on rubric or coverage metrics;
-        sentence-level citation support and limitations are often unstated, and external
-        human-expert validation is sparse.
-    - line: Graph-structured method-entity generation
-      what_it_solves: Improves retrieval, outline construction, and relation extraction
-        by modeling method-level follow-on, competition, and shared-resource edges
-        rather than flat document ranking.
-      what_remains_open: Semantic edge support remains incomplete, with extends relations
-        weakest; comparisons are bounded rather than matched-backend end-to-end.
-    - line: Full-text evidence-constrained synthesis
-      what_it_solves: Increases analytical depth and citation reliability using full-text
-        keynotes, cross-paper clustering, code-repository analysis, hybrid filtering,
-        and evidence-gated citation assignment.
-      what_remains_open: Reproducibility signals are weaker and limitations are not
-        visible; cross-domain and externally replicated validation beyond reported
-        benchmarks is lacking.
-    - line: Taxonomy generation and organization benchmarking
-      what_it_solves: Generates hierarchical scholarly taxonomies and evaluates retrieval
-        plus tree-structured organization against expert-authored reference taxonomies.
-      what_remains_open: Reliance on a single expert taxonomy for alignment and low
-        measured retrieval or organization performance leave open whether disagreement
-        is model failure or valid alternate organization.
-    - line: Governed end-to-end research orchestration
-      what_it_solves: Supports governed planning, computational routing, reproducible
-        workflow execution, evidence generation, and scientist-in-the-loop oversight
-        in a real biomedical GWAS setting.
-      what_remains_open: Evidence is concentrated in one domain-specific case study
-        under an aggregate-only data policy; external reproducibility and cross-domain
-        generalization remain unverified.
+    - line: Agentic rubric-guided drafting and iterative refinement
+      what_it_solves: Automates survey composition by assigning scholarly roles and
+        refining drafts through multi-agent or multi-LLM feedback loops.
+      what_remains_open: Reported quality gains may depend heavily on rubric design
+        and LLM reviewers, with limited matched-backend end-to-end and human-expert
+        evidence.
+    - line: Structured retrieval and taxonomy organization
+      what_it_solves: Improves core-paper discovery, outline structure, and hierarchical
+        organization using methods-entity knowledge graphs, citation graphs, or taxonomy
+        trees.
+      what_remains_open: Semantic edge support and alignment with expert taxonomies
+        remain incomplete, and expert-cited retrieval recall is low under strict benchmarks.
+    - line: Evidence-constrained citation and full-text synthesis
+      what_it_solves: Anchors generated claims to paper evidence, full-text keynotes,
+        code detail, and cross-paper relations to improve citation reliability.
+      what_remains_open: Partial citation support and weak semantic relations persist;
+        broader cross-domain validation and standardized limitation reporting are
+        missing.
+    - line: Benchmarking and diagnostic evaluation for survey generation
+      what_it_solves: Provides tasks and metrics for coverage, structure, citation
+        quality, and taxonomy organization against expert-authored references.
+      what_remains_open: Reference-dependent alignment metrics may undercount valid
+        alternative organizations, and proxy metrics have unclear correlation with
+        real survey utility.
     consensus:
-    - 'Automated survey generation is treated as a multi-stage problem: retrieval,
-      organization, drafting, and evaluation.'
-    - Iterative refinement and LLM-based evaluation are common mechanisms for improving
-      coverage, structure, and format quality.
-    - Citation grounding and evidence support are recognized as central quality dimensions,
-      with dedicated retrieval, filtering, or gating components.
-    - Structured evaluation is shifting toward benchmarks with expert references,
-      human preferences, or controlled diagnostic checks.
+    - Survey generation is decomposed into retrieval, organization, iterative drafting,
+      and critique; automatic evaluation of coverage, structure, and citation quality
+      is central.
+    - Hybrid retrieval and iterative refinement are reported to outperform simpler
+      single-pass generation or flat lexical baselines.
+    - Citation reliability, evidence grounding, and taxonomy organization are widely
+      recognized as persistent bottlenecks.
     disagreements:
-    - 'Representation: some use flat lexical or passage retrieval, others use method-entity
-      graphs, full-text structured keynotes, or taxonomy trees.'
-    - 'Evaluation target: rubric-generated manuscript quality, citation precision
-      and recall, expert taxonomy alignment, or real-world scientific replication.'
-    - 'Interaction mode: fully autonomous agents versus scientist-in-the-loop governed
-      workflows.'
-    - 'Deployment setting: general scholarly survey generation versus domain-specific
-      governed biomedical research systems.'
-    - 'Evidence standard: some rely on LLM judges and rubric scores, while others
-      audit sentence-level citation or semantic-edge support.'
+    - 'Representation differs: flat document retrieval versus methods-entity knowledge
+      graphs versus citation graphs versus expert taxonomy trees.'
+    - 'Supervision and evaluation targets differ: rubric-aligned quality versus expert
+      taxonomy alignment versus citation-support audits versus pairwise preference.'
+    - 'System setting differs: fully autonomous agent pipelines versus governed scientist-in-the-loop
+      workflows, with varying use of abstract-only versus full-text and code evidence.'
     open_questions:
-    - How can retrieval recall be improved beyond the low expert-cited paper recovery
-      observed in current agents?
-    - Which quality metrics best predict human expert judgment of survey utility rather
-      than surface formatting or rubric alignment?
-    - Can semantic graph relations be generated with sufficient citation and edge-level
-      evidence, especially for extends and comparative claims?
-    - How can taxonomy evaluation separate model capability from legitimate divergence
-      from a single expert reference?
-    - What cross-domain and external reproducibility evidence is needed to move from
-      benchmark gains to deployable survey systems?
+    - Can retrieval recall against expert-cited papers improve substantially beyond
+      the reported 20.92% evidence level?
+    - Can semantic relation and citation verification reach reliable support across
+      weak relation types and broaden beyond the current evaluation settings?
+    - How well do generated taxonomies generalize beyond computer science and align
+      with expert taxonomies while preserving valid alternative structures?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 基于智能体的评分准则引导综述生成
-      解决的问题: 通过专门LLM智能体分解检索、草稿和评审任务，以评分准则或多LLM迭代优化生成完整学术综述草稿。
-      尚未覆盖: 收益主要依赖评分或覆盖度指标；句级引用支持和局限常未披露，外部人类专家验证稀疏。
-    - 路线: 图结构化方法-实体生成
-      解决的问题: 通过方法级后续、竞争和共享资源边建模，改善检索、大纲构建和关系抽取，而非扁平文档排序。
-      尚未覆盖: 语义边支持不完整，extends关系最弱；比较是有限上下文而非匹配后端的端到端证据。
-    - 路线: 全文证据约束综合
-      解决的问题: 利用全文要点、跨论文聚类、代码仓库分析、混合过滤和证据门控引用分配提升分析深度与引用可靠性。
-      尚未覆盖: 可复现信号较弱且局限未可见；跨领域和外部重复验证不足。
-    - 路线: 分类法生成与组织基准评测
-      解决的问题: 生成层次化学术分类法，并以专家撰写分类树为参考评测检索与树状组织质量。
-      尚未覆盖: 依赖单一专家分类参考；检索与组织性能低，难以区分模型失败与合理替代组织。
-    - 路线: 受管控端到端研究编排
-      解决的问题: 在真实生物医学GWAS中提供受管控规划、计算路由、可重复执行、证据生成和科学家在环监督。
-      尚未覆盖: 证据集中单一领域案例，受聚合数据政策约束；外部可复现与跨领域泛化未验证。
+    - 路线: 基于评分准则的智能体起草与迭代润色
+      解决的问题: 将综述写作自动化为多智能体或多LLM分工与评审循环，提升全面性、格式和学术严谨性。
+      尚未覆盖: 性能提升多大程度依赖评分准则和LLM评审，缺少匹配后端或人类专家的端到端对照。
+    - 路线: 结构化检索与分类法组织
+      解决的问题: 利用方法实体知识图谱、引文图或分类树改善核心论文发现、大纲和层级组织。
+      尚未覆盖: 语义边支持与专家分类对齐仍不完整，严格基准下专家引用论文检索召回偏低。
+    - 路线: 证据约束的引用与全文综合
+      解决的问题: 通过全文要点、跨论文关系和代码仓库分析将断言锚定到证据，提高引用精确率和召回率。
+      尚未覆盖: 仍有部分引用支持和较弱的语义关系，跨领域标准化验证及统一限制说明不足。
+    - 路线: 综述生成与分类法的评测诊断
+      解决的问题: 用覆盖率、结构性、引用质量、语义树编辑距离等指标比较系统输出与专家综述。
+      尚未覆盖: 基于单一专家参考的对齐指标可能低估合法替代结构，且代理指标与真实综述效用的关联尚不明确。
     共识:
-    - 自动化综述生成被普遍视为多阶段问题：检索、组织、草稿生成和评估。
-    - 迭代优化和基于LLM的评审是提高覆盖度、结构性和格式质量的常见机制。
-    - 引用落地和证据支持被视作核心质量维度，并通过检索、过滤或门控组件强化。
-    - 评估正转向带有专家参考、人类偏好或受控诊断检查的结构化基准。
+    - 综述生成被分解为检索、组织、迭代起草和评审，自动评测覆盖度、结构和引用质量是核心。
+    - 混合检索和迭代优化相对于单次生成或纯词汇基线报告了更好的表现。
+    - 引用可靠性和分类组织能力被普遍视为当前瓶颈。
     分歧:
-    - 表示方式：有的采用扁平词法或段落检索，有的采用方法-实体图、全文结构化要点或分类树。
-    - 评测目标：评分准则下的手稿质量、引用精确率与召回率、专家分类法对齐或真实科学复现。
-    - 交互模式：全自动智能体相对于科学家在环受管控工作流。
-    - 部署场景：通用学术综述生成相对于领域专属受管控生物医学研究系统。
-    - 证据标准：有的依赖LLM评委和评分准则，有的审计句级引用或语义边支持。
+    - 表示方式不同，包括扁平文档、方法实体知识图谱、引文图和专家分类树。
+    - 监督/评测目标不同，如评分准则质量、专家分类对齐、引用支持审计和两两偏好。
+    - 系统交互模式不同，从全自动智能体流水线到受管控的科学家在环工作流。
     开放问题:
-    - 如何提升当前智能体对专家引用论文的低检索召回？
-    - 哪些质量指标最能预测人类专家对综述效用的判断，而非表面格式或评分对齐？
-    - 能否为语义图关系提供足够引用和边级证据，尤其是extends与比较性论述？
-    - 分类法评估如何在模型能力与对单一专家参考的合理分歧之间做出区分？
-    - 从基准收益走向可部署综述系统，还需要哪些跨领域和外部可复现证据？
+    - 专家引用论文检索召回能否显著超过现有约20.92%的证据水平？
+    - 语义关系与引用验证能否在薄弱关系类型及跨数据分布上达到可靠支持？
+    - 生成分类法如何在领域外泛化并与人类专家对齐，同时保留合法替代结构？
   synthesis_status: llm
   generation_notes: []
 - id: hypothesis_generation
@@ -1599,133 +1406,97 @@ topics:
     score: 68.7
     url: https://arxiv.org/abs/2604.09554v2
   related_work_outline:
-  - 'Mainstream direction: Autonomous research agents now organize hypothesis generation,
-    experimentation, analysis, and reporting into iterative feedback loops grounded
-    in benchmarks or scientific datasets.'
-  - 'Shared research pattern: Most systems first collect diagnostics, failures, literature,
-    or explicit belief state, then use that evidence to generate, revise, or backtrack
-    hypotheses, with verifiable reporting or controlled evaluation closing the loop.'
-  - 'Key differences: They diverge in interaction mode, search structure, evidence
-    representation, and evaluation target—benchmark improvement, implementation cost/success,
-    report accuracy, or unsupported-claim reduction—across different deployment domains.'
-  - 'Trend evolution: From 2023 to 2026 the visible evidence shifts from directly
-    testing frontier models toward multi-agent or tree-based research pipelines, adding
-    evidence tracking, authority separation, and targeted human-AI collaboration;
-    the narrow span reflects current-frontier evolution.'
-  - 'Open questions: Open issues include proxy-metric validity, extension to delayed/open-ended
-    domains, minimal oversight boundaries, early weak-direction rejection, and replication
-    gaps from missing code, baselines, or limitation details.'
+  - 'Mainstream direction: building autonomous research agents that couple hypothesis
+    generation with executed evidence, then validating them on scientific discovery
+    benchmarks such as ARC-Bench and LABBench2.'
+  - 'Shared research pattern: systems generate hypotheses, execute or evaluate them,
+    accumulate evidence, and use that evidence to revise or select later hypotheses
+    within explicit scaffolds.'
+  - 'Key differences: methods differ in hypothesis search structure, such as tree
+    branching and backtracking, epistemic trees, multi-agent debate, or evolutionary-systematic
+    ideation, and in how much human oversight is inserted.'
+  - 'Trend evolution: evidence from 2025-2026 moves from broad surveys and proof-of-concept
+    AI scientists toward task-specific, more verifiable agent scaffolds and harder
+    evaluation benchmarks; the trend is within the current frontier.'
+  - 'Open questions: how to improve report accuracy beyond partially reported rates,
+    whether benchmark gains transfer to open-ended discovery, and how to place human
+    oversight at high-leverage points without step-by-step supervision.'
   related_work_outline_zh:
-  - 主流方向：自主研究智能体将假设生成、实验、分析与报告组织为迭代反馈闭环，并基于基准或科学数据进行优化。
-  - 研究共性：多数系统先用诊断、失败记录、文献或显式信念状态积累证据，再据此生成、修正或回溯假设，并通过可验证报告或受控评估收束。
-  - 关键差异：差异体现在交互方式、搜索结构、证据表示和评测目标上，例如基准提升、实现成本/成功率、报告精度或减少无证据主张，且部署领域不同。
-  - 趋势演进：2023–2026 证据显示，工作从直接评测前沿模型转向面向结构化领域的多智能体/树式研究管线，并引入证据追踪、权威分离和精准人机协作；时间跨度窄，属于当前前沿内部演进。
-  - 开放问题：代理指标是否有效、如何扩展到延迟或开放式领域、最小监督边界、弱方向早期拒绝，以及代码/基线/局限性缺失带来的复现缺口。
+  - 主流方向：构建将假设生成与可执行证据闭环结合的自主任研究智能体，并用 ARC-Bench、LABBench2 等基准进行验证。
+  - 研究共性：系统先生成假设，再通过执行或评估积累证据，并据此修正或选择下一轮假设；多采用树、辩论、反思或认知追踪等显式控制结构。
+  - 关键差异：差异体现在假设搜索结构（分支回溯、认知树、多智能体辩论、进化-系统化构思）、认知与权威分离方式，以及人类参与强度（关键检查点 vs 自主谱系）。
+  - 趋势演进：2025-2026 证据显示从综述和概念验证型 AI 科学家，走向面向特定任务、可核验、更可靠的智能体脚手架和更难评测基准；整体仍处于当前前沿。
+  - 开放问题：如何保证报告准确率突破部分准确率限制；基准收益能否迁移到开放发现；如何在不进行逐步监督的情况下定位高杠杆人类介入点。
   literature_review:
     line_of_work_matrix:
-    - line: Autonomous multi-agent research workflows
-      what_it_solves: Organizes hypothesis formation, experimentation, analysis, and
-        reporting into repeatable agentic pipelines that can generate, test, and refine
-        directions over multiple rounds.
-      what_remains_open: Reliability outside structured, rapidly verifiable domains;
-        scaling beyond short horizons; weak-direction rejection and evidence preservation
-        remain mostly unproven.
-    - line: Evidence-calibrated hypothesis search and epistemic tracking
-      what_it_solves: Maintains explicit hypotheses, evidence, beliefs, or diagnostic
-        results and uses accumulated evidence to steer generation and revision, reducing
-        unsupported claims.
-      what_remains_open: Whether epistemic gain or tree-search criteria transfer across
-        domains and align with real discovery value; revision boundaries are validated
-        only on selected benchmarks.
-    - line: Oversight, authority separation, and human-AI collaboration
-      what_it_solves: Separates generative cognition from deterministic evaluation/promotion
-        or targeted human intervention, improving trust and avoiding fabricated or
-        hallucinated conclusions.
-      what_remains_open: Optimal intervention granularity and authority boundaries
-        are not yet generalized beyond specific decision points, tasks, and case studies.
-    - line: Benchmarks, surveys, and evaluation design for scientific discovery
-      what_it_solves: Makes systems comparable through task suites, workflow dimensions,
-        and domain-conditioned autonomy analyses, exposing capability gaps and difficulty
-        shifts.
-      what_remains_open: Proxy metrics such as benchmark accuracy, statement accuracy,
-        token/time cost, and success rate have unclear connection to downstream scientific
-        novelty or utility.
+    - line: Iterative hypothesis search and research trajectory control
+      what_it_solves: Generating, branching, and pruning hypotheses while keeping
+        multi-round search traceable
+      what_remains_open: Evaluations are often task-specific; transfer to open-ended
+        discovery and longer horizons remains unverified
+    - line: Evidence tracking and verifiable scientific reporting
+      what_it_solves: Grounding generated claims in executed results or literature
+        and revising them when evidence conflicts
+      what_remains_open: Residual statement inaccuracy and unsupported claims persist;
+        several method papers lack visible limitation sections
+    - line: Benchmark-based evaluation of autonomous research agents
+      what_it_solves: Providing comparable tasks to measure real-world biology or
+        experiment-stage research capability
+      what_remains_open: Harder benchmarks produce large accuracy drops, and proxy
+        task utility for genuine discovery is not established
+    - line: Human-AI collaboration and autonomy calibration
+      what_it_solves: Placing human judgment at high-leverage decision points while
+        allowing autonomous research cycles
+      what_remains_open: Domain-conditioned autonomy and delayed, ethical, or institutionally
+        accountable settings remain unresolved
     consensus:
-    - Evidence-grounded hypothesis generation is treated as more reliable than free-form
-      ideation; systems use prior failures, diagnostics, literature, or explicit belief
-      state to select next hypotheses.
-    - Iteration over multiple hypothesis rounds, with revision or backtracking, is
-      a shared core pattern across agentic discovery systems.
-    - Separating generation/implementation from evaluation/authority or verifiable
-      reporting is repeatedly used to reduce unsupported claims, hallucinated citations,
-      or fabricated results.
-    - 'Autonomy is regarded as domain-conditioned: it works best in structured, executable,
-      rapidly verifiable settings and remains limited in delayed, embodied, heterogeneous,
-      ethical, or institutionally accountable contexts.'
-    - Human oversight is valuable when placed at high-leverage decision points rather
-      than as exhaustive step-by-step supervision, but the evidence is limited to
-      specific pipelines or cases.
+    - Autonomous discovery systems should couple hypothesis generation with executed
+      evidence rather than relying only on open-ended idea generation.
+    - Explicit scaffolds such as trees, debates, or iterative cycles help make research
+      trajectories inspectable and re-groundable.
+    - Targeted human oversight at high-leverage points can improve outcomes without
+      requiring exhaustive step-by-step supervision.
     disagreements:
-    - 'Interaction mode differs: targeted human intervention, deterministic program
-      authority, fully autonomous cycles, and plug-and-play scaffolds impose different
-      control boundaries.'
-    - 'Hypothesis search structure differs: some use tree-based branching with backtracking,
-      others use structured debate, evolutionary selection plus systematic planning,
-      or epistemic-gain scoring.'
-    - 'Representation differs: explicit epistemic trees linking hypotheses/evidence/beliefs
-      versus shared structured world models versus multi-agent textual debate and
-      memory.'
-    - 'Evaluation target differs: system-level benchmark wins, implementation success
-      and token/time cost, report statement accuracy, or unsupported-claim error reduction.'
-    - 'Deployment setting differs: combinatorial optimization, time-series forecasting
-      architecture search, biology research tasks, and multi-domain open-ended scientific
-      objectives have different verifiability and supervision signals.'
+    - 'Search representation differs: some use tree branching and backtracking, while
+      others use epistemic trees, multi-agent debate, or evolutionary-systematic ideation.'
+    - 'Supervision mode differs: systems range from full autonomy to targeted human-in-the-loop
+      checkpoints and broader autonomy-spectrum framings.'
+    - 'Evaluation target differs: some systems are assessed on experiment-stage research
+      benchmarks, others on real-world biology tasks or domain forecasting and optimization
+      settings.'
     open_questions:
-    - Can epistemic tracking and tree-based hypothesis search be validated on open-ended
-      discovery where labels are delayed, contested, or missing rather than on current
-      benchmark suites?
-    - What is the minimal authority or human oversight required to prevent fabricated
-      conclusions without suppressing useful autonomous exploration?
-    - Do current proxy metrics, including benchmark score, statement accuracy, implementation
-      success, and unsupported-claim rate, predict the long-term scientific value
-      of generated hypotheses?
-    - How do these methods scale beyond 20-cycle runs or three case studies, and can
-      they reject weak research directions early under compute constraints?
-    - Several top systems lack visible code, datasets, baselines, or limitation details;
-      what external replications are needed to separate architecture contributions
-      from task-specific tuning?
+    - How can report-level statement accuracy be improved beyond the reported 79.4%
+      while preserving traceability?
+    - Do benchmark gains on ARC-Bench or LABBench2 transfer to open-ended, delayed,
+      or high-accountability scientific discovery?
+    - What minimal human intervention pattern is enough to reject weak directions
+      without reverting to step-by-step oversight?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 自主多智能体研究工作流
-      解决的问题: 将假设形成、实验、分析和报告组织为可重复的智能体流水线，支持多轮生成、测试和细化。
-      尚未覆盖: 在结构化、可快速验证领域之外的可靠性；超出短周期后的扩展能力；弱方向拒绝和证据保存尚未充分证明。
-    - 路线: 证据校准的假设搜索与认知跟踪
-      解决的问题: 维护显式假设、证据、信念或诊断结果，并据此引导假设生成与修正，减少无证据主张。
-      尚未覆盖: 认知增益或树搜索准则能否跨领域迁移并与真实发现价值一致，目前只在选定基准上验证；修订边界仍不明确。
-    - 路线: 监督、权威分离与人机协作
-      解决的问题: 将生成式认知与确定性评估/晋升或精准人工干预分离，降低伪造或幻觉结论的风险。
-      尚未覆盖: 最优干预粒度和权威边界尚未推广到特定决策点、任务和案例之外。
-    - 路线: 基准、综述与科学发现评测设计
-      解决的问题: 通过任务集、工作流维度和领域条件化自主性分析，使系统具备可比性并显现能力差距。
-      尚未覆盖: 基准准确率、陈述准确率、token/时间成本、成功率等代理指标与下游科学新颖性、实用性的关系尚不清晰。
+    - 路线: 迭代式假设搜索与研究轨迹控制
+      解决的问题: 生成、分支和剪枝假设，同时让多轮搜索可追踪
+      尚未覆盖: 评测偏向特定任务；向开放发现和更长周期的迁移尚未验证
+    - 路线: 证据追踪与可验证科学报告
+      解决的问题: 用执行结果或文献为生成结论溯源，并在证据冲突时修正
+      尚未覆盖: 仍存在陈述不准确和无证据主张；部分方法论文缺少可见局限性说明
+    - 路线: 自主研究智能体的基准评测
+      解决的问题: 通过可比任务衡量系统在真实生物学或实验阶段的研究能力
+      尚未覆盖: 难度提升导致显著准确率下降；代理任务能否对应真实发现效用尚未建立
+    - 路线: 人机协作与自主性校准
+      解决的问题: 在自主循环中把人类判断放在高杠杆决策点
+      尚未覆盖: 领域条件化自主、伦理与高问责等延迟场景仍未解决
     共识:
-    - 有证据支撑的假设生成被认为比自由构思更可靠；系统利用先前失败、诊断、文献或显式信念状态选择下一假设。
-    - 多轮假设迭代、修正或回溯是当前智能体发现系统的共同核心模式。
-    - 将生成/实现与评估/权威分离或引入可验证报告，反复被用于减少无证据主张、幻觉引用或虚假结果。
-    - 自主性被认为是领域条件化的：适合结构化、可执行、可快速验证的环境，在延迟、具身、异质、伦理或需机构问责的环境中受限。
-    - 精准的人工干预放在高杠杆决策点往往优于完全自主或逐步监督，但现有证据仍限于特定管线或案例。
+    - 自主发现系统应把假设生成与已执行证据结合，而不是只做开放式构思。
+    - 树、辩论、循环等显式脚手架有助于让研究轨迹可检查、可持续修正。
+    - 人类监督在高杠杆点介入有效，但无需逐步覆盖每一步。
     分歧:
-    - 交互方式不同：精准人类干预、确定性程序权威、全自主循环和即插即用脚手架施加不同的控制边界。
-    - 假设搜索结构不同：基于树的分支与回溯、结构化辩论、进化选择加系统规划，或基于预期认知增益的评分。
-    - 表示方式不同：显式认知树链接假设/证据/信念，共享结构化世界模型，或多智能体文本辩论与记忆。
-    - 评测目标不同：系统级基准获胜、实现成功率与 token/时间成本、报告陈述准确率，或减少无证据主张。
-    - 部署场景不同：组合优化、时间序列预测架构搜索、生物学研究任务以及多领域开放式科学问题在可验证性和监督信号上差异明显。
+    - 搜索表示不同：有的采用分支回溯或认知树，有的采用多智能体辩论或进化-系统化构思。
+    - 监督模式不同：从完全自主到关键点人机协作，再到更宽的自主性谱系。
+    - 评测对象不同：分别面向实验阶段研究基准、真实生物学任务，以及预测或优化等领域任务。
     开放问题:
-    - 认知跟踪与树式假设搜索能否在标签延迟、存在争议或缺失的开放式发现中得到验证，而不仅是当前基准？
-    - 为防止伪造结论但不过度抑制有效自主探索，最少需要何种权威或人工监督？
-    - 当前代理指标，包括基准分数、陈述准确率、实现成功率和无证据主张率，能否预测生成假设的长期科学价值？
-    - 这些方法超出 20 个周期或三个案例后如何扩展，并在计算约束下尽早拒绝弱方向？
-    - 多个系统缺少可见代码、数据集、基线或局限性说明；需要哪些外部复现来区分架构贡献与任务特定调优？
+    - 能否在保持可溯源的同时，把报告陈述准确率提升到超过已报告的 79.4%？
+    - ARC-Bench 或 LABBench2 上的基准收益能否迁移到开放、延迟或高问责的科学发现？
+    - 如何用最少的人类介入识别错误方向，而不退回逐步监督？
   synthesis_status: llm
   generation_notes: []
 - id: automated_experimentation
@@ -1798,129 +1569,104 @@ topics:
     score: 48.1
     url: https://arxiv.org/abs/2508.06569v1
   related_work_outline:
-  - 'Mainstream direction: LLM-driven agentic experimentation that closes the hypothesis-experiment-evaluation
-    loop, applied to recommender research labs, machine-learned interatomic potentials,
-    materials characterization, self-driving microscopy, and distributed lab optimization.'
-  - 'Shared research pattern: Separate high-level reasoning from repeated optimization
-    or model updates, use fixed scorecards or Bayesian optimization for acceptance,
-    and validate through digital or physical closed-loop campaigns rather than isolated
-    model metrics.'
-  - 'Key differences: Automation goals range from full research-lab governance to
-    experiment-campaign supervision and predictive twins; interaction modes span human-in-the-loop
-    to autonomous; evidence ranges from conceptual reviews to physical flow-chemistry
-    and microscopy tasks.'
-  - 'Trend evolution: 2025 papers mostly set agendas through review or position work,
-    while 2026 papers add concrete agentic frameworks with persistent state and physical
-    or digital validation, showing movement from concept toward operational deployment
-    within the current frontier.'
-  - 'Open questions: Reproducibility and governance of autonomous labs, cross-domain
-    transfer, noise robustness under small data, inference-cost control, and alignment
-    between local proxy scorecards and true discovery value remain unresolved.'
+  - 'Mainstream direction: LLM-driven or agentic systems that autonomously propose
+    hypotheses, edit code or set up experiments, run closed-loop optimization, and
+    interpret outcomes across materials, chemistry, microscopy, and recommender-system
+    research.'
+  - 'Shared research pattern: separate high-level reasoning from lower-level execution
+    or optimization loops, incorporate physical constraints or model feedback, and
+    validate on proof-of-concept computational or physical tasks.'
+  - 'Key differences: deployment settings range from conceptual lab agendas, HPC code-editing
+    agents, Bayesian optimization supervisors, and predictive digital twins to distributed
+    FAIR collaboration and noisy-feature recovery.'
+  - 'Trend evolution: evidence is mostly 2025-2026, shifting from reviews and single-loop
+    optimization toward persistent, agentic, multi-agent, and coupled digital-twin
+    workflows; longer historical trend cannot be established from the packet.'
+  - 'Open questions: generalization beyond narrow demonstrations, standardized benchmarks,
+    governance and reproducibility, and the unresolved contribution of LLM reasoning
+    versus optimizers or physical priors.'
   related_work_outline_zh:
-  - 主流方向：以LLM为驱动的智能体实验闭环，自动完成假设提出、实验执行、结果评估与解释，覆盖推荐系统研究、机器学习原子间势、材料表征、自主显微镜和分布式实验优化。
-  - 研究共性：将高层推理与重复优化或模型更新分离，采用固定评分卡或贝叶斯优化作为接受或撤销依据，并通过数字或物理闭环实验进行验证。
-  - 关键差异：自动化目标从研究实验室治理、实验活动监督到预测数字孪生不等；交互方式从人类在环到自主运行；证据从概念综述到流动化学、显微镜和材料表征等物理任务。
-  - 趋势演进：2025年多为立场或综述议程，2026年出现带有持久状态和物理或数字验证的具体智能体框架；主题在近期前沿内从概念走向运行部署。
-  - 开放问题：自主实验室的可复现性与治理、跨领域迁移、小数据低强度噪声鲁棒性、成本控制，以及局部代理评分卡与真实发现价值的一致性。
+  - 主流方向：由LLM或智能体驱动的系统自主提出假设、执行代码或实验、运行闭环优化并解释结果，应用于材料、化学、显微镜和推荐系统研究。
+  - 研究共性：将高层推理与低层执行或优化循环分离，引入物理约束或模型反馈，并在计算或物理概念验证任务上检验闭环能力。
+  - 关键差异：部署设置涵盖概念性议程、HPC代码编辑智能体、贝叶斯优化监督者、预测数字孪生、分布式FAIR协作与噪声特征恢复；评测目标也各不相同。
+  - 趋势演进：证据集中于2025-2026年，从综述和单环优化走向持久化、多智能体和耦合数字孪生工作流，更长历史趋势无法由给定证据判断。
+  - 开放问题：能否从窄概念验证泛化到多样任务；缺乏标准化基准、治理和可复现性标准；LLM推理相对优化器或物理先验的实际增益仍未量化。
   literature_review:
     line_of_work_matrix:
-    - line: End-to-end autonomous research-lab and pipeline automation
-      what_it_solves: Framing entire research cycles, including ideation, literature
-        analysis, experimental design, execution, interpretation, manuscript drafting,
-        and provenance logging, as automatable workflows.
-      what_remains_open: Governance, community coordination, implemented prototypes,
-        and empirical validation are missing or unresolved.
-    - line: Agentic experiment campaign orchestration
-      what_it_solves: Maintaining persistent optimization state across computational
-        or physical campaigns while separating LLM reasoning from repeated Bayesian
-        optimization or code-editing loops.
-      what_remains_open: Inference cost is substantial, domain coverage remains limited,
-        and comparisons with human-led campaign efficiency are not standardized.
-    - line: Predictive digital twins for instruments and samples
-      what_it_solves: Forecasting outcomes, uncertainty, and risk of candidate operations
-        by pairing sample-state representations with instrument or compute-infrastructure
-        models.
-      what_remains_open: Validation is modality-specific, instrument-model mismatch
-        remains, and transfer beyond the demonstrated microscopy or color-mixing settings
-        is not shown.
-    - line: Noisy-feature detection and recovery for self-driving labs
-      what_it_solves: Detecting and correcting noisy features in experimental datasets
-        by analyzing dataset size, noise intensity, noise type, and feature distribution
-        with kNN-based workflows.
-      what_remains_open: Low-intensity noise, discrete or narrow feature distributions,
-        and generalization beyond DFT and self-driving-lab datasets remain unresolved.
-    - line: Reviews and agenda-setting frameworks for automated discovery
-      what_it_solves: Synthesizing machine learning, AutoML, generative modeling,
-        and autonomous experimentation approaches and setting community directions
-        for evaluation and governance.
-      what_remains_open: Direct empirical validation is limited; data quality, interpretability,
-        and alignment between proxy metrics and real material or scientific utility
-        remain open.
+    - line: Agentic research orchestration
+      what_it_solves: Automating hypothesis generation, code or experiment execution,
+        job management, and interpretation as an end-to-end research loop.
+      what_remains_open: Most proposals lack implemented prototypes or empirical validation;
+        cost, governance, and provenance standards remain unresolved.
+    - line: Closed-loop optimization and self-driving laboratory control
+      what_it_solves: Persistent campaign design and sequential decision-making across
+        computational and physical systems, including Bayesian optimization and active
+        learning.
+      what_remains_open: Demonstrations are often narrow; agents may fail to reach
+        physical targets, and scalability beyond simple or single-instrument tasks
+        is not established.
+    - line: Predictive digital twins and representation modeling
+      what_it_solves: Forecasting candidate operation outcomes, uncertainty, and risk
+        by separating sample and instrument state for autonomous acquisition.
+      what_remains_open: Validation is restricted to a single microscopy modality;
+        missing noise and physics mechanisms and out-of-distribution sufficiency remain
+        open.
+    - line: Data infrastructure and quality for autonomous laboratories
+      what_it_solves: FAIR data sharing, distributed collaboration, automatic indexing
+        and model updates, and noisy-feature detection or recovery.
+      what_remains_open: Proof-of-concept tasks and selected datasets leave scaling,
+        cross-ecosystem adoption, and generalizability to other materials settings
+        unverified.
     consensus:
-    - Multiple systems agree on closing an experiment loop that includes proposing
-      changes, executing or simulating them, evaluating by constraints or fitness,
-      and updating persistent state.
-    - There is a shared shift from hyperparameter optimization toward higher-level
-      experiment design, interpretation, and model or campaign management.
-    - Physical and digital evaluations are used to demonstrate autonomy, but evidence
-      quality varies and often lacks standardized baselines or released artifacts.
-    - Human oversight is recognized as important for guidance, review, or governance,
-      even in systems described as autonomous.
+    - Systems increasingly combine LLM reasoning with executable optimization loops,
+      often keeping high-level reasoning separate from repeated low-level execution.
+    - Autonomous experimentation claims are usually demonstrated on proof-of-concept
+      computational or physical tasks using domain-specific scorecards or physical
+      objectives.
+    - Data quality, physical constraints, infrastructure, governance, and reproducibility
+      are recognized as critical unresolved enablers.
     disagreements:
-    - 'Interaction modes differ: some propose fully autonomous research labs, while
-      others keep human experts in the loop for novelty assessment, feedback, or campaign
-      supervision.'
-    - 'Representations differ: language agents that edit code or manage campaigns,
-      learned predictive twins, and nearest-neighbor data correction rely on different
-      assumptions about where intelligence and predictive modeling are needed.'
-    - 'Evaluation targets differ: recommender-research automation, interatomic-potential
-      training, microscopy, flow chemistry, color mixing, and data-cleaning benchmarks
-      are not directly comparable.'
-    - 'Deployment assumptions differ: HPC job management, nanoHUB infrastructure,
-      physical instruments, and purely digital tasks impose different reproducibility
-      and scaling requirements.'
+    - 'Interaction mode differs: fully autonomous multi-agent workflows, agent-supervised
+      Bayesian optimization, human-in-the-loop expert guidance, and conceptual governance
+      agendas.'
+    - 'Evaluation targets differ: physically constrained learned potentials, closed-loop
+      material property or yield optimization, microscopy prediction fidelity, and
+      noisy feature recovery.'
+    - 'Deployment settings differ: computational HPC code editing, physical self-driving
+      labs, predictive microscopy, and distributed FAIR collaboration.'
     open_questions:
-    - Which evaluation protocols would certify that an autonomous experiment system
-      produces reproducible, governable, and scientifically meaningful results beyond
-      task-specific scorecards?
-    - How do predictive twins and agentic controllers transfer across instrument modalities,
-      material systems, and lab infrastructures?
-    - Can noise detection and closed-loop optimization remain reliable with small,
-      narrow, or low-intensity-noise datasets?
-    - What is the cost-benefit boundary for LLM inference in long-running physical
-      campaigns, and when is human supervision necessary?
+    - Can agentic or closed-loop systems transfer beyond narrow demonstrations to
+      more complex multi-objective or multi-instrument scientific workflows?
+    - How much of observed success comes from LLM reasoning rather than the chosen
+      optimizer, experiment design, or physical and domain priors?
+    - What standardized benchmarks, provenance rules, cost bounds, and governance
+      mechanisms are needed to make autonomous research labs reproducible and trustworthy?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 端到端自主研究实验室与管线自动化
-      解决的问题: 将构思、文献分析、实验设计、执行、解释、手稿起草和溯源记录等完整研究循环转化为可自动化工作流。
-      尚未覆盖: 治理、社区协调、已实现原型和经验验证仍然缺失或未解决。
-    - 路线: 智能体实验活动编排
-      解决的问题: 在计算或物理实验中维持持久优化状态，并将LLM推理与重复的贝叶斯优化或代码编辑循环分离。
-      尚未覆盖: 推理成本较高，展示领域仍有限，与人工主导实验效率的比较缺乏标准化。
-    - 路线: 仪器与样本的预测数字孪生
-      解决的问题: 通过将样本状态表示与仪器或计算基础设施模型配对，预测候选操作的结果、不确定性和风险。
-      尚未覆盖: 验证局限于特定模态，仪器模型失配仍存在，未展示超出显微镜或颜色混合场景的迁移。
-    - 路线: 自驱动实验室噪声特征检测与恢复
-      解决的问题: 基于kNN工作流分析数据集大小、噪声强度、噪声类型和特征分布，检测并纠正实验数据中的噪声特征。
-      尚未覆盖: 低强度噪声、离散或窄分布特征，以及DFT和自驱动实验室数据集之外的泛化仍不足。
-    - 路线: 自动化发现的综述与议程框架
-      解决的问题: 综合机器学习、AutoML、生成建模和自主实验方法，并提出评估与治理的社区方向。
-      尚未覆盖: 直接实证验证有限；数据质量、可解释性以及代理指标与真实材料或科学效用之间的对齐仍开放。
+    - 路线: 智能体研究编排
+      解决的问题: 自动化假设生成、代码或实验执行、作业管理和结果解释，形成端到端研究循环。
+      尚未覆盖: 多数方案缺少可运行原型或实证验证；成本、治理和来源追踪标准仍不明确。
+    - 路线: 闭环优化与自驱动实验室控制
+      解决的问题: 在计算和物理系统中持续设计实验并进行序贯决策，包括贝叶斯优化和主动学习。
+      尚未覆盖: 演示任务通常较窄；可能无法达到物理目标，复杂或多仪器任务的可扩展性尚未验证。
+    - 路线: 预测数字孪生与表示建模
+      解决的问题: 分离样本和仪器状态，预测候选操作的结果、不确定性与风险，支持自主采集。
+      尚未覆盖: 当前验证限于单一显微镜模态，噪声和缺失物理机制以及分布外状态是否足够仍待回答。
+    - 路线: 面向自动化实验室的数据基础设施与质量
+      解决的问题: 提供FAIR数据共享、分布式协作、自动索引和模型更新，以及噪声特征检测与恢复。
+      尚未覆盖: 概念验证和有限数据集尚未证明更大规模、跨生态采用和对其他材料场景的泛化。
     共识:
-    - 多项工作都围绕闭环实验展开：提出变更、执行或仿真、依据约束或适应度评估、更新持久状态。
-    - 普遍从超参数优化走向更高层的实验设计、解释、模型或实验活动管理。
-    - 数字与物理验证并存，但基线标准化、工件发布和可复现证据仍不完整。
-    - 人类监督在指导、评审或治理中的作用被多数工作承认，即便系统被描述为自主。
+    - 系统越来越多地结合LLM推理与可执行优化循环，并常将高层推理与重复性低层执行分离。
+    - 自主实验声明多在计算或物理概念验证任务上，以领域专用评分卡或物理目标进行检验。
+    - 数据质量、物理约束、基础设施、治理与可复现性被普遍视为尚未解决的关键使能因素。
     分歧:
-    - 交互方式不同：部分主张完全自主研究实验室，部分保留人类专家进行新颖性评估、反馈或实验活动监督。
-    - 表示方式不同：语言代理编辑代码或管理实验活动、学习预测数字孪生、最近邻数据校正各自依赖不同假设。
-    - 评测目标不同：推荐系统研究自动化、原子间势训练、显微镜、流动化学、颜色混合和数据清洗基准难以直接比较。
-    - 部署假设不同：HPC作业管理、nanoHUB基础设施、物理仪器和纯数字任务对可复现性与扩展性有不同要求。
+    - 交互方式不同：全自主多智能体流程、智能体监督贝叶斯优化、人在环路专家指导以及概念性治理议程并存。
+    - 评测目标不同：受物理约束的势函数、闭环材料性质或产率优化、显微镜预测保真度、噪声特征恢复各有侧重。
+    - 部署场景不同：计算HPC代码编辑、物理自驱动实验室、预测显微镜和分布式FAIR协作并存。
     开放问题:
-    - 哪些评测协议能证明自主实验系统在任务特定评分卡之外仍能产生可复现、可治理且有科学意义的结果？
-    - 预测数字孪生和智能体控制器如何跨仪器模态、材料体系和实验室基础设施迁移？
-    - 在小样本、窄分布或低强度噪声条件下，噪声检测与闭环优化是否仍可靠？
-    - LLM推理在长期物理实验中的成本收益边界在哪里，何时必须保留人类监督？
+    - 智能体或闭环系统能否从窄概念验证迁移到更复杂的多目标、多仪器科学工作流？
+    - 观测到的成功中有多少来自LLM推理，又有多少来自优化器、实验设计或物理和领域先验？
+    - 需要哪些标准化基准、来源追踪规则、成本约束和治理机制，才能使自主研究实验室可复现且可信？
   synthesis_status: llm
   generation_notes: []
 - id: scientific_discovery_agents
@@ -1993,113 +1739,99 @@ topics:
     score: 60.3
     url: https://arxiv.org/abs/2606.08234v1
   related_work_outline:
-  - 'Mainstream direction: The field is converging on benchmarkable end-to-end scientific
-    discovery agents, using environments and evidence-grounded tasks such as DISCOVERYWORLD,
-    TruthInsightBench, and 1GC-7RC to expose coding-agent limits.'
-  - 'Shared research pattern: Most work decomposes discovery into question or hypothesis
-    formation, experimental execution, evidence interpretation, and safety or audit
-    checks, then evaluates results through automated or LLM-judge metrics.'
-  - 'Key differences: Contributions differ in focus: some build blind discovery tasks
-    and evaluation coverage, others create auditable question certificates, trajectory-aware
-    safety reasoning, experience evolution, or vetted code libraries.'
-  - 'Trend evolution: The available top-paper evidence is concentrated in 2024-2026;
-    work is shifting from broad virtual discovery environments toward evidence-maturity
-    evaluation, auditability, safety, and reproducible scientific infrastructure.'
-  - 'Open questions: Whether proxy metrics and LLM judges align with domain experts;
-    how to ensure controls, robustness, falsifiability, and cross-domain generalization;
-    and how safety guarantees hold for compositional tool chains and wet-lab actions.'
+  - 'Mainstream direction: building and evaluating agents for multi-step scientific
+    workflows, especially virtual discovery tasks, blind evidence analysis, code/lab
+    experiment generation, and safety-checked execution.'
+  - 'Shared research pattern: treating discovery as a closed loop of question, experiment,
+    analysis, and conclusion, with automated or LLM-based scoring for task success,
+    evidence maturity, or scientific soundness.'
+  - 'Key differences: evaluation target and interaction setting vary from synthetic
+    text worlds and frozen-data blind tasks to constrained coding, wet-lab, and tool-chain
+    control.'
+  - 'Trend evolution: work moves from broad virtual benchmark environments in 2024
+    toward evidence-grounded blind evaluation, auditable question formation, code-library
+    infrastructure, and safety or experience loops through 2025-2026.'
+  - 'Open questions: how well LLM judges replace domain experts, how agents generalize
+    across domains and base models, and how to measure true discovery rather than
+    execution competence.'
   related_work_outline_zh:
-  - 主流方向：领域正汇聚到可基准化的端到端科学发现智能体，通过 DISCOVERYWORLD、TruthInsightBench、1GC-7RC 等环境与证据锚定任务暴露编码智能体的局限。
-  - 研究共性：多数工作把发现流程分解为问题或假设形成、实验执行、证据解释以及安全或审计检查，并用自动指标或 LLM 裁判评估结果。
-  - 关键差异：各工作侧重点不同：有的构建盲态发现任务与评测覆盖，有的做可审计问题证书、轨迹感知安全、经验演化或经验证代码库。
-  - 趋势演进：可见重点论文集中在 2024-2026 年，当前趋势从宽泛的虚拟发现环境转向强调证据成熟度、可审计性、安全性和可复现基础设施。
-  - 开放问题：代理指标与领域专家是否一致；如何保证对照、稳健性、可证伪性与跨域泛化；组合工具链和湿实验动作的安全保证仍未解决。
+  - 主流方向：构建并评测可执行多步科学流程的智能体，尤其是虚拟发现任务、盲证据分析、代码/湿实验生成以及带安全检查的执行。
+  - 研究共性：把科学发现视为“问题—实验—分析—结论”的闭环，用自动化或LLM评分评价任务成功、证据成熟度或科学合理性。
+  - 关键差异：评测目标和交互设置不同，从合成文本世界、冻结数据盲任务到受限编码、湿实验室与工具链控制。
+  - 趋势演进：2024年先出现宽口径虚拟环境，2025-2026年向证据锚定盲评测、可审计问题形成、代码库基础设施和安全的经验循环演变。
+  - 开放问题：LLM评判能否替代领域专家、智能体能否跨领域和跨基座模型泛化，以及如何衡量真正发现而非执行能力。
   literature_review:
     line_of_work_matrix:
-    - line: Benchmark and environment design for end-to-end discovery
-      what_it_solves: Creates controlled tasks requiring hypothesis formation, experiment
-        design, execution, analysis, and conclusions, making discovery-agent capability
-        comparable by task completion or evidence maturity.
-      what_remains_open: Automated and LLM-judge evaluation may not align with domain-expert
-        judgment; single model, blind task, and limited-domain settings leave cross-domain
-        validity unproven.
-    - line: Auditable question and claim scaffolding
-      what_it_solves: Makes agent-generated research questions and conclusions inspectable
-        through structured artifacts such as research question certificates and evidence
-        scoring rubrics.
-      what_remains_open: Current evidence relies on preliminary LLM judges and restricted
-        LLM-agent topics; human expert validation and sensitivity to base models are
-        missing.
-    - line: Safety-grounded and experience-based execution
-      what_it_solves: Integrates safety checks or reusable execution experience into
-        agent loops to reduce unsafe tool-chain actions and improve wet-lab task completion.
-      what_remains_open: Compositional risk detection may still be incomplete; evidence
-        covers selected robotic, wet-lab, or tool-risk tasks without formal safety
-        guarantees or broad hardware validation.
-    - line: Scientific code and infrastructure distillation
-      what_it_solves: Turns external scientific repositories into vetted domain-specific
-        code examples that downstream discovery agents can use to produce more complete
-        and scientifically sound experiments.
-      what_remains_open: Validation is mainly on materials science repositories; LLM-as-judge
-        agreement with experts is only moderate, leaving multi-domain coverage and
-        judge reliability open.
+    - line: Simulation-based evaluation environments
+      what_it_solves: Provides standardized virtual tasks and scoring to compare agents
+        on complete discovery loops from hypothesis to conclusion.
+      what_remains_open: Whether success in these environments transfers to real scientific
+        insight outside the designed task distribution.
+    - line: Evidence-grounded blind task evaluation
+      what_it_solves: Tests whether agents derive defensible claims from frozen data
+        without source conclusions, using fixed LLM judgment.
+      what_remains_open: Generalizability across base models and domains is unproven;
+        LLM-judge agreement with domain experts remains a verification gap.
+    - line: Closed-loop experiment execution and safety
+      what_it_solves: Connects agent reasoning to code or wet-lab actions and adds
+        trajectory-aware safety checks and reusable experience.
+      what_remains_open: Limited to specific domains or task settings; external validation
+        across hardware, datasets, and compositional risks is missing.
+    - line: Auditable question formation
+      what_it_solves: Makes assumptions, mechanisms, and falsifiable hypotheses explicit
+        so research questions can be inspected before experiments.
+      what_remains_open: Evidence is preliminary and judged by LLMs rather than human
+        domain experts, leaving expert utility unresolved.
     consensus:
-    - Automated agents can execute and document analyses, but they plateau when tasks
-      require controls, robustness, falsifiability, and cross-dataset generalization.
-    - Scientific discovery requires more than code generation or task completion;
-      evidence maturity, auditability, and safety must be explicitly evaluated.
-    - Strong baselines that perform well in prior generic environments struggle on
-      discovery-specific tasks, indicating that scientific discovery introduces distinct
-      challenges.
+    - Papers agree on decomposing scientific discovery into agent-executed stages
+      such as question formation, experiment design, analysis, and reporting.
+    - They converge on automated or LLM-based evaluation as a scalable, repeatable
+      substitute for manual review, while acknowledging limited expert agreement.
+    - Current agents are reported as competent at execution and documentation but
+      weak in controls, robustness, falsifiability, and safety judgment.
     disagreements:
-    - 'Works differ in primary evaluation target: task completion and action relevance
-      versus blind evidence maturity versus end-to-end ML training under resource
-      constraints.'
-    - 'They differ in supervision and judgment signal: some use fixed automated metrics,
-      some use LLM judges, and some augment with domain-expert judgment while others
-      do not.'
-    - Deployment assumptions vary from text-based virtual environments and coding-agent
-      workflows to wet-lab robotic execution and safety-critical tool chains.
-    - Some systems treat safety and auditability as structured artifacts or pipeline
-      stages, while others treat them as trajectory-level feedback or reusable execution
-      experience.
+    - 'Evaluation targets differ: some assess task completion in synthetic discovery
+      tasks, others assess blind evidence maturity, code/lab experiment quality, or
+      tool-chain safety.'
+    - 'Interaction modes differ: text-based virtual worlds, frozen-data analysis,
+      constrained single-GPU coding, robotic wet-lab manipulation, and multi-stage
+      tool use.'
+    - 'Verification signals differ: automatic task metrics, LLM judges, domain-expert
+      comparison, evidence auditability, and trajectory-aware safety gates are used
+      separately.'
     open_questions:
-    - Do current automated and LLM-judge metrics track domain-expert scientific quality
-      well enough to guide agent development?
-    - What evaluation designs can measure whether an agent produces trustworthy claims,
-      including controls, robustness, falsifiability, and cross-domain generalization?
-    - How can safety reasoning and experience evolution transfer across different
-      laboratories, hardware, scientific domains, and base models?
-    - What infrastructure is needed to generate and validate domain-specific code
-      libraries beyond materials science without losing scientific soundness?
+    - How should evidence-grounded metrics be validated across scientific domains,
+      base models, and claim types so they predict real decision utility?
+    - What separates agents that only execute and document analyses from those that
+      can generate controls, robustness checks, and falsifiable scientific claims?
+    - Can safety and reliability guarantees from simulated or controlled labs transfer
+      to open-ended, cross-domain discovery workflows?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 面向端到端发现的基准与环境设计
-      解决的问题: 构建受控任务，要求智能体完成假设形成、实验设计、执行、分析和结论，使发现能力在任务完成度或证据成熟度下可比较。
-      尚未覆盖: 自动和 LLM 评价未必与领域专家一致；单一模型、盲任务和有限领域设定尚未证明跨域有效性。
-    - 路线: 可审计问题与主张脚手架
-      解决的问题: 通过研究问题证书和证据评分细粒度工件，使智能体生成的问题和结论可检查、可审计。
-      尚未覆盖: 现有评估依赖初步 LLM 评审和受限主题，缺少人类专家验证与不同基座模型的敏感性证据。
-    - 路线: 安全锚定与经验驱动执行
-      解决的问题: 在智能体循环中加入安全检查或可复用执行经验，减少多步工具链风险并提高湿实验任务完成率。
-      尚未覆盖: 组合风险检测仍可能不完整；证据限于特定机器人、湿实验或工具风险任务，缺少正式安全保证和跨硬件验证。
-    - 路线: 科学代码与基础设施蒸馏
-      解决的问题: 把外部科学仓库提炼为经验证的领域代码示例，供下游发现智能体生成更完整且科学合理的实验。
-      尚未覆盖: 主要在材料科学仓库上验证；LLM 裁判与专家仅中等一致，多领域覆盖和裁判可靠性未解决。
+    - 路线: 基于仿真的评测环境
+      解决的问题: 提供标准化虚拟任务和评分，比较智能体在从假设到结论的完整发现闭环上的表现。
+      尚未覆盖: 这些环境中的成功是否能迁移到设计任务分布之外的真实科学判断仍不确定。
+    - 路线: 证据锚定的盲任务评测
+      解决的问题: 在隐藏来源结论的情况下，测试智能体能否从冻结数据中得出可辩护主张，并用固定 LLM 裁判评分。
+      尚未覆盖: 跨基座模型和跨领域泛化未被证明；LLM 裁判与领域专家的一致性仍是验证缺口。
+    - 路线: 闭环实验执行与安全控制
+      解决的问题: 把智能体推理连接到代码或湿实验动作，并加入轨迹感知安全检查和可复用经验。
+      尚未覆盖: 现有验证限于特定领域或任务设置，仍缺少跨硬件、数据集和组合风险的外部验证。
+    - 路线: 可审计的问题形成
+      解决的问题: 明确假设、机制和可证伪假设，使研究问题在实验前可被检查。
+      尚未覆盖: 证据仍属初步，且主要依赖 LLM 评审而非人类领域专家，专家实际效用尚未解决。
     共识:
-    - 当前智能体能执行并记录分析，但在需要对照、稳健性、可证伪性和跨数据集泛化的任务上表现不足。
-    - 科学发现不能只靠代码生成或任务完成度量，需要显式评估证据成熟度、可审计性和安全性。
-    - 在通用环境中表现较好的基线在发现任务上明显遇到困难，说明科学发现带来专门挑战。
+    - 论文一致认为应把科学发现拆分为智能体执行的阶段，例如问题形成、实验设计、分析和报告。
+    - 它们都采用自动化或基于 LLM 的评测作为人工评审的可扩展替代，同时承认与专家判断的一致性有限。
+    - 当前智能体在执行和记录分析方面表现较强，但在对照、稳健性、可证伪性和安全判断方面仍较弱。
     分歧:
-    - 各工作的主要评测目标不同：任务完成与动作相关性、盲态证据成熟度、或资源约束下的端到端机器学习训练。
-    - 监督与判断信号不同：有的采用固定自动指标，有的采用 LLM 裁判，部分结合领域专家判断，另一些未结合。
-    - 部署假设不同：从文本虚拟环境和编码智能体，到湿实验室机器人执行和安全关键工具链。
-    - 安全与审计的位置不同：有的做成结构化证书或流水线阶段，有的作为轨迹级反馈或可复用执行经验。
+    - 评测目标不同：有些评估合成发现任务中的任务完成度，有些评估盲证据成熟度、代码或湿实验质量，或工具链安全。
+    - 交互模式不同：基于文本的虚拟世界、冻结数据分析、受限单 GPU 编码、机器人湿实验操作以及多阶段工具使用。
+    - 验证信号不同：自动任务指标、LLM 裁判、领域专家比较、证据可审计性和轨迹感知安全门被分别使用。
     开放问题:
-    - 当前自动指标和 LLM 裁判是否足够贴近领域专家对科学质量的判断？
-    - 怎样的评测设计能测量智能体是否产生可信主张，包括对照、稳健性、可证伪性和跨域泛化？
-    - 安全推理和经验演化如何在实验室、硬件、科学领域和基座模型之间迁移？
-    - 如何把领域代码库的生成与验证扩展到材料科学之外，同时保持科学合理性？
+    - 如何跨科学领域、基座模型和主张类型验证证据锚定指标，使其预测真实决策效用？
+    - 什么机制能把只会执行和记录分析的智能体，提升为能生成对照、稳健性检查和可证伪科学主张的智能体？
+    - 来自仿真或受控实验室的安全与可靠性保证，能否迁移到开放式、跨领域的发现流程？
   synthesis_status: llm
   generation_notes: []
 - id: paper_writing_agents
@@ -2162,121 +1894,96 @@ topics:
     score: 26.4
     url: https://arxiv.org/abs/2606.08857
   related_work_outline:
-  - 'Mainstream direction: LLM-based and multi-agent systems are being applied across
-    the scientific writing lifecycle, including literature search, drafting, editing,
-    review, soundness assessment, reproduction, and poster generation.'
-  - 'Shared research pattern: Papers decompose academic production into modular subtasks
-    and assign specialized agents or components, often embedded in existing scholarly
-    tools or workflows.'
-  - 'Key differences: Some systems target in-editor writing and tutoring, some target
-    review or soundness assessment, some target reproduction or search, and some target
-    multimodal science communication; they differ in human control, automation, and
-    integration scope.'
-  - 'Trend evolution: Across 2025-2026, work shifts from single-purpose search or
-    reproduction tools toward more integrated multi-agent writing, review, and communication
-    frameworks, though the visible evidence remains within a narrow frontier.'
-  - 'Open questions: Whether outputs align with expert human judgment, how errors
-    propagate across subtasks, and whether automated writing and review are validated
-    outside curated settings remain open.'
+  - 'Mainstream direction: LLM-based multi-agent and plugin systems are being applied
+    to academic writing, review, editing, search, reproduction, and poster generation
+    rather than to a single isolated task.'
+  - 'Shared research pattern: Work is decomposed into specialized agent roles or tool
+    modules and packaged as workflow artifacts, often inside editors or around paper
+    lineage.'
+  - 'Key differences: Interaction ranges from autonomous manuscript or poster production
+    to human-in-the-loop tutoring and editor-native assistance; target outputs and
+    evaluation targets differ accordingly.'
+  - 'Trend evolution: Available evidence covers 2025-2026 and shows movement from
+    isolated tools toward integrated multi-agent writing/research assistance, while
+    rigorous evaluation remains sparse.'
+  - 'Open questions: Reliable automatic quality rubrics, necessary human oversight,
+    robustness beyond specific editors or datasets, and whether reproduction signals
+    improve research utility remain unresolved.'
   related_work_outline_zh:
-  - 主流方向：以LLM与多智能体系统覆盖论文写作生命周期的多个环节，包括文献检索、写作、编辑、评审、可靠性评估、复现和海报生成。
-  - 研究共性：论文普遍把学术生产拆分为模块化子任务，并由专门智能体或组件协同完成，常嵌入Overleaf等现有学术工具或评测场景。
-  - 关键差异：有的侧重编辑器内写作与辅导，有的侧重评审或可靠性判断，有的侧重检索或复现，还有的侧重多模态传播；人机控制、自动化程度和集成范围不同。
-  - 趋势演进：2025至2026年间，从单一检索/复现工具转向更集成的多智能体写作、评审与传播流程，但可见证据仍在较窄的前沿窗口内。
-  - 开放问题：输出是否与专家人工判断一致、子任务错误如何传播、自动化写作与评审是否在策展场景之外被验证，仍不明确。
+  - 主流方向：以LLM为基础的多智能体与插件系统被用于学术写作、审稿、编辑、检索、复现和海报生成，而非只处理单一孤立任务。
+  - 研究共性：工作被分解为专门代理角色或工具模块，并包装成工作流工件，常嵌入编辑器或围绕论文溯源展开。
+  - 关键差异：交互范围从自主生成论文或海报，到人在环路辅导与编辑器内辅助；目标输出和评测目标随之不同。
+  - 趋势演进：现有证据覆盖2025至2026年，显示从孤立工具走向集成式多智能体写作与研究辅助，但严谨评测仍较少。
+  - 开放问题：可靠的自动质量评分标准、所需人工监督、对特定编辑器或数据集之外的鲁棒性，以及复现信号是否提升研究效用仍待解决。
   literature_review:
     line_of_work_matrix:
-    - line: In-editor writing, tutoring, and editing assistant systems (e.g., PaperDebugger,
-        PaperMentor)
-      what_it_solves: Aims to support drafting, reviewing, and editing within existing
-        academic authoring environments such as Overleaf.
-      what_remains_open: Direct evidence of improved author productivity, preserved
-        author intent, and discipline-specific writing quality is not visible in this
-        packet.
-    - line: End-to-end multi-agent research paper drafting frameworks (e.g., PaperOrchestra)
-      what_it_solves: Aims to coordinate multiple agents to produce academic manuscripts
-        from research work.
-      what_remains_open: Whether generated manuscripts satisfy methodological soundness
-        and factual grounding beyond fluent surface text remains unverified.
-    - line: AI review and soundness assessment (e.g., PaperCritic)
-      what_it_solves: Aims to train or deploy AI reviewers that assess paper soundness.
-      what_remains_open: Alignment with expert review decisions and coverage across
-        languages or publication cultures lacks visible evidence.
-    - line: Search, reproduction, and evidence-lineage agents (e.g., PaSa, AutoReproduce,
-        PaperBench)
-      what_it_solves: Aims to locate relevant literature, reproduce experiments, and
-        evaluate replication ability using paper lineage.
-      what_remains_open: Cross-domain robustness and agreement with actual replication
-        outcomes are not shown in the provided metadata.
-    - line: Multimodal scientific communication generation (e.g., Paper2Poster)
-      what_it_solves: Aims to convert scientific papers into multimodal artifacts
-        such as posters.
-      what_remains_open: Technical accuracy of generated visuals and expert evaluation
-        of those artifacts remain open.
+    - line: Editor-native writing, review, and editing assistance
+      what_it_solves: Embeds academic writing, reviewing, and editing support into
+        the author's existing editor environment to reduce context switching.
+      what_remains_open: Visible evidence lacks method details, baselines, metrics,
+        and tests of long-document consistency, safety, or editor generalizability.
+    - line: Autonomous research writing and multimodal document generation
+      what_it_solves: Generates complete paper or poster outputs from scientific inputs
+        by coordinating multiple agents or modal transformations.
+      what_remains_open: Factual soundness, novelty, author control, and dependence
+        on upstream content are not verified in the available packet.
+    - line: Academic search and experiment reproduction lineage
+      what_it_solves: Connects related-paper search and experiment reproduction to
+        paper lineage, supporting traceable research workflows.
+      what_remains_open: Success rates, source coverage, and generalization across
+        papers, domains, or compute settings remain evidence gaps.
+    - line: Review-soundness and replication evaluation
+      what_it_solves: Creates evaluation targets for whether agents can assess paper
+        soundness or replicate research procedures.
+      what_remains_open: Proxy metrics, rubric coverage, and robustness across disciplines
+        are unresolved; available packet contains no detailed validity evidence.
     consensus:
-    - The collected work clusters around LLM-based agents that target distinct stages
-      of academic production rather than a single generic writer.
-    - Academic workflows are commonly decomposed into modular subtasks such as search,
-      writing, editing, review, reproduction, or poster generation.
-    - Several systems are embedded in existing scholarly tools or evaluation settings
-      rather than presented only as isolated text generators.
-    - Ranking and component scores in the packet are retrieval signals; they are not
-      direct evidence of methodological quality, which is often empty in the source
-      fields.
+    - Modular multi-agent or plugin-based decomposition is used to cover multiple
+      stages of research writing and review.
+    - Systems emphasize workflow integration, artifact generation, and reproducibility
+      links more than isolated single-model improvements.
+    - High-level system claims tend to appear alongside limited methodology, baseline,
+      metric, and robustness evidence in the available record.
     disagreements:
-    - 'Interaction mode differs: some systems act as human-in-the-loop writing tutors,
-      while others attempt automated end-to-end manuscript generation.'
-    - 'Evaluation target differs: review soundness, replication success, and multimodal
-      communication quality are separate outcomes.'
-    - 'Human control differs: human-centered assistance preserves author judgment,
-      while automated writing and reproduction pipelines reduce or remove direct human
-      oversight.'
-    - 'Integration scope differs: Overleaf editing, poster generation, literature
-      search, and reproduction pipelines reflect different deployment settings.'
+    - 'Interaction mode differs: autonomous output generation versus human-centered
+      tutoring and editor-native assistance.'
+    - 'Primary output differs: full manuscripts, multimodal posters, reviewer judgments,
+      or reproduction/search lineage artifacts.'
+    - 'Evaluation target differs: replication and soundness benchmarks versus end-user
+      writing, review, and workflow efficiency.'
     open_questions:
-    - How are these agents evaluated beyond artifact availability when dataset, baseline,
-      metric, and limitation fields are not visible?
-    - Does fluent automated writing preserve methodological soundness and factual
-      correctness?
-    - How well do AI review and reproduction judgments align with expert human decisions
-      and actual replication outcomes?
-    - How do failures propagate across multi-agent subtasks such as search, writing,
-      review, and reproduction?
-    - Can multimodal artifacts generated from papers maintain technical accuracy when
-      judged by domain experts?
+    - Which automatic metrics or rubrics can reliably capture cross-disciplinary writing,
+      review, and reproduction quality?
+    - How much human verification is necessary before generated or reviewed scientific
+      content can be trusted?
+    - Do editor-native and multi-agent systems generalize beyond narrow artifacts,
+      datasets, or repository settings?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 编辑器内写作、辅导与编辑助手系统（如 PaperDebugger、PaperMentor）
-      解决的问题: 尝试在 Overleaf 等现有学术写作环境中支持草拟、审阅和编辑。
-      尚未覆盖: 对提升作者生产力、保持作者意图和学科特有写作质量的直接证据，在本证据包中不可见。
-    - 路线: 端到端多智能体研究论文写作框架（如 PaperOrchestra）
-      解决的问题: 尝试协调多个智能体从研究工作中生成学术稿件。
-      尚未覆盖: 生成稿件是否在流畅文本之外满足方法可靠性和事实依据，仍未验证。
-    - 路线: AI评审与可靠性评估（如 PaperCritic）
-      解决的问题: 尝试训练或部署用于判断论文可靠性的评审智能体。
-      尚未覆盖: 与专家审稿决策的一致性，以及跨语言、跨发表文化的覆盖，缺乏可见证据。
-    - 路线: 检索、复现与证据谱系智能体（如 PaSa、AutoReproduce、PaperBench）
-      解决的问题: 尝试定位相关文献、复现实验，并借助论文谱系评估复制能力。
-      尚未覆盖: 跨领域鲁棒性以及与真实复现结果的一致性，在现有元数据中未显示。
-    - 路线: 多模态科学传播生成（如 Paper2Poster）
-      解决的问题: 尝试把科学论文转换为海报等多模态制品。
-      尚未覆盖: 生成视觉的技术准确性，以及领域专家对这些制品的评估，仍然开放。
+    - 路线: 编辑器内写作、审稿与编辑辅助
+      解决的问题: 将学术写作、审稿和编辑支持嵌入作者已有的编辑器环境，以减少上下文切换。
+      尚未覆盖: 可见证据缺少方法细节、基线、指标，以及对长文档一致性、安全性或编辑器泛化性的测试。
+    - 路线: 自主研究写作与多模态文档生成
+      解决的问题: 通过协调多个代理或模态转换，从科学输入生成完整论文或海报输出。
+      尚未覆盖: 事实可靠性、新颖性、作者控制及对上游内容的依赖在证据包中未被验证。
+    - 路线: 学术检索与实验复现溯源
+      解决的问题: 把相关论文检索和实验复现连接到论文血缘，支持可追溯的研究工作流。
+      尚未覆盖: 成功率、来源覆盖以及跨论文、跨领域或跨计算环境的泛化仍为证据缺口。
+    - 路线: 审稿可靠性与复现评测
+      解决的问题: 为智能体评估论文可靠性或复现研究过程提供评测目标。
+      尚未覆盖: 代理指标、评分维度覆盖和跨学科稳健性尚未解决；证据包中缺少详细效度证据。
     共识:
-    - 现有工作汇聚于以LLM为基础的智能体，分别面向学术生产的不同环节，而不是单一通用写作模型。
-    - 学术工作流常被拆分为检索、写作、编辑、评审、复现或海报生成等模块化子任务。
-    - 多个系统嵌入现有学术工具或评测场景，而不是只作为孤立文本生成器出现。
-    - 证据包中的排序和组件分数属于检索信号，不等于方法质量证据；方法字段大多为空。
+    - 采用模块化多智能体或插件式分解来覆盖研究写作与评审的多个阶段。
+    - 系统更强调工作流集成、工件生成和可复现链接，而不是孤立的单一模型改进。
+    - 高层系统主张往往伴随方法论、基线、指标和稳健性证据有限的情况。
     分歧:
-    - 交互模式不同：有的作为人在环写作辅导者，有的尝试端到端自动生成稿件。
-    - 评测目标不同：评审可靠性、复现成功和多模态传播质量是不同结果。
-    - 人类控制程度不同：以人为中心的辅助保留作者判断，自动化写作和复现流程则减少或移除直接人工监督。
-    - 集成范围不同：Overleaf编辑、海报生成、文献检索和复现管道对应不同部署场景。
+    - 交互模式不同：自主输出生成，对比人在环路辅导与编辑器内辅助。
+    - 主要输出不同：完整手稿、多模态海报、审稿意见或复现/检索溯源工件。
+    - 评测目标不同：复现与可靠性基准，对比面向终端用户的写作、评审和工作流效率。
     开放问题:
-    - 在数据集、基线、指标和局限性字段不可见时，这些智能体如何被评价？
-    - 流畅的自动写作能否同时保持方法可靠性和事实正确性？
-    - AI评审和复现判断与专家人工决策及真实复现结果的一致性如何？
-    - 失败如何在检索、写作、评审和复现等多智能体子任务之间传播？
-    - 论文生成的多模态制品能否在领域专家判断下保持技术准确性？
+    - 哪些自动指标或评分标准能可靠衡量跨学科写作、评审与复现质量？
+    - 在生成或评审的科学内容被信任之前需要多少人工核验？
+    - 编辑器内与多智能体系统能否在窄工件、数据集或仓库设置之外泛化？
   synthesis_status: llm
   generation_notes: []
 - id: research_agent_benchmarks
@@ -2340,126 +2047,97 @@ topics:
     score: 53.9
     url: https://arxiv.org/abs/2609.02749
   related_work_outline:
-  - 'Mainstream direction: Research agent work focuses on long-horizon autonomous
-    experimentation and benchmark-based evaluation, as in Stateless Language Agents
-    and EvalResearchBench, with efficiency and held-out transfer as primary outcomes.'
-  - 'Shared research pattern: Externalize persistent state, experience, or skills;
-    allocate expensive feedback selectively; evaluate with sealed or held-out targets
-    plus token, oracle-query, or development-time cost.'
-  - 'Key differences: State/skill location, feedback scheduling, agent coordination
-    mode, and evaluation target differ, ranging from domain transfer to evaluator
-    consistency to multi-suite ML research.'
-  - 'Trend evolution: Within the 2024-2026 frontier, emphasis shifts from standalone
-    agent improvements toward agent-agnostic workbenches, reusable skill libraries,
-    surrogate-mediated feedback, and self-improving evaluators.'
-  - 'Open questions: External validity beyond current endpoints, reliability of generated
-    evaluators, attribution of gains to infrastructure versus base model, and reproducibility
-    gaps from missing limitations or artifacts.'
+  - 'Mainstream direction: closed-loop autonomous research agents that separate durable
+    state, reusable feedback/skills, and evaluation from transient model conversations.'
+  - 'Shared research pattern: decouple expensive or hidden feedback from long search
+    loops to reduce token, oracle, or interaction overhead while preserving final
+    result quality.'
+  - 'Key differences: papers target final task quality, held-out discovery transfer,
+    generated evaluator ranking, or task completion and throughput under fixed budgets.'
+  - 'Trend evolution: available evidence is concentrated in 2026, so only a current-frontier
+    shift is visible from one-off agent runs toward persistent harnesses, experience/skill
+    libraries, and self-improving workbenches.'
+  - 'Open questions: cross-domain generalization, gaps between agent-built evaluators
+    and human-designed targets, missing limitation statements, and reproducibility
+    artifacts remain verification gaps.'
   related_work_outline_zh:
-  - 主流方向：围绕自主研究智能体的长时程迭代实验与基准评测展开，如 Stateless Language Agents 和 EvalResearchBench，强调效率与留出迁移。
-  - 研究共性：多数工作将持久状态、经验或技能外部化，选择性获取昂贵反馈，并用密封或留出目标及 token、oracle 查询或开发时间成本进行评估。
-  - 关键差异：状态/技能存储位置、反馈调度方式、智能体协调模式和评测目标不同，覆盖领域迁移、评估器一致性与多套 ML 研究基准。
-  - 趋势演进：在 2024-2026 前沿内，从单一智能体改进走向智能体无关工作台、可复用技能库、代理反馈和自改进评估器。
-  - 开放问题：现有基准之外的泛化性、生成评估器的可靠性、收益归因，以及缺失局限或工件带来的可复现性缺口仍待解决。
+  - 主流方向：构建闭环自主研究智能体，强调持久状态、可复用技能/经验以及留出或密封目标评测。
+  - 研究共性：将昂贵或隐藏反馈与长时程搜索解耦，以降低 token、oracle 或交互开销，同时保持最终结果质量。
+  - 关键差异：评测重点分别落在最终任务质量、留出发现迁移、生成评估器排序一致性和固定预算下的任务完成率/吞吐。
+  - 趋势演进：现有证据集中于 2026 年，只能看到当前前沿从单次智能体运行转向持久 harness、经验/技能库和自改进工作台。
+  - 开放问题：跨领域泛化、生成评估器与人工设计目标之间的差距、缺失局限说明及复现工件仍是验证缺口。
   literature_review:
     line_of_work_matrix:
-    - line: Externalized research state and context management
-      what_it_solves: Prevents long-horizon failures such as history replay, duplicated
-        work, and stalled experimentation by moving durable search state out of agent
-        conversations and reconstructing focused contexts.
-      what_remains_open: Evidence is concentrated in software engineering, kernel
-        optimization, and algorithm design; sufficiency outside these distributions
-        and beyond the chosen harness is unverified.
-    - line: Closed-loop experiment scheduling and feedback economy
-      what_it_solves: Decouples expensive high-fidelity or oracle feedback from search
-        length through surrogate repair, acquisition rules, or targeted pilot experiments,
-        reducing query cost while preserving decision quality.
-      what_remains_open: Fixed surrogate replacement can leave model errors that optimization
-        amplifies; evidence is limited to synthetic environments and selected discovery
-        benchmarks such as MADE and Matbench.
-    - line: Research-agent evaluation and evidence design
-      what_it_solves: Makes autonomous research claims comparable through held-out
-        transfer, sealed targets, executable evaluators, and joint quality/efficiency
-        metrics.
-      what_remains_open: Generated evaluators still fall below target-disagreement
-        ceilings, transfer from development to sealed targets is imperfect, and domain
-        coverage remains narrow.
-    - line: Agent-agnostic workbenches and reproducible infrastructure
-      what_it_solves: Turns isolated agent capabilities into runnable shared resources
-        and tools that reduce token and development time across reproduction, benchmarking,
-        and method development.
-      what_remains_open: Several works do not state explicit limitations; standardized
-        external validation across hardware, datasets, and user settings is still
-        absent.
-    - line: Operational knowledge and reusable experience formation
-      what_it_solves: Distills repositories, experimental trajectories, or research
-        records into verified skills or experience libraries so agents reuse operational
-        know-how instead of rediscovering procedures.
-      what_remains_open: Generalization beyond selected suites is unproven, and it
-        is unclear whether these skills and experience predict behavior in unseen
-        research settings.
+    - line: Long-horizon agent coordination and state management
+      what_it_solves: Reduces repeated work, context bloat, and ineffective experimentation
+        in multi-step automated research runs.
+      what_remains_open: Whether state ownership and explicit role assignment transfer
+        across research domains beyond software, kernel, and algorithm tasks; limitations
+        are not reported.
+    - line: Closed-loop discovery with held-out and surrogate feedback
+      what_it_solves: Decouples expensive high-fidelity evaluation from long searches
+        and validates selected changes on unseen data.
+      what_remains_open: Coverage beyond Matbench and MADE, robustness when selected
+        changes fail on holdout, and limited value from external data screening.
+    - line: Reusable research experience and operational skill libraries
+      what_it_solves: Distills prior experimental trajectories and GitHub repositories
+        into compact skills or experience to lower model interaction overhead.
+      what_remains_open: Generalization of distilled skills beyond source repositories
+        or tasks, and whether token savings hold in unconstrained settings.
+    - line: Agent-generated evaluation and benchmarking workbenches
+      what_it_solves: Builds self-improving benchmarks, evaluators, and shared workbench
+        resources for research agents under fixed budgets.
+      what_remains_open: Generated evaluator alignment with human-designed targets
+        remains below inter-target disagreement, and development-to-sealed transfer
+        is unstable.
     consensus:
-    - Persistent research state should be externalized from agent context and re-injected
-      as focused evidence, experience, or reusable skills.
-    - Long-horizon evaluation with sealed or held-out targets is necessary because
-      development feedback alone can misrank research systems.
-    - 'Efficiency is a first-class outcome: token consumption, oracle queries, or
-      development time are reported alongside final result quality.'
-    - Reusable knowledge, experience, or skills tends to improve research-agent performance
-      over the same agent without such shared memory.
+    - Research performance improves when durable state, experience, or reusable operational
+      knowledge is separated from the agent's transient conversation context.
+    - Fixed-budget and held-out or sealed-target evaluation is used to test whether
+      research decisions survive beyond development feedback.
+    - Lower token and model interaction overhead is becoming an additional objective
+      alongside final task performance.
     disagreements:
-    - 'State representation differs: harness-owned search state, reusable experience
-      libraries, distilled skill libraries, and periodically repaired surrogates coexist
-      as competing designs.'
-    - 'Feedback supervision differs: some systems rely on fixed development feedback,
-      others allocate sparse high-fidelity labels via acquisition rules, and others
-      synthesize executable evaluator feedback.'
-    - 'Evaluation target differs: works optimize domain transfer in materials or time
-      series, evaluator ordering consistency, or multi-suite ML research performance.'
-    - 'Interaction mode differs: stateless workers coordinated by an advisor, agent-agnostic
-      workbenches, and skill-equipped research agents imply different levels of autonomy
-      and orchestration.'
+    - 'Interaction mode differs: parallel worker assignment by a stateless advisor,
+      on-demand pilot experiments, sparse high-fidelity label acquisition, or task-oriented
+      repository distillation.'
+    - 'Evaluation target differs: software, kernel, and algorithm final results; held-out
+      materials endpoints; surrogate regret and oracle queries; or ordering agreement
+      of generated evaluators.'
+    - 'Deployment setting differs: domain-specific materials or time-series search,
+      general ML research agents, or evaluation-research pipelines.'
     open_questions:
-    - Do held-out gains in materials and time-series settings transfer to broader
-      research tasks and unknown domains?
-    - Can agent-built evaluators close the gap to target-disagreement ceilings while
-      avoiding answer truncation and budget exhaustion?
-    - How should gains be attributed across the base model, research harness, shared
-      skills or workbench, and task-specific feedback?
-    - Several papers lack explicit limitations or code/artifact evidence; how should
-      those missing verification signals affect reproducibility and failure-boundary
-      claims?
+    - Do state separation and experience/skill reuse hold when evaluated outside the
+      reported coding, materials, and forecasting benchmarks?
+    - Why does better global surrogate fit not reduce maximum regret, and which acquisition
+      rules generalize beyond MADE?
+    - Can agent-built evaluators reliably approach the ceiling set by human target
+      disagreement on sealed targets?
   literature_review_zh:
     研究路线矩阵:
-    - 路线: 外部化研究状态与上下文管理
-      解决的问题: 将持久研究状态移出智能体对话，并按角色重建聚焦上下文，避免长时程历史重放、重复工作和实验停滞。
-      尚未覆盖: 证据集中在软件工程、内核优化和算法设计等基准；在其他领域及训练分布之外是否充分未被验证。
-    - 路线: 闭环实验调度与反馈经济性
-      解决的问题: 通过代理修复、采集规则或定向试点实验，将昂贵的高保真/oracle 反馈与搜索长度解耦，在保持决策质量的同时降低查询成本。
-      尚未覆盖: 固定代理替代会留下可被优化放大的模型误差；证据主要来自合成环境和 MADE、Matbench 等有限基准。
-    - 路线: 研究智能体评测与证据设计
-      解决的问题: 通过留出迁移、密封目标、可执行评估器以及质量/效率联合指标，让自主研究声明具备可比性。
-      尚未覆盖: 生成评估器仍低于目标分歧上限，开发目标到密封目标的迁移不完美，领域覆盖也较窄。
-    - 路线: 智能体无关工作台与可复现基础设施
-      解决的问题: 把孤立的智能体能力转化为可运行的共享资源与工具，在复现、基准测试和方法开发中降低 token 与开发时间。
-      尚未覆盖: 部分工作未明确自身局限；跨硬件、数据集和用户设置的标准化外部验证仍然缺失。
-    - 路线: 操作知识与可复用经验形成
-      解决的问题: 从仓库、实验轨迹或研究记录中提炼经过验证的技能或经验库，让智能体复用操作知识而非重新发现流程。
-      尚未覆盖: 多套基准之外的泛化证据有限；这些技能与经验能否预测新研究设置中的行为尚不清楚。
+    - 路线: 长时程智能体协调与状态管理
+      解决的问题: 减少多步自动化研究中的重复劳动、上下文膨胀和无效实验。
+      尚未覆盖: 状态归属与显式角色分配能否迁移到软件、内核和算法任务之外仍缺证据；局限未报告。
+    - 路线: 留出与代理反馈下的闭环发现
+      解决的问题: 将昂贵高保真评估与长时程搜索解耦，并在未见数据上验证所选改动。
+      尚未覆盖: Matbench 和 MADE 之外的覆盖、留出失败时的稳健性，以及外部数据筛选价值有限。
+    - 路线: 可复用研究经验与操作技能库
+      解决的问题: 把先前实验轨迹和 GitHub 仓库提炼为紧凑技能或经验，以降低模型交互开销。
+      尚未覆盖: 提炼技能在源仓库或任务之外的泛化，以及 token 节省在无约束设置下是否成立。
+    - 路线: 智能体生成评估与基准工作台
+      解决的问题: 在固定预算下为研究智能体构建自改进基准、评估器和共享工作台资源。
+      尚未覆盖: 生成评估器与人工设计目标的一致性仍低于目标间分歧，且开发到密封目标的迁移不稳定。
     共识:
-    - 持久研究状态应从智能体上下文中外部化，并以聚焦证据、经验或可复用技能形式重新注入。
-    - 研究智能体需要在长时程、密封或留出目标上评估，因为仅看开发反馈可能误判系统。
-    - 效率被视为一级结果：token 消耗、oracle 查询次数或开发时间与最终质量一起报告。
-    - 可复用知识、经验或技能通常能提升研究智能体在基准上的整体表现。
+    - 将持久状态、经验或可复用操作知识与智能体瞬时对话上下文分离，可提升研究表现。
+    - 使用固定预算和留出或密封目标评测，以检验研究决策是否能在开发反馈之外存续。
+    - 降低 token 与模型交互开销正在成为与最终任务性能并行的目标。
     分歧:
-    - 状态表示不同：框架持有（harness）的搜索状态、可复用经验库、提炼出的技能库与周期性修复的代理模型相互竞争。
-    - 反馈监督不同：有的依赖固定开发反馈，有的通过采集规则稀疏获取高保真标签，有的让智能体自行构建可执行评估器。
-    - 评测对象不同：有的优化材料或时间序列领域迁移，有的优化评估器排序一致性，有的优化多套 ML 研究基准表现。
-    - 交互模式不同：由 Advisor 协调的无状态 Worker、智能体无关工作台和技能驱动研究智能体暗示不同的自主性与编排方式。
+    - 交互模式不同：无状态 Advisor 并行分配、按需试点实验、稀疏高保真标签获取或任务导向仓库提炼。
+    - 评测目标不同：软件/内核/算法最终结果、留出材料端点、代理遗憾与 oracle 查询次数，或生成评估器的排序一致性。
+    - 部署场景不同：材料或时间序列专用搜索、通用 ML 研究智能体、评估研究流程。
     开放问题:
-    - 材料与时间序列等领域的留出增益能否迁移到更广泛的研究任务和未知领域？
-    - 智能体构建的评估器能否缩小与目标分歧上限的差距，并避免答案截断或预算耗尽？
-    - 基础模型、研究框架、共享技能或工作台及任务特定反馈之间的收益如何归因？
-    - 多篇论文缺少明确局限或代码/工件证据，这些验证缺口对可复现性和失败边界判断有何影响？
+    - 状态分离与经验/技能复用在所报告的编码、材料和预测基准之外是否仍成立？
+    - 为什么更好的全局代理拟合未能降低最大遗憾，哪些采集规则能泛化到 MADE 之外？
+    - 智能体构建的评估器能否在密封目标上接近人工目标分歧设定的上限？
   synthesis_status: llm
   generation_notes: []
