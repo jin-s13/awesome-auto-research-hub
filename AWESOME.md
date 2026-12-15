@@ -383,6 +383,7 @@ A curated hub for AI systems that automate scientific research: literature revie
 | 2026 | 37.2 | method | [Research Design Tracking and Assessment for the Social Sciences](https://arxiv.org/abs/2608.27049v1) | Introduces ARDTrA, an expert-annotated task and RAG pipeline for automatically detecting and assessing causal research designs in social science papers, finding passage length dri... |
 | 2026 | 36.9 | method | [GoodPoint: Learning Constructive Scientific Paper Feedback from Author Responses](https://arxiv.org/abs/2604.11924v1) | Introduces GoodPoint, a training recipe using author responses to generate constructive, actionable feedback for scientific papers, achieving state-of-the-art results. |
 | 2026 | 36.8 | method | [EviGraph: Evidence-Guided Autonomous Research Agents](https://arxiv.org/abs/2608.04738v2) | Autonomous research agents can generate hypotheses, execute experiments, and draft manuscripts, yet their outputs often contain unsupported claims and inconsistencies between rese... |
+| 2026 | 36.8 | method | [OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics](https://arxiv.org/abs/2612.18501) | Can autonomous AI agents make verifiable advances on open problems in physics? Answering this question requires measuring scientific progress when the optimal solution is unknown.... |
 | 2026 | 36.8 | method | [Security Assessment of DeepSeek Harness with A.I.G: Evaluating Resistance to Indirect Prompt Injection](https://arxiv.org/abs/2608.16393) | We assess indirect prompt injection in DeepSeek Harness (DSH), using AI-Infra-Guard (A.I.G) to construct tests, deliver controlled taint, execute DSH, collect traces, and judge ou... |
 | 2026 | 36.4 | method | [SciCoQA: Quality Assurance for Scientific Paper--Code Alignment](https://arxiv.org/abs/2601.12910v3) | SciCoQA dataset benchmarks LLMs on detecting paper-code discrepancies, revealing significant gaps in automated quality assurance. |
 | 2026 | 36.3 | method | [Terminal-style Mathematical Modeling Bench: The First Agentic and Verifiable Benchmark for Mathematical Modeling](https://arxiv.org/abs/2611.08237) | Introduces TB-MathModel, the first agentic, verifiable benchmark for complete mathematical modeling contest problems, scoring numeric outputs against multiple outstanding papers w... |
@@ -721,4 +722,4 @@ A curated hub for AI systems that automate scientific research: literature revie
 
 ---
 
-Total papers: **708**.
+Total papers: **709**.
