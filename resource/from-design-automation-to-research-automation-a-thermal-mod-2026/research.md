@@ -1,7 +1,7 @@
 # From Design Automation to Research Automation: A Thermal Modeling Case Study in Advanced Packaging
 
 - Status: planned
-- Generated at: 2026-12-28T05:37:20Z
+- Generated at: 2026-12-29T06:38:46Z
 - Read-first score: 80.0
 - Paper: https://arxiv.org/abs/2612.34105v1
 - Code: https://github.com/Day333/ThermArena.
