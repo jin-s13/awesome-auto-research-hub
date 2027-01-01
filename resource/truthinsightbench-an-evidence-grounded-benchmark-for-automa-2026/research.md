@@ -1,15 +1,15 @@
 # TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents
 
 - Status: planned
-- Generated at: 2026-12-31T05:50:09Z
-- Read-first score: 77.2
+- Generated at: 2027-01-01T06:07:15Z
+- Read-first score: 76.1
 - Paper: https://arxiv.org/abs/2609.05079v2
 - Code: https://github.com/TruthInsight-stack/TruthInsightBench.
 
 ## Score Signals
 
 - methodology_quality: 100.0 - Screens visible abstract and analysis fields for experiment, dataset, baseline, metric, and limitation evidence.
-- recency: 100.0 - Uses a gentle age decay so recent papers surface without erasing older foundations.
+- recency: 86.7 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - reproducibility: 85 - Screens links and visible text for paper, code, dataset, artifact, and repository signals.
 - topical_relevance: 54.2 - Uses existing LLM keyword relevance scores normalized to 0-100.
 - citation_impact: 0.0 - No OpenAlex identifier was available for this paper.

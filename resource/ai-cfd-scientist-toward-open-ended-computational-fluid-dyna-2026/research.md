@@ -1,14 +1,14 @@
 # AI CFD Scientist: Toward Open-Ended Computational Fluid Dynamics Discovery with Physics-Aware AI Agents
 
 - Status: planned
-- Generated at: 2026-12-31T05:50:09Z
-- Read-first score: 80.8
+- Generated at: 2027-01-01T06:07:15Z
+- Read-first score: 79.7
 - Paper: https://arxiv.org/abs/2605.06607v3
 - Code: https://github.com/csml-rpi/cfd-scientist.
 
 ## Score Signals
 
-- recency: 100.0 - Uses a gentle age decay so recent papers surface without erasing older foundations.
+- recency: 86.7 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - reproducibility: 85 - Screens links and visible text for paper, code, dataset, artifact, and repository signals.
 - methodology_quality: 80 - Screens visible abstract and analysis fields for experiment, dataset, baseline, metric, and limitation evidence.
 - topical_relevance: 75.0 - Uses existing LLM keyword relevance scores normalized to 0-100.

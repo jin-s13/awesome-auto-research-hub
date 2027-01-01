@@ -1,14 +1,14 @@
 # ReasFlow: Assisting Reasoning-Centric Scientific Discovery in Applied Mathematics via a Knowledge-Based Multi-Agent System
 
 - Status: planned
-- Generated at: 2026-12-31T05:50:09Z
-- Read-first score: 78.9
+- Generated at: 2027-01-01T06:07:15Z
+- Read-first score: 77.8
 - Paper: https://arxiv.org/abs/2607.14178v2
 - Code: https://github.com/reaslab/ReasFlow.git.
 
 ## Score Signals
 
-- recency: 100.0 - Uses a gentle age decay so recent papers surface without erasing older foundations.
+- recency: 86.7 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - methodology_quality: 80 - Screens visible abstract and analysis fields for experiment, dataset, baseline, metric, and limitation evidence.
 - topical_relevance: 77.5 - Uses existing LLM keyword relevance scores normalized to 0-100.
 - reproducibility: 73 - Screens links and visible text for paper, code, dataset, artifact, and repository signals.

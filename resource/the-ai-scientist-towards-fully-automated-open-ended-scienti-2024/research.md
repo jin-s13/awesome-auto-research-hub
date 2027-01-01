@@ -1,8 +1,8 @@
 # The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery
 
 - Status: planned
-- Generated at: 2026-12-31T05:50:09Z
-- Read-first score: 77.7
+- Generated at: 2027-01-01T06:07:15Z
+- Read-first score: 76.8
 - Paper: https://arxiv.org/abs/2408.06292v3
 - Code: https://github.com/SakanaAI/AI-Scientist
 
@@ -10,8 +10,8 @@
 
 - reproducibility: 81 - Screens links and visible text for paper, code, dataset, artifact, and repository signals.
 - topical_relevance: 80.8 - Uses existing LLM keyword relevance scores normalized to 0-100.
-- recency: 75.1 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - methodology_quality: 70 - Screens visible abstract and analysis fields for experiment, dataset, baseline, metric, and limitation evidence.
+- recency: 65.1 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - citation_impact: 0.0 - No OpenAlex identifier was available for this paper.
 - graph_prestige: 0.0 - No local citation edges were available, so graph prestige is excluded.
 - citation_velocity: 0.0 - No OpenAlex identifier was available for this paper.

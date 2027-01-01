@@ -1,16 +1,16 @@
 # Benchmarking AI scientists for omics data driven biological discovery
 
 - Status: planned
-- Generated at: 2026-10-06T05:50:06Z
-- Read-first score: 76.8
+- Generated at: 2027-01-01T06:07:15Z
+- Read-first score: 75.8
 - Paper: https://arxiv.org/abs/2505.08341v2
 - Code: https://github.com/EperLuo/BAISBench
 
 ## Score Signals
 
 - methodology_quality: 100.0 - Screens visible abstract and analysis fields for experiment, dataset, baseline, metric, and limitation evidence.
-- recency: 86.7 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - reproducibility: 81 - Screens links and visible text for paper, code, dataset, artifact, and repository signals.
+- recency: 75.1 - Uses a gentle age decay so recent papers surface without erasing older foundations.
 - topical_relevance: 58.3 - Uses existing LLM keyword relevance scores normalized to 0-100.
 - citation_impact: 0.0 - No OpenAlex identifier was available for this paper.
 - graph_prestige: 0.0 - No local citation edges were available, so graph prestige is excluded.
