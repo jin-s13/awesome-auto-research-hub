@@ -1,7 +1,7 @@
 # TruthInsightBench: An Evidence-Grounded Benchmark for Automated Evaluation of Open-Ended Scientific Discovery Agents
 
 - Status: planned
-- Generated at: 2027-01-01T06:07:15Z
+- Generated at: 2027-01-02T05:38:59Z
 - Read-first score: 76.1
 - Paper: https://arxiv.org/abs/2609.05079v2
 - Code: https://github.com/TruthInsight-stack/TruthInsightBench.
